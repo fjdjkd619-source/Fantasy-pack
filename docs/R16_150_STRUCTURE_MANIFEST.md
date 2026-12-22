@@ -4,18 +4,18 @@ Branch: `r16/fantasy-content-completion`
 
 ## Inventory rules
 
-- The target is **150 architectural/adventure structures**.
+- Target: **150 architectural/adventure structures**.
 - Small natural/decorative props are tracked separately and do not count.
-- `redesigned-source` means the script was rebuilt at architectural scale in this branch; it is not runtime or visual acceptance.
-- `existing-candidate` means an existing script remains to be individually audited for footprint, silhouette, internal layout, material logic and regional fit.
-- No item is marked accepted until static checks and target-server/visual evidence are recorded.
+- `redesigned-source` means the script was rebuilt at architectural scale; it is not runtime or visual acceptance.
+- `existing-candidate` means the existing script remains to be individually audited for footprint, silhouette, internal layout, material logic and regional fit.
+- No item is accepted until static checks and target-server/visual evidence are recorded.
 
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 78
+- Redesigned source roots: 87
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 72
+- Existing candidates awaiting individual audit: 63
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -24,13 +24,13 @@ Branch: `r16/fantasy-content-completion`
 | Structure ID | Current source bytes | Source status |
 |---|---:|---|
 | `fantasy_abandoned_mine` | 2665 | redesigned-source |
-| `fantasy_abyss_checkpoint` | 8783 | existing-candidate |
+| `fantasy_abyss_checkpoint` | 1341 | redesigned-source |
 | `fantasy_abyssal_spire` | 3776 | redesigned-source |
 | `fantasy_alpine_chapel` | 5075 | redesigned-source |
 | `fantasy_amphitheatre` | 3833 | redesigned-source |
 | `fantasy_anchor_graveyard` | 2665 | redesigned-source |
 | `fantasy_ancient_city` | 151609 | existing-candidate |
-| `fantasy_ancient_rib_vault` | 8969 | existing-candidate |
+| `fantasy_ancient_rib_vault` | 1315 | redesigned-source |
 | `fantasy_ancient_sanctuary` | 73923 | existing-candidate |
 | `fantasy_apothecary_hall` | 16823 | existing-candidate |
 | `fantasy_aqueduct` | 2445 | redesigned-source |
@@ -42,12 +42,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_avalanche_shelter` | 16411 | existing-candidate |
 | `fantasy_bamboo_dojo` | 24942 | existing-candidate |
 | `fantasy_bandit_den` | 20037 | existing-candidate |
-| `fantasy_basalt_causeway` | 8853 | existing-candidate |
+| `fantasy_basalt_causeway` | 1255 | redesigned-source |
 | `fantasy_basalt_furnace` | 7940 | existing-candidate |
 | `fantasy_beached_cutter` | 2522 | redesigned-source |
 | `fantasy_bell_tower` | 5242 | redesigned-source |
 | `fantasy_broken_drydock` | 2066 | redesigned-source |
-| `fantasy_burial_mound` | 8328 | existing-candidate |
+| `fantasy_burial_mound` | 1666 | redesigned-source |
 | `fantasy_cacao_dryer` | 2489 | redesigned-source |
 | `fantasy_camel_corral` | 1487 | redesigned-source |
 | `fantasy_canopy_walk` | 1667 | redesigned-source |
@@ -89,14 +89,14 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_glasswind_wayhouse` | 19239 | existing-candidate |
 | `fantasy_grain_market` | 14297 | existing-candidate |
 | `fantasy_hanging_garden` | 10878 | existing-candidate |
-| `fantasy_harvest_fair` | 9370 | existing-candidate |
+| `fantasy_harvest_fair` | 1252 | redesigned-source |
 | `fantasy_hay_barn` | 14939 | existing-candidate |
 | `fantasy_hide_tannery` | 1454 | redesigned-source |
 | `fantasy_high_pass_monastery` | 34183 | existing-candidate |
 | `fantasy_homestead` | 24922 | existing-candidate |
 | `fantasy_hunting_lodge` | 12417 | existing-candidate |
 | `fantasy_hunting_pit` | 7261 | existing-candidate |
-| `fantasy_ice_boathouse` | 8627 | existing-candidate |
+| `fantasy_ice_boathouse` | 1560 | redesigned-source |
 | `fantasy_ice_dock` | 2852 | redesigned-source |
 | `fantasy_ice_fang_ring` | 11196 | existing-candidate |
 | `fantasy_jaguar_court` | 17158 | existing-candidate |
@@ -109,8 +109,8 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_moon_pavilion` | 12230 | existing-candidate |
 | `fantasy_mosaic_bath` | 1343 | redesigned-source |
 | `fantasy_moss_cistern` | 1992 | redesigned-source |
-| `fantasy_mountain_viaduct` | 9412 | existing-candidate |
-| `fantasy_net_loft` | 7892 | existing-candidate |
+| `fantasy_mountain_viaduct` | 1292 | redesigned-source |
+| `fantasy_net_loft` | 1764 | redesigned-source |
 | `fantasy_oath_hall` | 24385 | existing-candidate |
 | `fantasy_oil_cistern` | 1227 | redesigned-source |
 | `fantasy_olive_press` | 2609 | redesigned-source |
@@ -178,7 +178,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_wind_harp` | 1781 | redesigned-source |
 | `fantasy_windmill` | 11684 | existing-candidate |
 | `fantasy_winter_arena` | 1537 | redesigned-source |
-| `fantasy_witch_hut` | 8134 | existing-candidate |
+| `fantasy_witch_hut` | 1698 | redesigned-source |
 | `fantasy_woodland_school` | 15200 | existing-candidate |
 | `fantasy_wraithbone_ossuary` | 28854 | existing-candidate |
 | `fantasy_wrecked_galley` | 2156 | redesigned-source |
@@ -197,4 +197,4 @@ Branch: `r16/fantasy-content-completion`
 - `fantasy_wreckers_cove`
 - `fantasy_salt_blossom_field`
 
-The manifest is a source inventory only. File size and source status are not proof of correct generated geometry, chunk-boundary behavior, or visual quality.
+This is a source inventory only. File size and source status do not prove generated geometry, chunk-boundary behavior or visual quality.
