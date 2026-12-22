@@ -18,5 +18,8 @@ features:
     - DENSE_SEAGRASS
   landforms:
     - SPARSE_OCEAN_BOULDERS
-  structures:
     - FANTASY_CLAM_BEDS
+  structures:
+    - FANTASY_TIDE_TEMPLES
+    - FANTASY_DROWNED_COLONNADES
+    - FANTASY_SUNKEN_FORUMS
