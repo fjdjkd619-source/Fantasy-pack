@@ -40,7 +40,6 @@ features:
     - GRASS
     - DRY_GRASS
     - SMALL_GRANITE_BOULDER_PATCHES
-  landforms:
   structures:
     - FANTASY_BURIAL_MOUNDS
     - FANTASY_SKY_BURIALS
