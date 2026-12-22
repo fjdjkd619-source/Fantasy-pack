@@ -43,5 +43,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: r16-static-validation
-          path: |\n            reports/r16-static-validation.json\n            reports/r16-biome-60-scope-audit.json
+          path: |
+            reports/r16-static-validation.json
+            reports/r16-biome-60-scope-audit.json
           if-no-files-found: ignore
