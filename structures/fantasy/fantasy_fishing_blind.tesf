@@ -20,7 +20,7 @@ for (num y=2; y<=6; y=y+1) {
   for (num z=-4; z<=4; z=z+1) { block(-14,y,z,"minecraft:stone_bricks",true); block(-9,y,z,"minecraft:stone_bricks",true); }
   for (num x=-13; x<=-10; x=x+1) { block(x,y,-4,"minecraft:stone_bricks",true); block(x,y,4,"minecraft:stone_bricks",true); }
 }
-for (num x=-14; x<=-9; x=x+1) { block(x,7,0,"minecraft:campfire",true); }
+for (num x=-14; x<=-9; x=x+1) { block(x,7,0,"minecraft:stone_bricks",true); }
 // Net loft and storehouse to the east.
 for (num x=9; x<=14; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(x,1,z,"minecraft:oak_planks",true); } }
 for (num y=2; y<=7; y=y+1) {
