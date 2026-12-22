@@ -2,7 +2,7 @@ id: FANTASY_ECHO_LABYRINTHS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 944
+  width: 1408
   padding: 128
   salt: 48600
 locator:
