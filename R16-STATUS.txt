@@ -226,3 +226,8 @@ R16 continuation — sixteenth structure tranche:
 - Restored four natural landmark assets to landform roles and added four separate architectural counterparts with dedicated feature configs.
 - Added regionally targeted spawn references for crystal highlands, highlands/valleys and glacial biomes.
 - Total structure roots 164: 104 redesigned architectural sources, 14 natural/decorative landforms excluded, 46 existing architectural candidates awaiting audit. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — seventeenth structure tranche:
+- Rebuilt sawmill, tree fort, hay barn, woodland school, sandstone maze, avalanche shelter, jaguar court and coastal beacon.
+- Eight scripts passed delimiter-balance checks; feature spacing set to 1408.
+- Total structure roots 164: 112 redesigned architectural sources, 14 natural/decorative landforms excluded, 38 existing architectural candidates awaiting audit. Accepted structures 0/150; accepted biomes 0/60.
