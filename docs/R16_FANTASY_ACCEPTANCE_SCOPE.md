@@ -86,8 +86,10 @@ Target deployment baseline: Ryzen 7 5700X host, 2 allocated CPU cores, 4 GB RAM,
 
 ## Current baseline (from repository inventory)
 
-- `structures/fantasy/`: 160 TerraScript files.
-- `features/fantasy/`: 160 feature YAML files.
+- `structures/fantasy/`: 164 TerraScript files.
+- `features/fantasy/`: 164 feature YAML files.
+- Architectural inventory: 150 candidates after excluding 14 natural/decorative landforms.
+- Source redesigns documented: 104; existing architectural candidates awaiting individual audit: 46.
 - Non-abstract biome YAML profiles: 283.
 - Previously documented ordinary-biome candidates: 30.
 - Previously catalogued rare/fantasy biome candidates: 30.
