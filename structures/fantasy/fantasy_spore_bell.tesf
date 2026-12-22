@@ -11,7 +11,7 @@ for (num y=9; y<=29; y=y+1) {
   for (num x=-4; x<=4; x=x+1) { block(x,y,-4,"minecraft:mushroom_stem",true); block(x,y,4,"minecraft:mushroom_stem",true); }
   for (num z=-3; z<=3; z=z+1) { block(-4,y,z,"minecraft:mushroom_stem",true); block(4,y,z,"minecraft:mushroom_stem",true); }
 }
-for (num x=-6; x<=6; x=x+1) { for (num z=-6; z<=6; z=z+1) { if (((x*x+z*z))<=36) { block(x,30,z,"minecraft:brown_mushroom_block",true); } } }
+for (num x=-6; x<=6; x=x+1) { for (num z=-6; z<=6; z=z+1) { if ((((x*x+z*z)))<=36) { block(x,30,z,"minecraft:brown_mushroom_block",true); } } }
 for (num y=31; y<=34; y=y+1) { block(0,y,0,"minecraft:sea_lantern",true); }
 // Four buttress towers.
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) { for (num y=1; y<=14; y=y+1) { block(sx*10,y,sz*10,"minecraft:stone_bricks",true); } block(sx*10,15,sz*10,"minecraft:sea_lantern",true); } }
