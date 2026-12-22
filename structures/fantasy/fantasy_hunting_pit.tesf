@@ -2620,3 +2620,9 @@ block(14, 5, -13, "minecraft:stone_brick_wall");
 block(14, 5, 13, "minecraft:stone_brick_wall");
 block(15, 5, -13, "minecraft:stone_brick_wall");
 block(15, 5, 13, "minecraft:stone_brick_wall");
+
+// Authored circulation openings: two-block clear doorways.
+block(-12, 1, -5, "minecraft:air");
+block(-12, 2, -5, "minecraft:air");
+block(12, 1, -5, "minecraft:air");
+block(12, 2, -5, "minecraft:air");
