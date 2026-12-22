@@ -48,7 +48,6 @@ features:
   trees:
     - OAK_BUSH_PATCHES
     - DEAD_TREES_SPARSE
-  landforms:
   structures:
     - FANTASY_CANYON_STATIONS
     - FANTASY_CLIFF_DWELLINGS
