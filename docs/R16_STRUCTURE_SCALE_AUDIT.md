@@ -189,4 +189,24 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 55. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 69. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+
+
+## Tenth structure redesign tranche
+
+- `fantasy_hide_tannery.tesf`: rebuilt as a guild compound with work hall, drying galleries, wash court and service yard.
+- `fantasy_termite_cathedral.tesf`: rebuilt as a stepped mound cathedral with a high nave and twin spires.
+- `fantasy_drowned_greenhouse.tesf`: rebuilt as a submerged glasshouse complex with growing wings and dome towers.
+- `fantasy_oil_cistern.tesf`: rebuilt as a large walled reservoir site with intake towers and service hall.
+- `fantasy_ranger_outpost.tesf`: rebuilt as a forest station with palisade, lodge and lookout towers.
+- `fantasy_quarry_crane.tesf`: rebuilt as a stepped quarry with crane tower, loading platform and workers' hall.
+- `fantasy_canopy_walk.tesf`: rebuilt as an elevated canopy route with four platforms, central lodge and lookout mast.
+- `fantasy_potter_workshop.tesf`: rebuilt as a pottery guild compound with workshop, twin kiln wings and drying court.
+- `fantasy_sundial_plaza.tesf`: rebuilt as a monumental civic plaza with radial colonnades, sundial tower and gate pavilions.
+- `fantasy_snow_shelter.tesf`: rebuilt as an alpine refuge compound with protected court, main hall, side shelters and lookout.
+- `fantasy_camel_corral.tesf`: rebuilt as a caravan stable compound with large courtyard, stable wings and gate towers.
+- `fantasy_sea_organ.tesf`: rebuilt as a coastal organ sanctuary with pipe gallery, central hall and sound towers.
+- `fantasy_crystal_choir.tesf`: rebuilt as a crystal temple with monumental nave, side chapels, pillars and upper gallery.
+- `fantasy_paper_mill.tesf`: rebuilt as a riverside mill compound with mill hall, channel, drying loft and storage.
+
+All fourteen scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Their feature distributor widths were set to 1408 blocks. This is source-level validation only; target TerraScript compilation and visual acceptance remain pending.
