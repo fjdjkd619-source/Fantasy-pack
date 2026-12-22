@@ -31,7 +31,8 @@ block(0,9,0,"minecraft:sea_lantern",true);
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) {
   for (num x=0; x<=5; x=x+1) { for (num z=0; z<=5; z=z+1) { block(sx*(13+x),1,sz*(10+z),"minecraft:prismarine_bricks",true); } }
   for (num y=2; y<=8; y=y+1) {
-    for (num x=0; x<=5; x=x+1) { block(sx*(13+x),y,sz*10,"minecraft:prismarine_bricks",true); block(sx*13,y,sz*(10+z),"minecraft:prismarine_bricks",true); }
+    for (num x=0; x<=5; x=x+1) { block(sx*(13+x),y,sz*10,"minecraft:prismarine_bricks",true); }
+    for (num z=0; z<=5; z=z+1) { block(sx*13,y,sz*(10+z),"minecraft:prismarine_bricks",true); }
   }
   for (num x=0; x<=5; x=x+1) { block(sx*(13+x),9,sz*10,"minecraft:dark_prismarine",true); }
 } }
