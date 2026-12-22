@@ -1,7 +1,7 @@
 // R16 redesign: monumental fairy-grove sanctuary with a 31x31 precinct,
 // standing-stone ring, four gate pylons, central shrine and covered galleries.
 for (num x=-15; x<=15; x=x+1) { for (num z=-15; z<=15; z=z+1) { block(x,0,z,"minecraft:mossy_stone_bricks",true); } }
-for (num x=-12; x<=12; x=x+1) { for (num z=-12; z<=12; z=z+1) { if (x*x+z*z<=144) { block(x,1,z,"minecraft:grass_block",true); } } }
+for (num x=-12; x<=12; x=x+1) { for (num z=-12; z<=12; z=z+1) { if ((x*x+z*z)<=144) { block(x,1,z,"minecraft:grass_block",true); } } }
 for (num i=0; i<16; i=i+1) {
   num a=i*0.392699;
   num cx=cos(a)*11;
@@ -19,4 +19,4 @@ for (num y=3; y<=10; y=y+1) {
 for (num x=-2; x<=2; x=x+1) { for (num y=3; y<=6; y=y+1) { block(x,y,6,"minecraft:air",true); } }
 for (num x=-3; x<=3; x=x+1) { for (num z=-3; z<=3; z=z+1) { block(x,3,z,"minecraft:sea_lantern",true); } }
 for (num y=4; y<=15; y=y+1) { block(0,y,0,"minecraft:oak_log",true); }
-for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if (x*x+z*z<=25) { block(x,15,z,"minecraft:oak_leaves",true); } } }
+for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if ((x*x+z*z)<=25) { block(x,15,z,"minecraft:oak_leaves",true); } } }
