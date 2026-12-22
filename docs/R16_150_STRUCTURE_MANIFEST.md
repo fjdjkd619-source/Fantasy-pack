@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 55
+- Redesigned source roots: 69
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 95
+- Existing candidates awaiting individual audit: 81
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -49,8 +49,8 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_broken_drydock` | 2066 | redesigned-source |
 | `fantasy_burial_mound` | 8328 | existing-candidate |
 | `fantasy_cacao_dryer` | 2489 | redesigned-source |
-| `fantasy_camel_corral` | 6270 | existing-candidate |
-| `fantasy_canopy_walk` | 5908 | existing-candidate |
+| `fantasy_camel_corral` | 1487 | redesigned-source |
+| `fantasy_canopy_walk` | 1667 | redesigned-source |
 | `fantasy_canyon_station` | 2772 | redesigned-source |
 | `fantasy_caravan_camp` | 9536 | existing-candidate |
 | `fantasy_caravan_sled` | 2311 | redesigned-source |
@@ -63,12 +63,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_cliff_kiln` | 2376 | redesigned-source |
 | `fantasy_cliff_signal` | 1960 | redesigned-source |
 | `fantasy_coastal_beacon` | 18166 | existing-candidate |
-| `fantasy_crystal_choir` | 6414 | existing-candidate |
+| `fantasy_crystal_choir` | 1326 | redesigned-source |
 | `fantasy_crystal_cluster` | 46731 | existing-candidate |
 | `fantasy_dark_citadel` | 56980 | existing-candidate |
 | `fantasy_dragon_roost` | 30983 | existing-candidate |
 | `fantasy_drowned_colonnade` | 2821 | redesigned-source |
-| `fantasy_drowned_greenhouse` | 5673 | existing-candidate |
+| `fantasy_drowned_greenhouse` | 1381 | redesigned-source |
 | `fantasy_echo_labyrinth` | 55305 | existing-candidate |
 | `fantasy_elder_tree` | 657 | decorative-landform |
 | `fantasy_fairy_ring` | 1893 | redesigned-source |
@@ -91,7 +91,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_hanging_garden` | 10878 | existing-candidate |
 | `fantasy_harvest_fair` | 9370 | existing-candidate |
 | `fantasy_hay_barn` | 14939 | existing-candidate |
-| `fantasy_hide_tannery` | 5332 | existing-candidate |
+| `fantasy_hide_tannery` | 1454 | redesigned-source |
 | `fantasy_high_pass_monastery` | 34183 | existing-candidate |
 | `fantasy_homestead` | 24922 | existing-candidate |
 | `fantasy_hunting_lodge` | 12417 | existing-candidate |
@@ -112,21 +112,21 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_mountain_viaduct` | 9412 | existing-candidate |
 | `fantasy_net_loft` | 7892 | existing-candidate |
 | `fantasy_oath_hall` | 24385 | existing-candidate |
-| `fantasy_oil_cistern` | 5730 | existing-candidate |
+| `fantasy_oil_cistern` | 1227 | redesigned-source |
 | `fantasy_olive_press` | 2609 | redesigned-source |
 | `fantasy_orchid_cloister` | 3007 | redesigned-source |
-| `fantasy_paper_mill` | 6708 | existing-candidate |
+| `fantasy_paper_mill` | 1521 | redesigned-source |
 | `fantasy_pearl_diver_camp` | 2978 | redesigned-source |
 | `fantasy_pearl_stair` | 11558 | existing-candidate |
 | `fantasy_pearl_vault` | 1991 | redesigned-source |
 | `fantasy_peat_cutting` | 6691 | existing-candidate |
 | `fantasy_polar_survey_camp` | 2657 | redesigned-source |
-| `fantasy_potter_workshop` | 6028 | existing-candidate |
+| `fantasy_potter_workshop` | 1780 | redesigned-source |
 | `fantasy_prism_engine` | 2065 | redesigned-source |
-| `fantasy_quarry_crane` | 5904 | existing-candidate |
+| `fantasy_quarry_crane` | 1621 | redesigned-source |
 | `fantasy_rain_court` | 2268 | redesigned-source |
 | `fantasy_raised_granary` | 7367 | existing-candidate |
-| `fantasy_ranger_outpost` | 5809 | existing-candidate |
+| `fantasy_ranger_outpost` | 1391 | redesigned-source |
 | `fantasy_reed_weaver` | 2275 | redesigned-source |
 | `fantasy_resin_distillery` | 2425 | redesigned-source |
 | `fantasy_resin_workshop` | 1906 | redesigned-source |
@@ -140,12 +140,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_sand_oracle` | 3042 | redesigned-source |
 | `fantasy_sandstone_maze` | 15458 | existing-candidate |
 | `fantasy_sawmill` | 11339 | existing-candidate |
-| `fantasy_sea_organ` | 6406 | existing-candidate |
+| `fantasy_sea_organ` | 1101 | redesigned-source |
 | `fantasy_silk_prison` | 2179 | redesigned-source |
 | `fantasy_sky_burial` | 7680 | existing-candidate |
 | `fantasy_smokehouse` | 8674 | existing-candidate |
 | `fantasy_snow_labyrinth` | 14123 | existing-candidate |
-| `fantasy_snow_shelter` | 6150 | existing-candidate |
+| `fantasy_snow_shelter` | 1564 | redesigned-source |
 | `fantasy_spore_bell` | 1381 | redesigned-source |
 | `fantasy_spore_garden` | 2024 | redesigned-source |
 | `fantasy_spore_terrace` | 1666 | redesigned-source |
@@ -155,12 +155,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_stone_circle` | 2138 | redesigned-source |
 | `fantasy_submerged_lock` | 2341 | redesigned-source |
 | `fantasy_sun_tomb` | 7334 | existing-candidate |
-| `fantasy_sundial_plaza` | 6113 | existing-candidate |
+| `fantasy_sundial_plaza` | 1869 | redesigned-source |
 | `fantasy_sunken_astrolabe` | 2230 | redesigned-source |
 | `fantasy_sunken_forum` | 9736 | existing-candidate |
 | `fantasy_surface_crystal_garden` | 3703 | redesigned-source |
 | `fantasy_tar_extractor` | 2328 | redesigned-source |
-| `fantasy_termite_cathedral` | 5365 | existing-candidate |
+| `fantasy_termite_cathedral` | 1145 | redesigned-source |
 | `fantasy_tidal_clock` | 1723 | redesigned-source |
 | `fantasy_tidal_trap` | 2268 | decorative-landform |
 | `fantasy_tide_chart_house` | 25163 | existing-candidate |
