@@ -32,6 +32,7 @@ features:
     - FANTASY_NET_LOFTS
     - FANTASY_FISHING_BLINDS
     - FANTASY_ROPE_BRIDGES
+    - FANTASY_HARBOR_GUILDHALLS
 
 attributes:
   minecraft:visual/fog_color: '#78969a'
