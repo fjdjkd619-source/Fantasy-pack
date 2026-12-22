@@ -40,4 +40,4 @@ The audit:
 
 These checks establish source-level coordinate and loop properties only. They do not compile TerraScript, prove target-version block registry compatibility, load the configs in Terra, generate chunks, measure CPU/heap/time, test cross-chunk behavior, or visually inspect either structure. Runtime and visual acceptance remain pending.
 
-The two roots remain `existing-candidate` until the integrated CI audit and a full source/design review are complete. No structure acceptance counter is increased by this report.
+Both roots are now `source-reviewed` in the manifest after the integrated procedural audit passed and the architecture/adventure-landmark criteria were reviewed. Neither is runtime/visually accepted; no accepted counter is increased.
