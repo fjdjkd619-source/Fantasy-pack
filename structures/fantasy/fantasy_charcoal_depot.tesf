@@ -10,7 +10,7 @@ for (num y=2; y<=8; y=y+1) {
 for (num x=-8; x<=8; x=x+1) { block(x,9,-7,"minecraft:spruce_log",true); block(x,9,7,"minecraft:spruce_log",true); }
 // Two large kiln towers.
 for (num sx=-1; sx<=1; sx=sx+2) {
-  for (num x=0; x<=5; x=x+1) { for (num z=0; z<=5; z=z+1) { block(sx*(8+x),1,sz*0+z-3,"minecraft:stone_bricks",true); } }
+  for (num x=0; x<=5; x=x+1) { for (num z=0; z<=5; z=z+1) { block(sx*(8+x),1,z-3,"minecraft:stone_bricks",true); } }
   for (num y=2; y<=10; y=y+1) {
     for (num x=0; x<=5; x=x+1) { block(sx*(8+x),y,-3,"minecraft:stone_bricks",true); block(sx*(8+x),y,2,"minecraft:stone_bricks",true); }
     for (num z=-2; z<=1; z=z+1) { block(sx*8,y,z,"minecraft:stone_bricks",true); block(sx*13,y,z,"minecraft:stone_bricks",true); }
