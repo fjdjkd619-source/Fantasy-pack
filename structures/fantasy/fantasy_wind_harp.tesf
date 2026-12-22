@@ -1,7 +1,7 @@
 // R16 redesign: monumental wind-harp sanctuary with four 17-block pylons,
 // cross-braced resonator frames, a central plinth and surrounding court.
 for (num x=-14; x<=14; x=x+1) { for (num z=-14; z<=14; z=z+1) { block(x,0,z,"minecraft:cut_sandstone",true); } }
-for (num x=-11; x<=11; x=x+1) { for (num z=-11; z<=11; z=z+1) { if (x*x+z*z<=121) { block(x,1,z,"minecraft:smooth_sandstone",true); } } }
+for (num x=-11; x<=11; x=x+1) { for (num z=-11; z<=11; z=z+1) { if ((x*x+z*z)<=121) { block(x,1,z,"minecraft:smooth_sandstone",true); } } }
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) {
   for (num y=2; y<=18; y=y+1) { block(sx*9,y,sz*9,"minecraft:cut_sandstone",true); block(sx*10,y,sz*9,"minecraft:cut_sandstone",true); block(sx*9,y,sz*10,"minecraft:cut_sandstone",true); }
   for (num x=0; x<=2; x=x+1) { for (num z=0; z<=2; z=z+1) { block(sx*(9+x),19,sz*(9+z),"minecraft:chiseled_sandstone",true); } }
