@@ -1,0 +1,49 @@
+name: R16 config pack release archive
+
+on:
+  push:
+    branches:
+      - r16/fantasy-content-completion
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact R16 source revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Build clean Terra config-pack archive
+        run: |
+          python tools/package_r16_config_pack.py \
+            --output dist/Fantasy-R16-config-pack.zip \
+            --pack-folder Fantasy-R16 \
+            --source-revision "$GITHUB_SHA"
+      - name: Verify archive layout
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          p = Path("dist/Fantasy-R16-config-pack.zip")
+          with ZipFile(p) as z:
+              names = z.namelist()
+              assert "Fantasy-R16/pack.yml" in names
+              for folder in ("biomes", "biome-distribution", "features", "math", "palettes", "structures"):
+                  assert any(n.startswith(f"Fantasy-R16/{folder}/") for n in names), folder
+              forbidden = ("Fantasy-R16/docs/", "Fantasy-R16/reports/", "Fantasy-R16/tools/", "Fantasy-R16/.github/")
+              assert not any(n.startswith(forbidden) for n in names)
+              print(f"Archive layout OK: {len(names)} files, {p.stat().st_size} bytes")
+          PY
+      - name: Upload ready-to-download config pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: Fantasy-R16-config-pack
+          path: |
+            dist/Fantasy-R16-config-pack.zip
+            dist/Fantasy-R16-config-pack.zip.sha256
+          if-no-files-found: error
+          retention-days: 90
