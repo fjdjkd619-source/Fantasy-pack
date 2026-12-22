@@ -27,7 +27,7 @@ for (num y=2; y<=6; y=y+1) {
 }
 // Orchid beds and central reflecting pool.
 for (num x=-6; x<=6; x=x+3) { for (num z=-6; z<=6; z=z+3) { block(x,2,z,"minecraft:water",true); } }
-for (num x=-4; x<=4; x=x+2) { for (num z=-4; z<=4; z=z+2) { block(x,2,z,"minecraft:flowering_azalea_leaves",true); } }
+for (num x=-4; x<=4; x=x+2) { for (num z=-4; z<=4; z=z+2) { block(x,2,z,"minecraft:oak_leaves",true); } }
 // Bell tower on the eastern corner.
 for (num y=2; y<=18; y=y+1) { block(12,y,-12,"minecraft:stone_bricks",true); block(15,y,-12,"minecraft:stone_bricks",true); block(12,y,-9,"minecraft:stone_bricks",true); block(15,y,-9,"minecraft:stone_bricks",true); }
 for (num x=12; x<=15; x=x+1) { block(x,19,-13,"minecraft:polished_andesite",true); block(x,19,-8,"minecraft:polished_andesite",true); }
