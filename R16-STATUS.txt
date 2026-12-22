@@ -211,3 +211,8 @@ R16 continuation — thirteenth structure tranche:
 - Rebuilt caravan camp, sunken forum and spring bathhouse as large regional complexes.
 - Three scripts passed delimiter checks; feature spacing set to 1408.
 - Total source redesigns documented: 90. Ten natural/decorative props excluded; 60 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — fourteenth structure tranche:
+- Rebuilt hanging garden, glasshouse, moon pavilion, star dome and snow labyrinth.
+- Five scripts passed delimiter and common BlockEntity-ID scans; feature spacing set to 1408.
+- Total source redesigns documented: 95. Ten natural/decorative props excluded; 55 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
