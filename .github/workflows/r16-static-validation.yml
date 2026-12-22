@@ -36,10 +36,12 @@ jobs:
         run: python -m pip install --disable-pip-version-check pyyaml
       - name: Validate YAML references and TerraScript source structure
         run: python tools/validate_r16.py --report reports/r16-static-validation.json
+      - name: Audit the 30 ordinary + 30 rare/fantasy biome scope
+        run: python tools/audit_r16_biome_60_scope.py --report reports/r16-biome-60-scope-audit.json
       - name: Upload static validation report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: r16-static-validation
-          path: reports/r16-static-validation.json
+          path: |\n            reports/r16-static-validation.json\n            reports/r16-biome-60-scope-audit.json
           if-no-files-found: ignore
