@@ -167,3 +167,8 @@ R16 continuation — fourth structure tranche:
 - Rebuilt reed weaver, cliff kiln, ice dock, frost throne, magma conduit, tar extractor and charcoal depot as larger regional complexes.
 - Expanded structure distributor spacing to 1408 blocks for these seven large footprints.
 - Total identified source redesigns documented: 32. Accepted structures 0/150; accepted biomes 0/60 pending full static/runtime/visual evidence.
+
+R16 continuation — fifth structure tranche:
+- Rebuilt root library, orchid cloister, mangrove boardwalk and rain court as substantial complexes.
+- Four new scripts passed delimiter checks and a scan for common BlockEntity block IDs.
+- Total identified source redesigns documented: 36. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
