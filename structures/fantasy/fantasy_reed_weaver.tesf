@@ -1,82 +1,31 @@
-block(-4, 0, -2, "minecraft:oak_planks");
-block(-4, 0, -1, "minecraft:oak_planks");
-block(-4, 0, 0, "minecraft:oak_planks");
-block(-4, 0, 1, "minecraft:oak_planks");
-block(-4, 0, 2, "minecraft:oak_planks");
-block(-3, 0, -2, "minecraft:oak_planks");
-block(-3, 0, -1, "minecraft:oak_planks");
-block(-3, 0, 0, "minecraft:oak_planks");
-block(-3, 0, 1, "minecraft:oak_planks");
-block(-3, 0, 2, "minecraft:oak_planks");
-block(-2, 0, -2, "minecraft:oak_planks");
-block(-2, 0, -1, "minecraft:oak_planks");
-block(-2, 0, 0, "minecraft:oak_planks");
-block(-2, 0, 1, "minecraft:oak_planks");
-block(-2, 0, 2, "minecraft:oak_planks");
-block(-1, 0, -2, "minecraft:oak_planks");
-block(-1, 0, -1, "minecraft:oak_planks");
-block(-1, 0, 0, "minecraft:oak_planks");
-block(-1, 0, 1, "minecraft:oak_planks");
-block(-1, 0, 2, "minecraft:oak_planks");
-block(0, 0, -2, "minecraft:oak_planks");
-block(0, 0, -1, "minecraft:oak_planks");
-block(0, 0, 0, "minecraft:oak_planks");
-block(0, 0, 1, "minecraft:oak_planks");
-block(0, 0, 2, "minecraft:oak_planks");
-block(1, 0, -2, "minecraft:oak_planks");
-block(1, 0, -1, "minecraft:oak_planks");
-block(1, 0, 0, "minecraft:oak_planks");
-block(1, 0, 1, "minecraft:oak_planks");
-block(1, 0, 2, "minecraft:oak_planks");
-block(2, 0, -2, "minecraft:oak_planks");
-block(2, 0, -1, "minecraft:oak_planks");
-block(2, 0, 0, "minecraft:oak_planks");
-block(2, 0, 1, "minecraft:oak_planks");
-block(2, 0, 2, "minecraft:oak_planks");
-block(3, 0, -2, "minecraft:oak_planks");
-block(3, 0, -1, "minecraft:oak_planks");
-block(3, 0, 0, "minecraft:oak_planks");
-block(3, 0, 1, "minecraft:oak_planks");
-block(3, 0, 2, "minecraft:oak_planks");
-block(4, 0, -2, "minecraft:oak_planks");
-block(4, 0, -1, "minecraft:oak_planks");
-block(4, 0, 0, "minecraft:oak_planks");
-block(4, 0, 1, "minecraft:oak_planks");
-block(4, 0, 2, "minecraft:oak_planks");
-block(-3, 1, -1, "minecraft:oak_log");
-block(3, 1, -1, "minecraft:oak_log");
-block(-3, 1, 1, "minecraft:oak_planks");
-block(-2, 1, 1, "minecraft:oak_planks");
-block(-1, 1, 1, "minecraft:oak_planks");
-block(0, 1, 1, "minecraft:oak_planks");
-block(1, 1, 1, "minecraft:oak_planks");
-block(2, 1, 1, "minecraft:oak_planks");
-block(3, 1, 1, "minecraft:crafting_table");
-block(-3, 2, -1, "minecraft:oak_log");
-block(3, 2, -1, "minecraft:oak_log");
-block(-2, 2, -1, "minecraft:green_wool");
-block(-1, 2, -1, "minecraft:yellow_wool");
-block(0, 2, -1, "minecraft:green_wool");
-block(1, 2, -1, "minecraft:yellow_wool");
-block(2, 2, -1, "minecraft:green_wool");
-block(-3, 3, -1, "minecraft:oak_log");
-block(3, 3, -1, "minecraft:oak_log");
-block(-2, 3, -1, "minecraft:green_wool");
-block(-1, 3, -1, "minecraft:yellow_wool");
-block(0, 3, -1, "minecraft:green_wool");
-block(1, 3, -1, "minecraft:yellow_wool");
-block(2, 3, -1, "minecraft:green_wool");
-block(-3, 4, -1, "minecraft:oak_log");
-block(3, 4, -1, "minecraft:oak_log");
-block(-2, 4, -1, "minecraft:green_wool");
-block(-1, 4, -1, "minecraft:yellow_wool");
-block(0, 4, -1, "minecraft:green_wool");
-block(1, 4, -1, "minecraft:yellow_wool");
-block(2, 4, -1, "minecraft:green_wool");
-block(-3, 5, -1, "minecraft:oak_log[axis=x]");
-block(-2, 5, -1, "minecraft:oak_log[axis=x]");
-block(-1, 5, -1, "minecraft:oak_log[axis=x]");
-block(0, 5, -1, "minecraft:oak_log[axis=x]");
-block(1, 5, -1, "minecraft:oak_log[axis=x]");
-block(2, 5, -1, "minecraft:oak_log[axis=x]");
-block(3, 5, -1, "minecraft:oak_log[axis=x]");
+// R16 redesign: marsh reed-weaving compound with a long workshop hall,
+// drying galleries, reed beds, raised walkways and workers' cottages.
+for (num x=-15; x<=15; x=x+1) { for (num z=-13; z<=13; z=z+1) { block(x,0,z,"minecraft:mud_bricks",true); } }
+// Main weaving hall.
+for (num x=-7; x<=7; x=x+1) { for (num z=-6; z<=6; z=z+1) { block(x,1,z,"minecraft:mangrove_planks",true); } }
+for (num y=2; y<=8; y=y+1) {
+  for (num x=-7; x<=7; x=x+1) { block(x,y,-6,"minecraft:mangrove_planks",true); block(x,y,6,"minecraft:mangrove_planks",true); }
+  for (num z=-5; z<=5; z=z+1) { block(-7,y,z,"minecraft:mangrove_planks",true); block(7,y,z,"minecraft:mangrove_planks",true); }
+}
+for (num x=-2; x<=2; x=x+1) { for (num y=2; y<=5; y=y+1) { block(x,y,6,"minecraft:air",true); } }
+for (num x=-8; x<=8; x=x+1) { block(x,9,-7,"minecraft:spruce_log",true); block(x,9,7,"minecraft:spruce_log",true); }
+// Drying galleries with elevated racks.
+for (num sx=-1; sx<=1; sx=sx+2) {
+  for (num x=0; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(sx*(8+x),1,z,"minecraft:mud_bricks",true); } }
+  for (num y=2; y<=6; y=y+1) {
+    for (num z=-5; z<=5; z=z+1) { block(sx*8,y,z,"minecraft:mangrove_log",true); block(sx*13,y,z,"minecraft:mangrove_log",true); }
+    for (num x=9; x<=12; x=x+1) { block(sx*x,y,-5,"minecraft:mangrove_planks",true); block(sx*x,y,5,"minecraft:mangrove_planks",true); }
+  }
+  for (num x=9; x<=12; x=x+1) { for (num z=-4; z<=4; z=z+2) { block(sx*x,3,z,"minecraft:bamboo_block",true); } }
+}
+// Reed beds and shallow water channels.
+for (num x=-14; x<=14; x=x+1) { block(x,1,11,"minecraft:water",true); block(x,1,-11,"minecraft:water",true); }
+for (num x=-13; x<=13; x=x+3) { for (num z=-10; z<=-8; z=z+1) { block(x,1,z,"minecraft:mud",true); } }
+// Workers' cottages at the southern edge.
+for (num sx=-1; sx<=1; sx=sx+2) {
+  for (num x=0; x<=5; x=x+1) { for (num z=0; z<=5; z=z+1) { block(sx*(7+x),1,7+z,"minecraft:mangrove_planks",true); } }
+  for (num y=2; y<=5; y=y+1) {
+    for (num x=0; x<=5; x=x+1) { block(sx*(7+x),y,7,"minecraft:mangrove_planks",true); block(sx*(7+x),y,12,"minecraft:mangrove_planks",true); }
+    for (num z=8; z<=11; z=z+1) { block(sx*7,y,7+z-7,"minecraft:mangrove_planks",true); block(sx*12,y,7+z-7,"minecraft:mangrove_planks",true); }
+  }
+}
