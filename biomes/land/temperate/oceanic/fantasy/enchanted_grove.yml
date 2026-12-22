@@ -1,0 +1,62 @@
+id: ENCHANTED_GROVE
+type: BIOME
+extends:
+- ENVIRONMENT_LAND_TEMPERATE_OCEANIC
+- EQ_MULTI_TERRACED_LAND
+- CARVING_LAND
+- BASE
+color: $biomes/colors.yml:ENCHANTED_GROVE
+tags:
+- SPIDER_CAVES
+- USE_RIVER
+vanilla: minecraft:dark_forest
+palette:
+- GRASS_MOSSY: $meta.yml:top-y
+- MOSS_STONE: ${meta.yml:top-y} - 1
+- << meta.yml:palette-bottom
+features:
+  landforms:
+  - MOSSY_BOULDERS
+  - SMALL_MOSSY_BOULDER_PATCHES
+  - FANTASY_FLOATING_ISLANDS
+  - FANTASY_FLOATING_ISLANDS_SMALL
+  - FANTASY_FLOATING_ISLANDS_GIANT
+  flora:
+  - GRASS
+  - POPPY_PATCH
+  - DANDELION_PATCH
+  - BUSH
+  - ROSE_BUSH_PATCH
+  - PEONY_PATCH
+  - LILAC_PATCH
+  - LILY_OF_THE_VALLEY_PATCH
+  - LEAF_LITTER
+  trees:
+  - FANTASY_ELDER_TREE
+  - SPARSE_OAK_TREES
+  - SPARSE_FALLEN_OAK_TREES
+  - DENSE_OAK_TREE_PATCHES
+  structures:
+  - FANTASY_CHARCOAL_KILNS
+  - FANTASY_LAKES
+  - FANTASY_VILLAGES
+  - FANTASY_HOMESTEADS
+  - FANTASY_RUINED_WATCHTOWERS
+  - FANTASY_UNDERGROUND_CRYPTS
+  - FANTASY_UNDERGROUND_HALLS
+  - FANTASY_WATER_BRIDGES
+  - FANTASY_CASTLE_KEEPS
+  - FANTASY_ANCIENT_SANCTUARIES
+  - FANTASY_ANCIENT_CITIES
+  - FANTASY_ASTRAL_GATES
+  - FANTASY_FAIRY_RINGS
+attributes:
+  minecraft:visual/fog_color: '#4b5c53'
+  terra:biome/water_color: '#477a78'
+  minecraft:visual/water_fog_color: '#477a78'
+  minecraft:visual/sky_color: '#627b68'
+  terra:biome/grass_color: '#668b57'
+  terra:biome/foliage_color: '#4b7951'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.55
+  terra:biome/downfall: 0.8

@@ -1,0 +1,100 @@
+{
+  "iteration": 17,
+  "scope": "dedicated upper/deepslate geological palette pairs for three additional fantasy cave biomes",
+  "palette_files": [
+    [
+      "FANTASY_ABYSSAL_DEEPSLATE",
+      "palettes/cave/fantasy-abyss/abyssal_deepslate.yml",
+      9
+    ],
+    [
+      "FANTASY_ABYSSAL_STONE",
+      "palettes/cave/fantasy-abyss/abyssal_stone.yml",
+      9
+    ],
+    [
+      "FANTASY_CRYSTAL_CAVERNS",
+      "palettes/cave/fantasy-crystal/crystal_caverns.yml",
+      9
+    ],
+    [
+      "FANTASY_CRYSTAL_CAVERNS_DEEPSLATE",
+      "palettes/cave/fantasy-crystal/crystal_caverns_deepslate.yml",
+      9
+    ],
+    [
+      "FANTASY_LUMEN_MYCOGLEN",
+      "palettes/cave/fantasy-lumen-mycoglen/lumen_mycoglen.yml",
+      10
+    ],
+    [
+      "FANTASY_LUMEN_MYCOGLEN_DEEPSLATE",
+      "palettes/cave/fantasy-lumen-mycoglen/lumen_mycoglen_deepslate.yml",
+      10
+    ],
+    [
+      "FANTASY_MOSS_GROTTO",
+      "palettes/cave/fantasy-moss-grotto/moss_grotto.yml",
+      10
+    ],
+    [
+      "FANTASY_MOSS_GROTTO_DEEPSLATE",
+      "palettes/cave/fantasy-moss-grotto/moss_grotto_deepslate.yml",
+      10
+    ],
+    [
+      "FANTASY_ROOTWOUND_HOLLOW",
+      "palettes/cave/fantasy-rootwound/rootwound_hollow.yml",
+      10
+    ],
+    [
+      "FANTASY_ROOTWOUND_HOLLOW_DEEPSLATE",
+      "palettes/cave/fantasy-rootwound/rootwound_hollow_deepslate.yml",
+      10
+    ]
+  ],
+  "bindings": [
+    {
+      "biome_file": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "palette_id": "FANTASY_MOSS_GROTTO",
+      "palette_file": "palettes/cave/fantasy-moss-grotto/moss_grotto.yml",
+      "layer": "top-y"
+    },
+    {
+      "biome_file": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "palette_id": "FANTASY_MOSS_GROTTO_DEEPSLATE",
+      "palette_file": "palettes/cave/fantasy-moss-grotto/moss_grotto_deepslate.yml",
+      "layer": "deepslate-top"
+    },
+    {
+      "biome_file": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "palette_id": "LUMEN_MYCOGLEN",
+      "palette_file": "palettes/cave/fantasy-lumen-mycoglen/lumen_mycoglen.yml",
+      "layer": "top-y"
+    },
+    {
+      "biome_file": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "palette_id": "LUMEN_MYCOGLEN_DEEPSLATE",
+      "palette_file": "palettes/cave/fantasy-lumen-mycoglen/lumen_mycoglen_deepslate.yml",
+      "layer": "deepslate-top"
+    },
+    {
+      "biome_file": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "palette_id": "FANTASY_ROOTWOUND_HOLLOW",
+      "palette_file": "palettes/cave/fantasy-rootwound/rootwound_hollow.yml",
+      "layer": "top-y"
+    },
+    {
+      "biome_file": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "palette_id": "FANTASY_ROOTWOUND_HOLLOW_DEEPSLATE",
+      "palette_file": "palettes/cave/fantasy-rootwound/rootwound_hollow_deepslate.yml",
+      "layer": "deepslate-top"
+    }
+  ],
+  "all_ids_unique": true,
+  "all_material_ids_found_in_existing_pack_sources": true,
+  "limitations": [
+    "Textual source presence is not a target Bedrock runtime registry check.",
+    "Terra palette interpolation, vertical layer semantics, chunk-boundary continuity, and visual appearance remain unverified."
+  ]
+}

@@ -1,0 +1,45 @@
+id: COLD_RIVER
+type: BIOME
+extends:
+  - RIVER_DRIPSTONE
+  - ENVIRONMENT_MARINE_RIVER_COLD
+  - EQ_GLOBAL_RIVER
+  - CARVING_OCEAN
+  - BASE
+color: $biomes/colors.yml:COLD_RIVER
+
+vanilla: minecraft:river
+
+palette:
+  - GRASS: $meta.yml:top-y
+  - MUDDY_BEACH: ${meta.yml:ocean-level} + 3
+  - << meta.yml:palette-bottom
+
+slant:
+  - threshold: 0.8
+    palette:
+      - GRASS: $meta.yml:top-y
+      - MUDDY_BEACH: ${meta.yml:ocean-level} - 1
+      - << meta.yml:palette-bottom
+  - threshold: 0.5
+    palette:
+      - BLOCK:minecraft:stone: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - FERNS
+    - GRASS
+  landforms:
+    - RIVER_BOULDERS
+
+attributes:
+  minecraft:visual/fog_color: '#a7b9c8'
+  terra:biome/water_color: '#7896a8'
+  minecraft:visual/water_fog_color: '#7896a8'
+  minecraft:visual/sky_color: '#9bb3c2'
+  terra:biome/grass_color: '#849eac'
+  terra:biome/foliage_color: '#7893a2'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: -0.35
+  terra:biome/downfall: 0.42

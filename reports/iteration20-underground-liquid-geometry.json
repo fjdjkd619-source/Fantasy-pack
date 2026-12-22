@@ -1,0 +1,163 @@
+{
+  "iteration": 20,
+  "scope": "static geometry and source-level workload bounds for four liquid TESF structures; no source geometry modified",
+  "records": [
+    {
+      "id": "large_underground_water_lake",
+      "file": "structures/geological/large_underground_water_lake.tesf",
+      "kind": "lake",
+      "radius_range": [
+        4.5,
+        5.49
+      ],
+      "warp": 3,
+      "length_range": [
+        0,
+        0
+      ],
+      "squish_lower_bound": 1.0,
+      "conservative_horizontal_half_extent_blocks": 8.49,
+      "conservative_vertical_half_extent_blocks": 8.49,
+      "conservative_cross_section_loop_bound": 4913,
+      "conservative_total_inner_loop_bound": 4913,
+      "sampler_calls_per_inner_iteration": 3,
+      "estimated_sampler_call_upper_bound": 14739,
+      "getBlock_calls_per_inner_iteration": 0,
+      "check_calls_per_inner_iteration": 1,
+      "uses_origin_coordinates_in_sampler": true,
+      "uses_offset_coordinates_for_writes": false,
+      "notes": [],
+      "feature_id": "UNDERGROUND_WATER_LAKES",
+      "feature_file": "features/geological/underground_water_lakes.yml",
+      "distributor": {
+        "type": "PADDED_GRID",
+        "width": 33,
+        "padding": 87,
+        "salt": 1146
+      },
+      "padding_minus_horizontal_extent": 78.51
+    },
+    {
+      "id": "large_underground_lava_lake",
+      "file": "structures/geological/large_underground_lava_lake.tesf",
+      "kind": "lake",
+      "radius_range": [
+        5.0,
+        7.97
+      ],
+      "warp": 3,
+      "length_range": [
+        0,
+        0
+      ],
+      "squish_lower_bound": 1.0,
+      "conservative_horizontal_half_extent_blocks": 10.97,
+      "conservative_vertical_half_extent_blocks": 10.97,
+      "conservative_cross_section_loop_bound": 10648,
+      "conservative_total_inner_loop_bound": 10648,
+      "sampler_calls_per_inner_iteration": 3,
+      "estimated_sampler_call_upper_bound": 31944,
+      "getBlock_calls_per_inner_iteration": 4,
+      "check_calls_per_inner_iteration": 1,
+      "uses_origin_coordinates_in_sampler": true,
+      "uses_offset_coordinates_for_writes": false,
+      "notes": [],
+      "feature_id": "UNDERGROUND_LAVA_LAKES",
+      "feature_file": "features/geological/underground_lava_lakes.yml",
+      "distributor": {
+        "type": "PADDED_GRID",
+        "width": 33,
+        "padding": 87,
+        "salt": 5368
+      },
+      "padding_minus_horizontal_extent": 76.03
+    },
+    {
+      "id": "underground_water_stream",
+      "file": "structures/geological/underground_water_stream.tesf",
+      "kind": "stream",
+      "radius_range": [
+        4.5,
+        5.49
+      ],
+      "warp": 3,
+      "length_range": [
+        10,
+        21
+      ],
+      "squish_lower_bound": 1.0,
+      "conservative_horizontal_half_extent_blocks": 18.99,
+      "conservative_vertical_half_extent_blocks": 8.49,
+      "conservative_cross_section_loop_bound": 4913,
+      "conservative_total_inner_loop_bound": 103173,
+      "sampler_calls_per_inner_iteration": 3,
+      "estimated_sampler_call_upper_bound": 309519,
+      "getBlock_calls_per_inner_iteration": 1,
+      "check_calls_per_inner_iteration": 1,
+      "uses_origin_coordinates_in_sampler": true,
+      "uses_offset_coordinates_for_writes": true,
+      "notes": [
+        "Conservative nested-loop bound exceeds 50,000 iterations per placement; profile before tuning or changing geometry."
+      ],
+      "feature_id": "UNDERGROUND_WATER_STREAMS",
+      "feature_file": "features/geological/underground_water_streams.yml",
+      "distributor": {
+        "type": "PADDED_GRID",
+        "width": 23,
+        "padding": 47,
+        "salt": 5678
+      },
+      "padding_minus_horizontal_extent": 28.01
+    },
+    {
+      "id": "underground_lava_stream",
+      "file": "structures/geological/underground_lava_stream.tesf",
+      "kind": "stream",
+      "radius_range": [
+        4.5,
+        5.49
+      ],
+      "warp": 3,
+      "length_range": [
+        10,
+        21
+      ],
+      "squish_lower_bound": 1.0,
+      "conservative_horizontal_half_extent_blocks": 18.99,
+      "conservative_vertical_half_extent_blocks": 8.49,
+      "conservative_cross_section_loop_bound": 4913,
+      "conservative_total_inner_loop_bound": 103173,
+      "sampler_calls_per_inner_iteration": 3,
+      "estimated_sampler_call_upper_bound": 309519,
+      "getBlock_calls_per_inner_iteration": 2,
+      "check_calls_per_inner_iteration": 1,
+      "uses_origin_coordinates_in_sampler": true,
+      "uses_offset_coordinates_for_writes": true,
+      "notes": [
+        "Conservative nested-loop bound exceeds 50,000 iterations per placement; profile before tuning or changing geometry."
+      ],
+      "feature_id": "UNDERGROUND_LAVA_STREAMS",
+      "feature_file": "features/geological/underground_lava_streams.yml",
+      "distributor": {
+        "type": "PADDED_GRID",
+        "width": 23,
+        "padding": 47,
+        "salt": 6894
+      },
+      "padding_minus_horizontal_extent": 28.01
+    }
+  ],
+  "findings": [
+    "Stream structures repeat a warped cross-section along a randomized direction; the conservative horizontal bound includes radius, warp, and half-length.",
+    "The stream loop multiplies cross-section work by its longitudinal iteration count. The reported loop bounds are deliberately conservative estimates, not measured executed iterations.",
+    "Each inner iteration computes three simplex sampler values. This makes stream scripts a priority for controlled profiling on the target Terra runtime.",
+    "Structure writes are offset along the stream axis while the shape predicate is evaluated in the local cross-section coordinates; this appears intentional for a swept tube but needs visual/runtime confirmation.",
+    "Chunk-seam safety cannot be established from the script alone; it depends on Terra feature padding, structure execution bounds, and chunk scheduling semantics."
+  ],
+  "limitations": [
+    "Random integer endpoint semantics and TESF loop execution were not evaluated by a Terra interpreter.",
+    "No world metadata, block registry, fluid simulation, chunk scheduler, or runtime profiler was available.",
+    "The horizontal bounds assume the normalized direction vector has component magnitudes no greater than one.",
+    "No feature bindings, salts, or structure scripts were changed."
+  ]
+}

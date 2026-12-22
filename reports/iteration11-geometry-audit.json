@@ -1,0 +1,319 @@
+{
+  "iteration": 11,
+  "scope": "six newly authored structure roots only",
+  "static_only": true,
+  "errors": [],
+  "structures": [
+    {
+      "id": "fantasy_high_pass_monastery",
+      "path": "structures/fantasy/fantasy_high_pass_monastery.tesf",
+      "block_calls": 779,
+      "unique_block_ids": 21,
+      "block_ids": [
+        "minecraft:blue_orchid",
+        "minecraft:bookshelf",
+        "minecraft:bricks",
+        "minecraft:chiseled_stone_bricks",
+        "minecraft:coarse_dirt",
+        "minecraft:cobblestone",
+        "minecraft:dark_oak_planks",
+        "minecraft:iron_bars",
+        "minecraft:lantern",
+        "minecraft:moss_block",
+        "minecraft:oak_fence",
+        "minecraft:oak_log",
+        "minecraft:oak_planks",
+        "minecraft:polished_andesite",
+        "minecraft:quartz_block",
+        "minecraft:sea_lantern",
+        "minecraft:spruce_planks",
+        "minecraft:stone_brick_stairs",
+        "minecraft:stone_brick_wall",
+        "minecraft:stone_bricks",
+        "minecraft:water"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          11
+        ],
+        "z": [
+          -12,
+          8
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_ashen_sky_observatory",
+      "path": "structures/fantasy/fantasy_ashen_sky_observatory.tesf",
+      "block_calls": 550,
+      "unique_block_ids": 11,
+      "block_ids": [
+        "minecraft:amethyst_block",
+        "minecraft:basalt",
+        "minecraft:glass",
+        "minecraft:glowstone",
+        "minecraft:iron_bars",
+        "minecraft:polished_basalt",
+        "minecraft:polished_blackstone",
+        "minecraft:polished_blackstone_bricks",
+        "minecraft:quartz_block",
+        "minecraft:sea_lantern",
+        "minecraft:stone_brick_stairs"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -12,
+          12
+        ],
+        "y": [
+          0,
+          13
+        ],
+        "z": [
+          -12,
+          12
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_aspen_moot_hall",
+      "path": "structures/fantasy/fantasy_aspen_moot_hall.tesf",
+      "block_calls": 776,
+      "unique_block_ids": 9,
+      "block_ids": [
+        "minecraft:bookshelf",
+        "minecraft:chiseled_stone_bricks",
+        "minecraft:dark_oak_planks",
+        "minecraft:glass",
+        "minecraft:lantern",
+        "minecraft:oak_log",
+        "minecraft:oak_planks",
+        "minecraft:spruce_planks",
+        "minecraft:stone_bricks"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -10,
+          7
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "z": [
+          -6,
+          7
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_wraithbone_ossuary",
+      "path": "structures/fantasy/fantasy_wraithbone_ossuary.tesf",
+      "block_calls": 615,
+      "unique_block_ids": 8,
+      "block_ids": [
+        "minecraft:bone_block",
+        "minecraft:chiseled_deepslate",
+        "minecraft:cracked_deepslate_bricks",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:polished_deepslate",
+        "minecraft:sea_lantern",
+        "minecraft:soul_lantern"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "z": [
+          -8,
+          8
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_glasswind_wayhouse",
+      "path": "structures/fantasy/fantasy_glasswind_wayhouse.tesf",
+      "block_calls": 442,
+      "unique_block_ids": 16,
+      "block_ids": [
+        "minecraft:bookshelf",
+        "minecraft:cut_sandstone",
+        "minecraft:dark_oak_planks",
+        "minecraft:hay_block",
+        "minecraft:iron_bars",
+        "minecraft:iron_block",
+        "minecraft:lantern",
+        "minecraft:oak_log",
+        "minecraft:orange_wool",
+        "minecraft:polished_andesite",
+        "minecraft:red_sandstone",
+        "minecraft:sandstone",
+        "minecraft:smooth_sandstone",
+        "minecraft:spruce_planks",
+        "minecraft:water",
+        "minecraft:yellow_wool"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -8,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "z": [
+          -6,
+          7
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_tide_chart_house",
+      "path": "structures/fantasy/fantasy_tide_chart_house.tesf",
+      "block_calls": 545,
+      "unique_block_ids": 11,
+      "block_ids": [
+        "minecraft:blue_wool",
+        "minecraft:bookshelf",
+        "minecraft:dark_prismarine",
+        "minecraft:lantern",
+        "minecraft:light_blue_stained_glass",
+        "minecraft:polished_andesite",
+        "minecraft:prismarine_bricks",
+        "minecraft:quartz_block",
+        "minecraft:sea_lantern",
+        "minecraft:stone_brick_stairs",
+        "minecraft:white_wool"
+      ],
+      "unknown_to_existing_pack_registry": [],
+      "bounds": {
+        "x": [
+          -12,
+          12
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "z": [
+          -12,
+          12
+        ]
+      },
+      "status": "configured_unverified"
+    }
+  ],
+  "feature_links": [
+    {
+      "feature_id": "FANTASY_HIGH_PASS_MONASTERIES",
+      "target": "fantasy_high_pass_monastery",
+      "feature_path": "features/fantasy/high_pass_monasteries.yml",
+      "biomes": [
+        {
+          "biome": "SNOWY_MOUNTAINS",
+          "biome_path": "biomes/land/polar/tundra/mountain/snowy_mountains.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52611
+    },
+    {
+      "feature_id": "FANTASY_ASHEN_SKY_OBSERVATORIES",
+      "target": "fantasy_ashen_sky_observatory",
+      "feature_path": "features/fantasy/ashen_sky_observatories.yml",
+      "biomes": [
+        {
+          "biome": "FROSTFIRE_CALDERA",
+          "biome_path": "biomes/land/temperate/mediterranean/fantasy/frostfire_caldera.yml",
+          "registered": true
+        },
+        {
+          "biome": "OBSIDIAN_CROWN_RANGE",
+          "biome_path": "biomes/land/temperate/mediterranean/fantasy/obsidian_crown_range.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52613
+    },
+    {
+      "feature_id": "FANTASY_ASPEN_MOOT_HALLS",
+      "target": "fantasy_aspen_moot_hall",
+      "feature_path": "features/fantasy/aspen_moot_halls.yml",
+      "biomes": [
+        {
+          "biome": "BIRCH_FOREST",
+          "biome_path": "biomes/land/continental/monsoon_continental/forest/birch_forest.yml",
+          "registered": true
+        },
+        {
+          "biome": "GOLDEN_ASPEN_SANCTUM",
+          "biome_path": "biomes/land/continental/humid_continental/forest/golden_aspen_sanctum.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52617
+    },
+    {
+      "feature_id": "FANTASY_WRAITHBONE_OSSUARIES",
+      "target": "fantasy_wraithbone_ossuary",
+      "feature_path": "features/fantasy/wraithbone_ossuaries.yml",
+      "biomes": [
+        {
+          "biome": "WRAITHBONE_STEPPE",
+          "biome_path": "biomes/land/dry/cold_semi_arid/wraithbone_steppe.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52619
+    },
+    {
+      "feature_id": "FANTASY_GLASSWIND_WAYHOUSES",
+      "target": "fantasy_glasswind_wayhouse",
+      "feature_path": "features/fantasy/glasswind_wayhouses.yml",
+      "biomes": [
+        {
+          "biome": "GLASSWIND_BADLANDS",
+          "biome_path": "biomes/land/dry/desert/red/glasswind_badlands.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52621
+    },
+    {
+      "feature_id": "FANTASY_TIDE_CHART_HOUSES",
+      "target": "fantasy_tide_chart_house",
+      "feature_path": "features/fantasy/tide_chart_houses.yml",
+      "biomes": [
+        {
+          "biome": "SAPPHIRE_TIDAL_REACH",
+          "biome_path": "biomes/land/maritime/wet/sapphire_tidal_reach.yml",
+          "registered": true
+        }
+      ],
+      "salt": 52623
+    }
+  ],
+  "note": "No TerraScript compilation, block-registry check against the actual PNX server, terrain fit, inter-chunk, visual or gameplay acceptance is performed by this audit."
+}

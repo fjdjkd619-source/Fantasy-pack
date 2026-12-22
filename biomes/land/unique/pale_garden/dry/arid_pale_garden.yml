@@ -1,0 +1,56 @@
+id: ARID_PALE_GARDEN
+type: BIOME
+extends:
+  - ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID
+  - PALE_GARDEN
+color: $biomes/colors.yml:ARID_PALE_GARDEN
+
+vanilla: minecraft:pale_garden
+
+tags:
+  - RESIN_ROOTS
+  - USE_ARID_PALE_GARDEN_RIVER
+
+palette:
+  - SANDY_GRASS: $meta.yml:top-y
+  - SAND: ${meta.yml:ocean-level} - 1
+  - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - GRASS
+    - PALE_MOSS_CARPET
+    - EYEBLOSSOM_PATCH
+    - CAVE_GLOW_LICHEN
+    - CACTUS_SPARSE
+    - DEAD_BUSHES
+    - DRY_GRASS
+  trees:
+    - DEAD_PALE_FOREST_TREES
+    - DENSE_FALLEN_PALE_OAK_TREES
+    - PALE_OAK_BUSHES
+  landforms:
+    - PALE_MOSSY_BOULDERS
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+  structures:
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+
+attributes:
+  minecraft:visual/fog_color: '#b9a17d'
+  terra:biome/water_color: '#8aa6a5'
+  minecraft:visual/water_fog_color: '#8aa6a5'
+  minecraft:visual/sky_color: '#c6ad83'
+  terra:biome/grass_color: '#a58a58'
+  terra:biome/foliage_color: '#8c784d'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 1.45
+  terra:biome/downfall: 0.08

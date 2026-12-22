@@ -1,0 +1,25 @@
+{
+  "iteration": 22,
+  "scope": "source-level audit of duplicate block reads in underground_lava_stream.tesf",
+  "file": "structures/geological/underground_lava_stream.tesf",
+  "checks": {
+    "guarded_check_present": true,
+    "one_cached_existing_block_read": true,
+    "lava_exclusion_uses_cached_value": true,
+    "magma_exclusion_uses_cached_value": true,
+    "no_repeated_getblock_at_target": true
+  },
+  "summary": {
+    "guarded_getBlock_calls_before": 2,
+    "guarded_getBlock_calls_after": 1,
+    "reduction_percent": 50.0,
+    "check_guard_preserved": true,
+    "liquid_and_magma_exclusions_preserved": true,
+    "passed": true
+  },
+  "limitations": [
+    "This verifies source structure only; no TerraScript compile or runtime profiler was available.",
+    "The optimization preserves the AIR guard and both excluded block IDs, but assumes a stable block value during this synchronous branch.",
+    "No fluid placement, geometry, loop bounds, random parameters, sampler calls, feature bindings, salts, or biome registrations were changed."
+  ]
+}

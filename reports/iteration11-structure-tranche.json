@@ -1,0 +1,185 @@
+{
+  "iteration": 11,
+  "status": "configured_unverified",
+  "new_structures": [
+    {
+      "id": "fantasy_ashen_sky_observatory",
+      "file": "structures/fantasy/fantasy_ashen_sky_observatory.tesf",
+      "block_calls": 542,
+      "unique_block_ids": 10,
+      "bounds": {
+        "x": [
+          -12,
+          12
+        ],
+        "y": [
+          0,
+          13
+        ],
+        "z": [
+          -12,
+          12
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_aspen_moot_hall",
+      "file": "structures/fantasy/fantasy_aspen_moot_hall.tesf",
+      "block_calls": 776,
+      "unique_block_ids": 9,
+      "bounds": {
+        "x": [
+          -10,
+          7
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "z": [
+          -6,
+          7
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_glasswind_wayhouse",
+      "file": "structures/fantasy/fantasy_glasswind_wayhouse.tesf",
+      "block_calls": 448,
+      "unique_block_ids": 16,
+      "bounds": {
+        "x": [
+          -8,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "z": [
+          -6,
+          7
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_high_pass_monastery",
+      "file": "structures/fantasy/fantasy_high_pass_monastery.tesf",
+      "block_calls": 733,
+      "unique_block_ids": 21,
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          11
+        ],
+        "z": [
+          -12,
+          8
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_tide_chart_house",
+      "file": "structures/fantasy/fantasy_tide_chart_house.tesf",
+      "block_calls": 539,
+      "unique_block_ids": 10,
+      "bounds": {
+        "x": [
+          -12,
+          12
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "z": [
+          -12,
+          12
+        ]
+      },
+      "status": "configured_unverified"
+    },
+    {
+      "id": "fantasy_wraithbone_ossuary",
+      "file": "structures/fantasy/fantasy_wraithbone_ossuary.tesf",
+      "block_calls": 615,
+      "unique_block_ids": 8,
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "z": [
+          -8,
+          8
+        ]
+      },
+      "status": "configured_unverified"
+    }
+  ],
+  "new_feature_configs": [
+    {
+      "id": "FANTASY_HIGH_PASS_MONASTERIES",
+      "target": "fantasy_high_pass_monastery",
+      "file": "features/fantasy/high_pass_monasteries.yml"
+    },
+    {
+      "id": "FANTASY_ASHEN_SKY_OBSERVATORIES",
+      "target": "fantasy_ashen_sky_observatory",
+      "file": "features/fantasy/ashen_sky_observatories.yml"
+    },
+    {
+      "id": "FANTASY_ASPEN_MOOT_HALLS",
+      "target": "fantasy_aspen_moot_hall",
+      "file": "features/fantasy/aspen_moot_halls.yml"
+    },
+    {
+      "id": "FANTASY_WRAITHBONE_OSSUARIES",
+      "target": "fantasy_wraithbone_ossuary",
+      "file": "features/fantasy/wraithbone_ossuaries.yml"
+    },
+    {
+      "id": "FANTASY_GLASSWIND_WAYHOUSES",
+      "target": "fantasy_glasswind_wayhouse",
+      "file": "features/fantasy/glasswind_wayhouses.yml"
+    },
+    {
+      "id": "FANTASY_TIDE_CHART_HOUSES",
+      "target": "fantasy_tide_chart_house",
+      "file": "features/fantasy/tide_chart_houses.yml"
+    }
+  ],
+  "biome_connections": {
+    "biomes/land/polar/tundra/mountain/snowy_mountains.yml": [
+      "FANTASY_HIGH_PASS_MONASTERIES"
+    ],
+    "biomes/land/temperate/mediterranean/fantasy/frostfire_caldera.yml": [
+      "FANTASY_ASHEN_SKY_OBSERVATORIES"
+    ],
+    "biomes/land/continental/monsoon_continental/forest/birch_forest.yml": [
+      "FANTASY_ASPEN_MOOT_HALLS"
+    ],
+    "biomes/land/dry/cold_semi_arid/wraithbone_steppe.yml": [
+      "FANTASY_WRAITHBONE_OSSUARIES"
+    ],
+    "biomes/land/dry/desert/red/glasswind_badlands.yml": [
+      "FANTASY_GLASSWIND_WAYHOUSES"
+    ],
+    "biomes/land/maritime/wet/sapphire_tidal_reach.yml": [
+      "FANTASY_TIDE_CHART_HOUSES"
+    ]
+  },
+  "acceptance_policy": "No new structure is counted as accepted until Terra/PNX runtime and in-world visual inspection are completed."
+}

@@ -1,0 +1,59 @@
+id: DESERT
+type: BIOME
+extends:
+  - COLOR_XERIC
+  - ENVIRONMENT_LAND_DRY_WHITE_DESERT
+  - EQ_GLOBAL_DUNES
+  - CARVING_LAND
+  - BASE
+color: $biomes/colors.yml:DESERT
+
+vanilla: minecraft:desert
+
+tags:
+  - LAND_CAVES
+  - USE_DESERT_RIVER
+
+palette:
+  - SAND: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+
+slant:
+  - threshold: 0.3
+    palette:
+      - BLOCK:minecraft:packed_mud: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - CACTUS_SPARSE
+    - DEAD_BUSHES
+    - DRY_GRASS
+  structures:
+    - MOB_ROOMS
+    - DESERT_WELLS
+    - SPARSE_FOSSILS
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+    - FANTASY_SUN_TOMBS
+  landforms:
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+
+attributes:
+  minecraft:visual/fog_color: '#b9a17d'
+  terra:biome/water_color: '#8aa6a5'
+  minecraft:visual/water_fog_color: '#8aa6a5'
+  minecraft:visual/sky_color: '#c6ad83'
+  terra:biome/grass_color: '#a58a58'
+  terra:biome/foliage_color: '#8c784d'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 1.45
+  terra:biome/downfall: 0.08

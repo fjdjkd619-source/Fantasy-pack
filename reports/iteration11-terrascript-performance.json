@@ -1,0 +1,1054 @@
+{
+  "static_only": true,
+  "warning": "Counts are source-level indicators, not runtime profiling. Inspect each predicate before replacing getBlock() with check().",
+  "totals": {
+    "terrascript_files": 447,
+    "files_with_getBlock": 104,
+    "getBlock_calls": 201,
+    "block_calls": 57257,
+    "check_calls": 289,
+    "nested_structure_calls": 354
+  },
+  "files_ranked_by_getBlock_calls": [
+    {
+      "file": "structures/misc/mob_room/mob_room.tesf",
+      "bytes": 7433,
+      "block_calls": 8,
+      "getBlock_calls": 12,
+      "check_calls": 15,
+      "nested_structure_calls": 8,
+      "if_count": 36,
+      "for_count": 27
+    },
+    {
+      "file": "structures/geological/carving/cave_carver.tesf",
+      "bytes": 9713,
+      "block_calls": 3,
+      "getBlock_calls": 10,
+      "check_calls": 4,
+      "nested_structure_calls": 0,
+      "if_count": 13,
+      "for_count": 12
+    },
+    {
+      "file": "structures/vegetation/crops/cocoa_bean.tesf",
+      "bytes": 712,
+      "block_calls": 1,
+      "getBlock_calls": 9,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 5,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/boulders/ocean/dark_ocean_boulder.tesf",
+      "bytes": 2231,
+      "block_calls": 1,
+      "getBlock_calls": 8,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 3
+    },
+    {
+      "file": "structures/geological/boulders/ocean/ocean_boulder.tesf",
+      "bytes": 1940,
+      "block_calls": 1,
+      "getBlock_calls": 8,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 3,
+      "for_count": 3
+    },
+    {
+      "file": "structures/geological/magma_smoke.tesf",
+      "bytes": 491,
+      "block_calls": 2,
+      "getBlock_calls": 8,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/volcanic/lava_tunnel.tesf",
+      "bytes": 8567,
+      "block_calls": 8,
+      "getBlock_calls": 7,
+      "check_calls": 0,
+      "nested_structure_calls": 2,
+      "if_count": 29,
+      "for_count": 7
+    },
+    {
+      "file": "structures/geological/amethyst-geode/place_crystals.tesf",
+      "bytes": 1074,
+      "block_calls": 1,
+      "getBlock_calls": 6,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 11,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/resin_clump.tesf",
+      "bytes": 971,
+      "block_calls": 2,
+      "getBlock_calls": 6,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/mangrove/mangrove_tree_procedural.tesf",
+      "bytes": 9393,
+      "block_calls": 7,
+      "getBlock_calls": 5,
+      "check_calls": 0,
+      "nested_structure_calls": 8,
+      "if_count": 17,
+      "for_count": 13
+    },
+    {
+      "file": "structures/geological/giant_clam_procedural.tesf",
+      "bytes": 3244,
+      "block_calls": 1,
+      "getBlock_calls": 4,
+      "check_calls": 0,
+      "nested_structure_calls": 1,
+      "if_count": 9,
+      "for_count": 5
+    },
+    {
+      "file": "structures/geological/large_underground_lava_lake.tesf",
+      "bytes": 2417,
+      "block_calls": 3,
+      "getBlock_calls": 4,
+      "check_calls": 1,
+      "nested_structure_calls": 4,
+      "if_count": 7,
+      "for_count": 3
+    },
+    {
+      "file": "structures/misc/phantom_nest/phantom_nest.tesf",
+      "bytes": 775,
+      "block_calls": 2,
+      "getBlock_calls": 4,
+      "check_calls": 0,
+      "nested_structure_calls": 1,
+      "if_count": 2,
+      "for_count": 2
+    },
+    {
+      "file": "structures/misc/bee-nest/large_bee_nest.tesf",
+      "bytes": 5079,
+      "block_calls": 3,
+      "getBlock_calls": 3,
+      "check_calls": 0,
+      "nested_structure_calls": 8,
+      "if_count": 8,
+      "for_count": 12
+    },
+    {
+      "file": "structures/vegetation/trees/pale-oak/fallen_pale_oak_tree_procedural.tesf",
+      "bytes": 3719,
+      "block_calls": 9,
+      "getBlock_calls": 3,
+      "check_calls": 10,
+      "nested_structure_calls": 0,
+      "if_count": 13,
+      "for_count": 8
+    },
+    {
+      "file": "structures/misc/web/large_procedural_cobweb.tesf",
+      "bytes": 1977,
+      "block_calls": 2,
+      "getBlock_calls": 3,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 8,
+      "for_count": 4
+    },
+    {
+      "file": "structures/misc/web/web_cross_strand.tesf",
+      "bytes": 1339,
+      "block_calls": 1,
+      "getBlock_calls": 3,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 4,
+      "for_count": 5
+    },
+    {
+      "file": "structures/vegetation/pale_hanging_moss.tesf",
+      "bytes": 465,
+      "block_calls": 1,
+      "getBlock_calls": 3,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 1
+    },
+    {
+      "file": "structures/geological/hornito.tesf",
+      "bytes": 4989,
+      "block_calls": 9,
+      "getBlock_calls": 2,
+      "check_calls": 9,
+      "nested_structure_calls": 1,
+      "if_count": 20,
+      "for_count": 6
+    },
+    {
+      "file": "structures/geological/carving/cave_entrance.tesf",
+      "bytes": 3817,
+      "block_calls": 1,
+      "getBlock_calls": 2,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 12,
+      "for_count": 5
+    },
+    {
+      "file": "structures/geological/underground_lava_stream.tesf",
+      "bytes": 3749,
+      "block_calls": 3,
+      "getBlock_calls": 2,
+      "check_calls": 1,
+      "nested_structure_calls": 12,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/dark-oak/fallen_large_dark_oak_tree_procedural.tesf",
+      "bytes": 3594,
+      "block_calls": 7,
+      "getBlock_calls": 2,
+      "check_calls": 10,
+      "nested_structure_calls": 2,
+      "if_count": 15,
+      "for_count": 8
+    },
+    {
+      "file": "structures/misc/procedural_cobweb.tesf",
+      "bytes": 3375,
+      "block_calls": 3,
+      "getBlock_calls": 2,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 12,
+      "for_count": 5
+    },
+    {
+      "file": "structures/geological/boulders/molten_rock.tesf",
+      "bytes": 1928,
+      "block_calls": 7,
+      "getBlock_calls": 2,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 3,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/pale-oak/creaking_heart.tesf",
+      "bytes": 742,
+      "block_calls": 3,
+      "getBlock_calls": 2,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 4,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/fossils/fossil_skull.tesf",
+      "bytes": 721,
+      "block_calls": 0,
+      "getBlock_calls": 2,
+      "check_calls": 0,
+      "nested_structure_calls": 5,
+      "if_count": 5,
+      "for_count": 3
+    },
+    {
+      "file": "structures/geological/clam_pearl.tesf",
+      "bytes": 627,
+      "block_calls": 1,
+      "getBlock_calls": 2,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/trees/dragon_blood_procedural.tesf",
+      "bytes": 15008,
+      "block_calls": 11,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 4,
+      "if_count": 25,
+      "for_count": 29
+    },
+    {
+      "file": "structures/vegetation/trees/baobab/great_baobab_tree_tunnel.tesf",
+      "bytes": 4185,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 2,
+      "if_count": 13,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/azalea/great_azalea_tree_tunnel.tesf",
+      "bytes": 4183,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 2,
+      "if_count": 13,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/mushrooms/great/great_mushroom_tunnel.tesf",
+      "bytes": 4179,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 2,
+      "if_count": 13,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/pale-oak/weeping_willow/weeping_willow_tree_tunnel.tesf",
+      "bytes": 4167,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 2,
+      "if_count": 13,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/pine/fallen_large_pine_tree_procedural.tesf",
+      "bytes": 3582,
+      "block_calls": 7,
+      "getBlock_calls": 1,
+      "check_calls": 9,
+      "nested_structure_calls": 2,
+      "if_count": 14,
+      "for_count": 8
+    },
+    {
+      "file": "structures/geological/underground_water_stream.tesf",
+      "bytes": 3567,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 12,
+      "if_count": 6,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/jungle/fallen_large_jungle_tree_procedural.tesf",
+      "bytes": 3419,
+      "block_calls": 7,
+      "getBlock_calls": 1,
+      "check_calls": 9,
+      "nested_structure_calls": 2,
+      "if_count": 13,
+      "for_count": 8
+    },
+    {
+      "file": "structures/vegetation/trees/fallen_baobab_tree_procedural.tesf",
+      "bytes": 3398,
+      "block_calls": 4,
+      "getBlock_calls": 1,
+      "check_calls": 9,
+      "nested_structure_calls": 0,
+      "if_count": 11,
+      "for_count": 10
+    },
+    {
+      "file": "structures/misc/web/spider_nest.tesf",
+      "bytes": 2992,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 5,
+      "for_count": 9
+    },
+    {
+      "file": "structures/vegetation/trees/swamp/fallen_swamp_tree_procedural.tesf",
+      "bytes": 2692,
+      "block_calls": 6,
+      "getBlock_calls": 1,
+      "check_calls": 3,
+      "nested_structure_calls": 1,
+      "if_count": 11,
+      "for_count": 7
+    },
+    {
+      "file": "structures/vegetation/trees/jungle/fallen_medium_jungle_tree_procedural.tesf",
+      "bytes": 2685,
+      "block_calls": 6,
+      "getBlock_calls": 1,
+      "check_calls": 3,
+      "nested_structure_calls": 1,
+      "if_count": 11,
+      "for_count": 7
+    },
+    {
+      "file": "structures/geological/slabs/red_sand_slabs.tesf",
+      "bytes": 2548,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/sand_slabs.tesf",
+      "bytes": 2454,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/coral/big-coral-procedurals/coral_tube_procedural.tesf",
+      "bytes": 2449,
+      "block_calls": 2,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 1,
+      "if_count": 9,
+      "for_count": 9
+    },
+    {
+      "file": "structures/geological/slabs/andesite_slabs.tesf",
+      "bytes": 2395,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/diorite_slabs.tesf",
+      "bytes": 2382,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/granite_slabs.tesf",
+      "bytes": 2382,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/stone_slabs.tesf",
+      "bytes": 2356,
+      "block_calls": 12,
+      "getBlock_calls": 1,
+      "check_calls": 5,
+      "nested_structure_calls": 0,
+      "if_count": 18,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/baobab/great_baobab_tree_branch.tesf",
+      "bytes": 2314,
+      "block_calls": 4,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 2,
+      "if_count": 11,
+      "for_count": 5
+    },
+    {
+      "file": "structures/vegetation/trees/oak/fallen_oak_tree_procedural.tesf",
+      "bytes": 1893,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 1,
+      "if_count": 10,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/aspen/fallen_aspen_tree_procedural.tesf",
+      "bytes": 1672,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/fallen_palm_tree_procedural.tesf",
+      "bytes": 1666,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/dark-oak/fallen_dark_oak_tree_procedural.tesf",
+      "bytes": 1657,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/pine/fallen_pine_tree_procedural.tesf",
+      "bytes": 1645,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/acacia/fallen_acacia_tree_procedural.tesf",
+      "bytes": 1639,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/cherry/fallen_cherry_tree_procedural.tesf",
+      "bytes": 1639,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/spruce/fallen_spruce_tree_procedural.tesf",
+      "bytes": 1639,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/trees/birch/fallen_birch_tree_procedural.tesf",
+      "bytes": 1636,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 2,
+      "nested_structure_calls": 0,
+      "if_count": 7,
+      "for_count": 4
+    },
+    {
+      "file": "structures/misc/bee-nest/honey_comb.tesf",
+      "bytes": 1533,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 4,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/big_dripleaf.tesf",
+      "bytes": 1503,
+      "block_calls": 6,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 9,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/sculk/is_sculk_replaceable.tesf",
+      "bytes": 1413,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/sculk/valid_sculk_vein.tesf",
+      "bytes": 1384,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 6,
+      "if_count": 9,
+      "for_count": 3
+    },
+    {
+      "file": "structures/vegetation/sculk/is_sculk_vein_placeable.tesf",
+      "bytes": 1199,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/dripstone/small_floor_pointed_dripstone.tesf",
+      "bytes": 1180,
+      "block_calls": 2,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 2
+    },
+    {
+      "file": "structures/geological/dripstone/large_ceiling_pointed_dripstone.tesf",
+      "bytes": 1175,
+      "block_calls": 2,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 2
+    },
+    {
+      "file": "structures/geological/dripstone/small_ceiling_pointed_dripstone.tesf",
+      "bytes": 1174,
+      "block_calls": 2,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 2
+    },
+    {
+      "file": "structures/geological/snow_forest_layers.tesf",
+      "bytes": 1167,
+      "block_calls": 10,
+      "getBlock_calls": 1,
+      "check_calls": 7,
+      "nested_structure_calls": 0,
+      "if_count": 9,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/is_rock.tesf",
+      "bytes": 1127,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/coral/coral_wall_fans.tesf",
+      "bytes": 1127,
+      "block_calls": 4,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 4,
+      "if_count": 10,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/sculk/underwater/water_sculk_vein.tesf",
+      "bytes": 1081,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 6,
+      "if_count": 8,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/snow_layers.tesf",
+      "bytes": 1045,
+      "block_calls": 7,
+      "getBlock_calls": 1,
+      "check_calls": 7,
+      "nested_structure_calls": 0,
+      "if_count": 8,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/sculk/underwater/sculk_upward_tendril.tesf",
+      "bytes": 834,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/sculk/underwater/small_sculk_upward_tendril.tesf",
+      "bytes": 817,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 4
+    },
+    {
+      "file": "structures/vegetation/small_dripleaf.tesf",
+      "bytes": 677,
+      "block_calls": 2,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 5,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/dripleaf_kelp.tesf",
+      "bytes": 615,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 5,
+      "for_count": 1
+    },
+    {
+      "file": "structures/misc/trail_ruin_remnants/trial_ruin_remnant.tesf",
+      "bytes": 613,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 1,
+      "if_count": 1,
+      "for_count": 2
+    },
+    {
+      "file": "structures/vegetation/coral/is_coral_placeable.tesf",
+      "bytes": 588,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/coral/coral_fans.tesf",
+      "bytes": 572,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/coral/coral_plants.tesf",
+      "bytes": 552,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 6,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/volcanic/is_lava_placeable.tesf",
+      "bytes": 548,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/is_snow_placeable.tesf",
+      "bytes": 487,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/crops/melon_patch.tesf",
+      "bytes": 458,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/trees/mangrove/propagule.tesf",
+      "bytes": 394,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 5,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/mushrooms/great/is_great_mushroom_plantable.tesf",
+      "bytes": 393,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/long_pale_hanging_moss.tesf",
+      "bytes": 359,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/is_leaf.tesf",
+      "bytes": 352,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/plantable.tesf",
+      "bytes": 341,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/is_log.tesf",
+      "bytes": 331,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/underwater/kelp.tesf",
+      "bytes": 318,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/underwater/kelp_low.tesf",
+      "bytes": 313,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/coral/big-coral-procedurals/is_coral.tesf",
+      "bytes": 282,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/coral/sea_pickle.tesf",
+      "bytes": 275,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/pale-oak/is_pale_oak_replaceable.tesf",
+      "bytes": 247,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/slabs/iceberg_snow_layers.tesf",
+      "bytes": 233,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/underwater/tall_seagrass.tesf",
+      "bytes": 216,
+      "block_calls": 3,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/pale-oak/weeping_willow/is_weeping_willow_plantable.tesf",
+      "bytes": 210,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/misc/bee-nest/honey_drip.tesf",
+      "bytes": 207,
+      "block_calls": 1,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 1
+    },
+    {
+      "file": "structures/vegetation/trees/dark-oak/is_dark_oak_replaceable.tesf",
+      "bytes": 167,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/is_cave_spawnable.tesf",
+      "bytes": 164,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/plantable_desert.tesf",
+      "bytes": 164,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 1,
+      "nested_structure_calls": 0,
+      "if_count": 2,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/azalea/is_great_azalea_plantable.tesf",
+      "bytes": 164,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/baobab/is_great_baobab_plantable.tesf",
+      "bytes": 164,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/trees/cherry/is_cherry_replaceable.tesf",
+      "bytes": 163,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/dripstone/is_dripstone_column_replaceable.tesf",
+      "bytes": 149,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/geological/is_stone_column_replaceable.tesf",
+      "bytes": 149,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    },
+    {
+      "file": "structures/vegetation/is_pale_oak_trunk.tesf",
+      "bytes": 131,
+      "block_calls": 0,
+      "getBlock_calls": 1,
+      "check_calls": 0,
+      "nested_structure_calls": 0,
+      "if_count": 1,
+      "for_count": 0
+    }
+  ]
+}

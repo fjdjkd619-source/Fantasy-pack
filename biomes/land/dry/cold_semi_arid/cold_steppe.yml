@@ -1,0 +1,67 @@
+id: COLD_STEPPE
+type: BIOME
+extends:
+  - ENVIRONMENT_LAND_DRY_COLD_SEMI_ARID
+  - EQ_LAND
+  - CARVING_LAND
+  - BASE
+color: $biomes/colors.yml:COLD_STEPPE
+
+tags:
+  - LAND_CAVES
+  - USE_RIVER
+
+vanilla: minecraft:taiga
+
+palette:
+  - PACKED_MUDDY_GRASS: $meta.yml:top-y
+  - << meta.yml:palette-underwater
+  - << meta.yml:palette-bottom
+
+slant-depth: 5
+
+slant:
+  - threshold: 0.8
+    palette:
+      - PACKED_MUDDY_GRASS: $meta.yml:top-y
+      - << meta.yml:palette-underwater
+      - << meta.yml:palette-bottom
+  - threshold: 0.4
+    palette:
+      - BLOCK:minecraft:packed_mud: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+  - threshold: 0.2
+    palette:
+      - BLOCK:minecraft:stone: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - GRASS
+    - DRY_GRASS
+    - SMALL_GRANITE_BOULDER_PATCHES
+  landforms:
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+  structures:
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+    - FANTASY_BURIAL_MOUNDS
+
+attributes:
+  minecraft:visual/fog_color: '#a7b9c8'
+  terra:biome/water_color: '#7896a8'
+  minecraft:visual/water_fog_color: '#7896a8'
+  minecraft:visual/sky_color: '#9bb3c2'
+  terra:biome/grass_color: '#849eac'
+  terra:biome/foliage_color: '#7893a2'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: -0.35
+  terra:biome/downfall: 0.42

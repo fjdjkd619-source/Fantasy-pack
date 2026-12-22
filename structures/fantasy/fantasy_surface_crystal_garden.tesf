@@ -1,0 +1,1 @@
+for(num i=0;i<9;i=i+1) { num a=i*2.4; num cx=cos(a)*(5+i*2); num cz=sin(a)*(5+i*2); num h=12+i*2; for(num y=0;y<=h;y=y+1) { num r=4-y/h*3; for(num x=-5;x<=5;x=x+1) { for(num z=-5;z<=5;z=z+1) { if(abs(x)+abs(z)<=r) { if(y<3) { block(cx+x,y,cz+z,"minecraft:calcite",true); } else { block(cx+x+y*0.16,y,cz+z,"minecraft:amethyst_block",true); } } } } } }

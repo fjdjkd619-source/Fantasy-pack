@@ -1,0 +1,762 @@
+{
+  "iteration": 14,
+  "scope": "biomes/cave/**/*.yml",
+  "count": 18,
+  "biomes": [
+    {
+      "id": "ANCIENT_CAVES",
+      "file": "biomes/cave/ancient_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "ANCIENT_CAVES",
+        "ANCIENT_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "ANCIENT_FLOWER_COVER"
+        ],
+        "preprocessors": [
+          "SUSPICIOUS_SAND_DEPOSITS",
+          "SUSPICIOUS_GRAVEL_DEPOSITS"
+        ],
+        "postprocessors": [
+          "TRIAL_RUIN_REMNANTS",
+          "SUSPICIOUS_SAND",
+          "SUSPICIOUS_GRAVEL"
+        ],
+        "landforms": [
+          "GREAT_BAOBAB_TREES",
+          "FOSSILS"
+        ],
+        "structures": [
+          "FANTASY_ABANDONED_MINES"
+        ]
+      },
+      "feature_count": 9,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 9
+    },
+    {
+      "id": "DEEP_DARK",
+      "file": "biomes/cave/deep_dark.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:deep_dark",
+      "palette_entries": [
+        "BLOCK:minecraft:stone",
+        "<< meta.yml:palette-bottom"
+      ],
+      "feature_groups": {
+        "preprocessors": [
+          "SCULK_WEBS",
+          "SCULK_PATCHES",
+          "SCULK_TENDRIL"
+        ],
+        "trees": [
+          "SCULK_BLOBS"
+        ],
+        "flora": [
+          "SCULK_FLORA"
+        ],
+        "structures": [
+          "FANTASY_ECHO_LABYRINTHS"
+        ]
+      },
+      "feature_count": 6,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 6
+    },
+    {
+      "id": "DEEP_DARK_GROVE",
+      "file": "biomes/cave/deep_dark_grove.yml",
+      "extends": [
+        "CAVE",
+        "EQ_GLOBAL_OCEAN",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:deep_dark",
+      "palette_entries": [
+        "DEEP_DARK_GROVE",
+        "DEEP_DARK_GROVE_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "preprocessors": [
+          "SCULK_WEBS",
+          "SCULK_PATCHES",
+          "SCULK_TENDRIL"
+        ],
+        "trees": [
+          "SCULK_BLOBS"
+        ],
+        "flora": [
+          "SCULK_FLORA",
+          "LARGE_CEILING_VINES_UNDERGROUND",
+          "LARGE_OAK_LEAF_VINES_UNDERGROUND",
+          "GRASS_CAVES"
+        ]
+      },
+      "feature_count": 8,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime.",
+        "Локальная группа structures отсутствует; наследование/размещение структур не подтверждено этим паспортом."
+      ],
+      "feature_refs_total": 8
+    },
+    {
+      "id": "DRIPSTONE_CAVES",
+      "file": "biomes/cave/dripstone_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "DRIPSTONE_CAVES",
+        "DRIPSTONE_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "preprocessors": [
+          "DRIPSTONE_COLUMNS",
+          "DRIPSTONE_CAVE_POOLS",
+          "CEILING_DRIPSTONE"
+        ],
+        "landforms": [
+          "DRIPSTONE_CAVES_LARGE_CEILING_DRIPSTONE",
+          "DRIPSTONE_CAVES_BOULDER_PATCHES"
+        ],
+        "flora": [
+          "DRIPSTONE_CAVES_CEILING_POINTED_DRIPSTONE",
+          "DRIPSTONE_CAVES_FLOOR_POINTED_DRIPSTONE"
+        ],
+        "structures": [
+          "FANTASY_FOSSIL_GALLERIES"
+        ]
+      },
+      "feature_count": 8,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 8
+    },
+    {
+      "id": "FANTASY_CRYSTAL_CAVES",
+      "file": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "ANCIENT_CAVES",
+        "ANCIENT_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "landforms": [
+          "FANTASY_CRYSTAL_CLUSTERS"
+        ],
+        "flora": [
+          "CAVE_SPORE_BLOSSOMS",
+          "CAVE_GLOW_BERRIES",
+          "SMALL_DRIPLEAF_CAVES",
+          "BIG_DRIPLEAF_CAVES"
+        ],
+        "structures": [
+          "FANTASY_UNDERGROUND_CRYPTS",
+          "FANTASY_UNDERGROUND_HALLS",
+          "FANTASY_UNDERGROUND_CATACOMBS",
+          "FANTASY_CRYSTAL_CHOIRS"
+        ]
+      },
+      "feature_count": 9,
+      "explicit_climate_fields": [
+        "minecraft:visual/fog_color",
+        "minecraft:visual/sky_color",
+        "minecraft:visual/water_fog_color",
+        "terra:biome/downfall",
+        "terra:biome/foliage_color",
+        "terra:biome/grass_color",
+        "terra:biome/has_precipitation",
+        "terra:biome/temperature",
+        "terra:biome/water_color"
+      ],
+      "climate_complete_explicitly": true,
+      "notes": [],
+      "feature_refs_total": 9
+    },
+    {
+      "id": "FANTASY_DEEPSLATE_ABYSS",
+      "file": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "ANCIENT_CAVES",
+        "ANCIENT_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "ANCIENT_FLOWER_COVER"
+        ],
+        "preprocessors": [
+          "SUSPICIOUS_SAND_DEPOSITS",
+          "SUSPICIOUS_GRAVEL_DEPOSITS"
+        ],
+        "postprocessors": [
+          "TRIAL_RUIN_REMNANTS",
+          "SUSPICIOUS_SAND",
+          "SUSPICIOUS_GRAVEL"
+        ],
+        "landforms": [
+          "FANTASY_CRYSTAL_CLUSTERS",
+          "FOSSILS"
+        ],
+        "structures": [
+          "FANTASY_UNDERGROUND_CRYPTS",
+          "FANTASY_UNDERGROUND_CATACOMBS",
+          "FANTASY_ABYSS_CHECKPOINTS"
+        ]
+      },
+      "feature_count": 11,
+      "explicit_climate_fields": [
+        "minecraft:visual/fog_color",
+        "minecraft:visual/sky_color",
+        "minecraft:visual/water_fog_color",
+        "terra:biome/downfall",
+        "terra:biome/foliage_color",
+        "terra:biome/grass_color",
+        "terra:biome/has_precipitation",
+        "terra:biome/temperature",
+        "terra:biome/water_color"
+      ],
+      "climate_complete_explicitly": true,
+      "notes": [],
+      "feature_refs_total": 11
+    },
+    {
+      "id": "FANTASY_MOSS_GROTTO",
+      "file": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:lush_caves",
+      "palette_entries": [
+        "LUSH_CAVES",
+        "LUSH_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "preprocessors": [
+          "LUSH_CAVE_WATER_POOLS"
+        ],
+        "landforms": [
+          "FANTASY_CRYSTAL_CLUSTERS",
+          "GREAT_AZALEA_TREES",
+          "LARGE_UNDERGROUND_BEE_NESTS"
+        ],
+        "flora": [
+          "LARGE_LEAF_VINES_UNDERGROUND",
+          "MOSS_CARPET",
+          "CAVE_GLOW_BERRIES",
+          "CAVE_SPORE_BLOSSOMS",
+          "SMALL_DRIPLEAF_CAVES",
+          "BIG_DRIPLEAF_CAVES",
+          "GRASS_CAVES",
+          "AZALEA_BLOCK",
+          "FLOWERING_AZALEA_BLOCK"
+        ],
+        "structures": [
+          "FANTASY_UNDERGROUND_HALLS",
+          "FANTASY_SPORE_TERRACES"
+        ],
+        "postprocessors": [
+          "HONEY_DRIPS"
+        ]
+      },
+      "feature_count": 16,
+      "explicit_climate_fields": [
+        "minecraft:visual/fog_color",
+        "minecraft:visual/sky_color",
+        "minecraft:visual/water_fog_color",
+        "terra:biome/downfall",
+        "terra:biome/foliage_color",
+        "terra:biome/grass_color",
+        "terra:biome/has_precipitation",
+        "terra:biome/temperature",
+        "terra:biome/water_color"
+      ],
+      "climate_complete_explicitly": true,
+      "notes": [],
+      "feature_refs_total": 16
+    },
+    {
+      "id": "ICE_CAVES",
+      "file": "biomes/cave/ice_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "ICE_CAVES",
+        "ICE_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "landforms": [
+          "ICE_CAVE_STALACTITES",
+          "ICE_CAVE_STALAGMITES"
+        ],
+        "postprocessors": [
+          "ICE_CAVE_SNOW"
+        ],
+        "structures": [
+          "FANTASY_FROST_THRONES"
+        ]
+      },
+      "feature_count": 4,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 4
+    },
+    {
+      "id": "ICE_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/ice/ice_mushroom_caves.yml",
+      "extends": [
+        "MUSHROOM_CAVES"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "ICE_MUSHROOM_CAVES",
+        "ICE_MUSHROOM_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "CAVE_GLOW_LICHEN",
+          "CAVE_SMALL_MUSHROOMS",
+          "HANGING_ROOTS"
+        ],
+        "trees": [
+          "CAVE_MUSHROOM_DISK_PATCHES",
+          "CAVE_MEDIUM_MUSHROOMS"
+        ],
+        "landforms": [
+          "GREAT_MUSHROOMS",
+          "ICE_CAVE_STALACTITES",
+          "ICE_CAVE_STALAGMITES"
+        ],
+        "postprocessors": [
+          "GLOW_LICHEN_TENDRIL_CAVES",
+          "ICE_CAVE_SNOW"
+        ]
+      },
+      "feature_count": 10,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime.",
+        "Локальная группа structures отсутствует; наследование/размещение структур не подтверждено этим паспортом."
+      ],
+      "feature_refs_total": 10
+    },
+    {
+      "id": "JUNGLE_CAVES",
+      "file": "biomes/cave/jungle_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE",
+        "MOB_JUNGLE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "JUNGLE_CAVES",
+        "JUNGLE_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "GRASS_CAVES",
+          "LARGE_CEILING_VINES_UNDERGROUND",
+          "LARGE_JUNGLE_LEAF_VINES_UNDERGROUND",
+          "CAVE_BLUE_ORCHID_PATCH"
+        ],
+        "trees": [
+          "JUNGLE_VINES_UNDERGROUND"
+        ],
+        "landforms": [
+          "LARGE_UNDERGROUND_BEE_NESTS"
+        ],
+        "postprocessors": [
+          "HONEY_DRIPS"
+        ],
+        "structures": [
+          "FANTASY_ROOT_LIBRARIES"
+        ]
+      },
+      "feature_count": 8,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 8
+    },
+    {
+      "id": "LAVA_TUBES",
+      "file": "biomes/cave/lava_tubes.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "LAVA_CRACKS",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "landforms": [
+          "HORNITOS",
+          "MOLTEN_ROCKS",
+          "TUFF_BOULDERS",
+          "LAVA_TUNNEL"
+        ],
+        "structures": [
+          "FANTASY_MAGMA_CONDUITS"
+        ]
+      },
+      "feature_count": 5,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 5
+    },
+    {
+      "id": "LUMEN_MYCOGLEN",
+      "file": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:lush_caves",
+      "palette_entries": [
+        "MUSHROOM_CAVES: $meta.yml:top-y",
+        "MUSHROOM_CAVES_DEEPSLATE: $meta.yml:deepslate-top",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "CAVE_MEDIUM_MUSHROOMS",
+          "CAVE_SMALL_MUSHROOMS",
+          "CAVE_SPORE_BLOSSOMS",
+          "MUSHROOM_DISK_PATCHES"
+        ],
+        "landforms": [
+          "FANTASY_CRYSTAL_CLUSTERS"
+        ],
+        "structures": [
+          "FANTASY_SPORE_GARDENS",
+          "FANTASY_SPORE_BELLS",
+          "FANTASY_SPORE_TERRACES",
+          "FANTASY_UNDERGROUND_HALLS",
+          "FANTASY_CRYSTAL_CHOIRS"
+        ]
+      },
+      "feature_count": 10,
+      "explicit_climate_fields": [
+        "minecraft:visual/fog_color",
+        "minecraft:visual/sky_color",
+        "minecraft:visual/water_fog_color",
+        "terra:biome/downfall",
+        "terra:biome/foliage_color",
+        "terra:biome/grass_color",
+        "terra:biome/has_precipitation",
+        "terra:biome/temperature",
+        "terra:biome/water_color"
+      ],
+      "climate_complete_explicitly": true,
+      "notes": [],
+      "feature_refs_total": 10
+    },
+    {
+      "id": "LUSH_CAVES",
+      "file": "biomes/cave/lush_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:lush_caves",
+      "palette_entries": [
+        "LUSH_CAVES",
+        "LUSH_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "preprocessors": [
+          "LUSH_CAVE_WATER_POOLS"
+        ],
+        "landforms": [
+          "GREAT_AZALEA_TREES"
+        ],
+        "flora": [
+          "LARGE_LEAF_VINES_UNDERGROUND",
+          "MOSS_CARPET",
+          "CAVE_GLOW_BERRIES",
+          "CAVE_SPORE_BLOSSOMS",
+          "SMALL_DRIPLEAF_CAVES",
+          "BIG_DRIPLEAF_CAVES",
+          "GRASS_CAVES",
+          "AZALEA_BLOCK",
+          "FLOWERING_AZALEA_BLOCK"
+        ],
+        "structures": [
+          "FANTASY_MOSS_CISTERNS"
+        ]
+      },
+      "feature_count": 12,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 12
+    },
+    {
+      "id": "MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/mushroom_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "MUSHROOM_CAVES",
+        "MUSHROOM_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "CAVE_GLOW_LICHEN",
+          "CAVE_SMALL_MUSHROOMS",
+          "HANGING_ROOTS"
+        ],
+        "trees": [
+          "CAVE_MUSHROOM_DISK_PATCHES",
+          "CAVE_MEDIUM_MUSHROOMS"
+        ],
+        "landforms": [
+          "GREAT_MUSHROOMS"
+        ],
+        "postprocessors": [
+          "GLOW_LICHEN_TENDRIL_CAVES"
+        ]
+      },
+      "feature_count": 7,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime.",
+        "Локальная группа structures отсутствует; наследование/размещение структур не подтверждено этим паспортом."
+      ],
+      "feature_refs_total": 7
+    },
+    {
+      "id": "RESIN_ROOTS",
+      "file": "biomes/cave/resin_roots.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "RESIN_ROOTS",
+        "RESIN_ROOTS_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "GRASS_CAVES",
+          "PALE_MOSS_CARPET_CAVES",
+          "EYEBLOSSOM_PATCH_CAVES",
+          "PALE_HANGING_MOSS_CAVES"
+        ],
+        "landforms": [
+          "WEEPING_WILLOW_TREES"
+        ],
+        "trees": [
+          "PALE_OAK_VINES_UNDERGROUND"
+        ],
+        "postprocessors": [
+          "CREAKING_HEARTS_CAVES",
+          "GLOW_LICHEN_TENDRIL_CAVES"
+        ],
+        "structures": [
+          "FANTASY_RESIN_WORKSHOPS"
+        ]
+      },
+      "feature_count": 9,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 9
+    },
+    {
+      "id": "ROOTWOUND_HOLLOW",
+      "file": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "RESIN_ROOTS: $meta.yml:top-y",
+        "RESIN_ROOTS_DEEPSLATE: $meta.yml:deepslate-top",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "PALE_HANGING_MOSS_CAVES",
+          "PALE_MOSS_CARPET_CAVES",
+          "LARGE_OAK_LEAF_VINES_UNDERGROUND"
+        ],
+        "landforms": [
+          "MOSSY_BOULDERS"
+        ],
+        "structures": [
+          "FANTASY_ROOT_LIBRARIES",
+          "FANTASY_UNDERGROUND_CATACOMBS",
+          "FANTASY_ECHO_LABYRINTHS",
+          "FANTASY_UNDERGROUND_CRYPTS",
+          "FANTASY_UNDERGROUND_HALLS"
+        ]
+      },
+      "feature_count": 9,
+      "explicit_climate_fields": [
+        "minecraft:visual/fog_color",
+        "minecraft:visual/sky_color",
+        "minecraft:visual/water_fog_color",
+        "terra:biome/downfall",
+        "terra:biome/foliage_color",
+        "terra:biome/grass_color",
+        "terra:biome/has_precipitation",
+        "terra:biome/temperature",
+        "terra:biome/water_color"
+      ],
+      "climate_complete_explicitly": true,
+      "notes": [],
+      "feature_refs_total": 9
+    },
+    {
+      "id": "SPIDER_CAVES",
+      "file": "biomes/cave/spider_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE",
+        "MOB_SPIDER"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "SPIDER_CAVES",
+        "SPIDER_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "landforms": [
+          "SPIDER_NESTS",
+          "DENSE_PROCEDURAL_COBWEBS"
+        ],
+        "postprocessors": [
+          "WEB_CROSS_STRANDS",
+          "HANGING_WEB_STRANDS"
+        ],
+        "flora": [
+          "GRASS_CAVES"
+        ],
+        "structures": [
+          "FANTASY_SILK_PRISONS"
+        ]
+      },
+      "feature_count": 6,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime."
+      ],
+      "feature_refs_total": 6
+    },
+    {
+      "id": "TROPICAL_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/tropical_mushroom_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "vanilla_anchor": "minecraft:dripstone_caves",
+      "palette_entries": [
+        "MUSHROOM_CAVES",
+        "MUSHROOM_CAVES_DEEPSLATE",
+        "<< meta.yml:palette-bedrock"
+      ],
+      "feature_groups": {
+        "flora": [
+          "CAVE_GLOW_LICHEN",
+          "CAVE_SMALL_MUSHROOMS",
+          "HANGING_ROOTS",
+          "LARGE_CEILING_VINES_UNDERGROUND",
+          "LARGE_JUNGLE_LEAF_VINES_UNDERGROUND"
+        ],
+        "trees": [
+          "CAVE_MUSHROOM_DISK_PATCHES",
+          "CAVE_MEDIUM_MUSHROOMS",
+          "JUNGLE_VINES_UNDERGROUND"
+        ],
+        "landforms": [
+          "GREAT_MUSHROOMS"
+        ],
+        "postprocessors": [
+          "GLOW_LICHEN_TENDRIL_CAVES"
+        ]
+      },
+      "feature_count": 10,
+      "explicit_climate_fields": [],
+      "climate_complete_explicitly": false,
+      "notes": [
+        "Полный климатический набор не задан непосредственно в этом файле; возможное наследование не проверялось runtime.",
+        "Локальная группа structures отсутствует; наследование/размещение структур не подтверждено этим паспортом."
+      ],
+      "feature_refs_total": 10
+    }
+  ]
+}

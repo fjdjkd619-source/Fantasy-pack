@@ -1,0 +1,1951 @@
+{
+  "iteration": 13,
+  "scope": "30 ordinary biome profiles changed in iteration 12",
+  "static_only": true,
+  "profile_count": 30,
+  "land_profiles": 26,
+  "river_profiles": 4,
+  "profiles_with_explicit_climate": 30,
+  "local_feature_references": 519,
+  "errors": [],
+  "warnings": [],
+  "profiles": [
+    {
+      "id": "ARCHIPELAGO",
+      "source": "biomes/land/maritime/wet/archipelago.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:beach",
+      "extends": [
+        "ENVIRONMENT_LAND_MARITIME_WET",
+        "EQ_ERODED_COAST",
+        "CARVING_OCEAN",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 4,
+      "slant_profiles": 1,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.48,
+        "terra:biome/downfall": 0.62,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#78969a",
+        "terra:biome/water_color": "#4d8793",
+        "minecraft:visual/water_fog_color": "#4d8793",
+        "minecraft:visual/sky_color": "#9bb4b2",
+        "terra:biome/grass_color": "#789d79",
+        "terra:biome/foliage_color": "#648c6b"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 1,
+        "landforms": 3,
+        "structures": 8
+      },
+      "local_feature_total": 12,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "ARID_PALE_GARDEN",
+      "source": "biomes/land/unique/pale_garden/dry/arid_pale_garden.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:pale_garden",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID",
+        "PALE_GARDEN"
+      ],
+      "tags": [
+        "RESIN_ROOTS",
+        "USE_ARID_PALE_GARDEN_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 0,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "PALE_MOSS_CARPET",
+          "EYEBLOSSOM_PATCH",
+          "CAVE_GLOW_LICHEN",
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "trees": [
+          "DEAD_PALE_FOREST_TREES",
+          "DENSE_FALLEN_PALE_OAK_TREES",
+          "PALE_OAK_BUSHES"
+        ],
+        "landforms": [
+          "PALE_MOSSY_BOULDERS",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 7,
+        "trees": 3,
+        "landforms": 4,
+        "structures": 8
+      },
+      "local_feature_total": 22,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "ARID_PALE_GARDEN_COAST",
+      "source": "biomes/land/unique/pale_garden/dry/arid_pale_garden_coast.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:pale_garden",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID",
+        "ARID_PALE_GARDEN"
+      ],
+      "tags": [
+        "RESIN_ROOTS",
+        "USE_ARID_PALE_GARDEN_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 0,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 3,
+        "structures": 8
+      },
+      "local_feature_total": 11,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "ARID_PALE_GARDEN_RIVER",
+      "source": "biomes/river/unique/dry/arid_pale_garden_river.yml",
+      "biome_class": "river",
+      "vanilla_mapping": "minecraft:river",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID",
+        "EQ_GLOBAL_RIVER",
+        "CARVING_OCEAN",
+        "ARID_PALE_GARDEN_COAST"
+      ],
+      "tags": [],
+      "palette_entries": 0,
+      "slant_profiles": 0,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {},
+      "local_feature_counts": {},
+      "local_feature_total": 0,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "ARID_SPIKES",
+      "source": "biomes/land/dry/desert/red/arid_spikes.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:badlands",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_RED_DESERT",
+        "COLOR_XERIC",
+        "EQ_SPIKES",
+        "CARVING_LAND",
+        "ORES_GOLD",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RED_DESERT_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 10,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "preprocessors": [
+          "DEL_FLOATING_BLOCKS"
+        ],
+        "flora": [
+          "GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "CACTUS_SPARSE",
+          "DRY_GRASS"
+        ],
+        "trees": [
+          "OAK_BUSHES",
+          "SPARSE_OAK_TREES",
+          "SPARSE_FALLEN_OAK_TREES",
+          "DEAD_TREES_SPARSE"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_WIND_HARPS"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ]
+      },
+      "local_feature_counts": {
+        "preprocessors": 1,
+        "flora": 5,
+        "trees": 4,
+        "structures": 11,
+        "landforms": 3
+      },
+      "local_feature_total": 24,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "ASPEN_FOREST",
+      "source": "biomes/land/continental/monsoon_continental/forest/aspen_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:birch_forest",
+      "extends": [
+        "ENVIRONMENT_LAND_CONTINENTAL_MONSOON",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.88,
+        "terra:biome/downfall": 0.92,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#788f83",
+        "terra:biome/water_color": "#4d8990",
+        "minecraft:visual/water_fog_color": "#4d8990",
+        "minecraft:visual/sky_color": "#91a99a",
+        "terra:biome/grass_color": "#5d9564",
+        "terra:biome/foliage_color": "#477d55"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "PUMPKIN_PATCHES"
+        ],
+        "trees": [
+          "SEASONAL_TREES",
+          "SPARSE_FALLEN_BIRCH_TREES",
+          "SPARSE_SPRUCE_TREES",
+          "SPARSE_FALLEN_ASPEN_TREES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_WOODLAND_SCHOOLS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 8,
+        "trees": 4,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 24,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "AZALEA_FOREST",
+      "source": "biomes/land/temperate/subtropical_humid/forest/azalea_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:forest",
+      "extends": [
+        "ENVIRONMENT_LAND_TEMPERATE_SUBTROPICAL_HUMID",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 4,
+      "slant_profiles": 3,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.88,
+        "terra:biome/downfall": 0.92,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#788f83",
+        "terra:biome/water_color": "#4d8990",
+        "minecraft:visual/water_fog_color": "#4d8990",
+        "minecraft:visual/sky_color": "#91a99a",
+        "terra:biome/grass_color": "#5d9564",
+        "terra:biome/foliage_color": "#477d55"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "TALL_GRASS",
+          "DRY_GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "BUSH",
+          "AZALEA_BLOCK"
+        ],
+        "trees": [
+          "DENSE_AZALEA_TREE_PATCHES",
+          "SUBTROPICAL_BUSHES",
+          "SPARSE_DARK_OAK_TREE_PATCHES",
+          "SPARSE_FALLEN_DARK_OAK_TREES"
+        ],
+        "landforms": [
+          "MOSSY_BOULDERS",
+          "SMALL_MOSSY_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_APOTHECARY_HALLS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 10,
+        "trees": 4,
+        "landforms": 5,
+        "structures": 9
+      },
+      "local_feature_total": 28,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BADLANDS",
+      "source": "biomes/land/dry/desert/red/badlands.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:badlands",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_RED_DESERT",
+        "EQ_STRATIFIED_LAND",
+        "CARVING_LAND",
+        "ORES_GOLD",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RED_DESERT_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 1,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "CACTUS_SPARSE",
+          "DRY_GRASS"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_BANDIT_DENS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 2,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 14,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BADLANDS_BUTTES",
+      "source": "biomes/land/dry/desert/red/badlands_buttes.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:badlands",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_RED_DESERT",
+        "EQ_ROCKY_BUTTES",
+        "CARVING_LAND",
+        "ORES_GOLD",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RED_DESERT_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 4,
+      "slant_depth": 20,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "CACTUS_SPARSE",
+          "GRASS_SPARSE",
+          "DRY_GRASS"
+        ],
+        "trees": [
+          "OAK_BUSH_PATCHES",
+          "DEAD_TREES_SPARSE"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_CANYON_STATIONS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 3,
+        "trees": 2,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 17,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BADLANDS_RIVER",
+      "source": "biomes/river/dry/desert/badlands_river.yml",
+      "biome_class": "river",
+      "vanilla_mapping": null,
+      "extends": [
+        "EQ_GLOBAL_RIVER",
+        "CARVING_OCEAN",
+        "BADLANDS"
+      ],
+      "tags": [],
+      "palette_entries": 0,
+      "slant_profiles": 0,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {},
+      "local_feature_counts": {},
+      "local_feature_total": 0,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BAMBOO_JUNGLE",
+      "source": "biomes/land/tropical/equatorial/forest/bamboo_jungle.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:bamboo_jungle",
+      "extends": [
+        "ENVIRONMENT_LAND_TROPICAL_EQUATORIAL",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "JUNGLE_CAVES",
+        "USE_TROPICAL_RIVER"
+      ],
+      "palette_entries": 4,
+      "slant_profiles": 5,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.88,
+        "terra:biome/downfall": 0.92,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#788f83",
+        "terra:biome/water_color": "#4d8990",
+        "minecraft:visual/water_fog_color": "#4d8990",
+        "minecraft:visual/sky_color": "#91a99a",
+        "terra:biome/grass_color": "#5d9564",
+        "terra:biome/foliage_color": "#477d55"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "LARGE_LEAF_VINES",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "SMALL_DRIPLEAF",
+          "BIG_DRIPLEAF"
+        ],
+        "trees": [
+          "JUNGLE_TREES",
+          "JUNGLE_BUSHES",
+          "POTATO_PATCHES",
+          "BAMBOO_PATCHES",
+          "DENSE_FALLEN_JUNGLE_TREES"
+        ],
+        "landforms": [
+          "MOSSY_BOULDERS",
+          "SMALL_MOSSY_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_BAMBOO_DOJOS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 10,
+        "trees": 5,
+        "landforms": 5,
+        "structures": 9
+      },
+      "local_feature_total": 29,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BEACH",
+      "source": "biomes/land/maritime/wet/beach.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:beach",
+      "extends": [
+        "ENVIRONMENT_LAND_MARITIME_WET",
+        "EQ_FLAT_ERODED",
+        "CARVING_OCEAN",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER_TEMPERATE_MARSH"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 1,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.48,
+        "terra:biome/downfall": 0.62,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#78969a",
+        "terra:biome/water_color": "#4d8793",
+        "minecraft:visual/water_fog_color": "#4d8793",
+        "minecraft:visual/sky_color": "#9bb4b2",
+        "terra:biome/grass_color": "#789d79",
+        "terra:biome/foliage_color": "#648c6b"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "SMALL_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_NET_LOFTS"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 4,
+        "structures": 9
+      },
+      "local_feature_total": 13,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BIRCH_FOREST",
+      "source": "biomes/land/continental/monsoon_continental/forest/birch_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:birch_forest",
+      "extends": [
+        "ENVIRONMENT_LAND_CONTINENTAL_MONSOON",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.88,
+        "terra:biome/downfall": 0.92,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#788f83",
+        "terra:biome/water_color": "#4d8990",
+        "minecraft:visual/water_fog_color": "#4d8990",
+        "minecraft:visual/sky_color": "#91a99a",
+        "terra:biome/grass_color": "#5d9564",
+        "terra:biome/foliage_color": "#477d55"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "WILDFLOWERS",
+          "BUSH"
+        ],
+        "trees": [
+          "BIRCH_TREES",
+          "SPARSE_FALLEN_BIRCH_TREES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_PAPER_MILLS",
+          "FANTASY_ASPEN_MOOT_HALLS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 9,
+        "trees": 2,
+        "landforms": 3,
+        "structures": 10
+      },
+      "local_feature_total": 24,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BLACK_SAND_BEACH",
+      "source": "biomes/land/maritime/dry/black_sand_beach.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:stony_shore",
+      "extends": [
+        "ENVIRONMENT_LAND_MARITIME_DRY",
+        "EQ_FLAT_BUMPY",
+        "CARVING_OCEAN",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES"
+      ],
+      "palette_entries": 4,
+      "slant_profiles": 1,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_BASALT_FURNACES"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 12,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BOREAL_SHRUBLAND",
+      "source": "biomes/land/continental/humid_continental/plain/boreal_shrubland.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:meadow",
+      "extends": [
+        "ENVIRONMENT_LAND_CONTINENTAL_HUMID",
+        "EQ_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_COLD_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 3,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": -0.35,
+        "terra:biome/downfall": 0.42,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#a7b9c8",
+        "terra:biome/water_color": "#7896a8",
+        "minecraft:visual/water_fog_color": "#7896a8",
+        "minecraft:visual/sky_color": "#9bb3c2",
+        "terra:biome/grass_color": "#849eac",
+        "terra:biome/foliage_color": "#7893a2"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "SWEET_BERRY_BUSH_PATCHES",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "GRASS",
+          "FERNS"
+        ],
+        "trees": [
+          "SPARSE_FALLEN_SPRUCE_TREES",
+          "MIXED_BUSHES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_ANCIENT_RIB_VAULTS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 9,
+        "trees": 2,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 23,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "BROADLEAF_FOREST",
+      "source": "biomes/land/temperate/oceanic/forest/broadleaf_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:forest",
+      "extends": [
+        "ENVIRONMENT_LAND_TEMPERATE_OCEANIC",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 3,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.48,
+        "terra:biome/downfall": 0.62,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#78969a",
+        "terra:biome/water_color": "#4d8793",
+        "minecraft:visual/water_fog_color": "#4d8793",
+        "minecraft:visual/sky_color": "#9bb4b2",
+        "terra:biome/grass_color": "#789d79",
+        "terra:biome/foliage_color": "#648c6b"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "LEAF_LITTER",
+          "BUSH"
+        ],
+        "trees": [
+          "TEMPERATE_TREES",
+          "SPARSE_FALLEN_OAK_TREES"
+        ],
+        "landforms": [
+          "MOSSY_BOULDERS",
+          "SMALL_MOSSY_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_SAWMILLS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 9,
+        "trees": 2,
+        "landforms": 5,
+        "structures": 9
+      },
+      "local_feature_total": 25,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "CHAPARRAL",
+      "source": "biomes/land/temperate/mediterranean/plain/chaparral.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:savanna",
+      "extends": [
+        "ENVIRONMENT_LAND_TEMPERATE_MEDITERRANEAN",
+        "EQ_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 3,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "DRY_GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "FERNS"
+        ],
+        "trees": [
+          "SPARSE_TEMPERATE_TREE_PATCHES",
+          "SPARSE_FALLEN_OAK_TREES",
+          "SPRUCE_BUSH_PATCHES",
+          "SUBTROPICAL_BUSHES",
+          "SPARSE_SMALL_FIR_TREES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_OLIVE_PRESSES"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 5,
+        "trees": 5,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 22,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "CLOUD_FOREST",
+      "source": "biomes/land/tropical/equatorial/mountain/cloud_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:jungle",
+      "extends": [
+        "ENVIRONMENT_LAND_TROPICAL_EQUATORIAL",
+        "EQ_GLOBAL_ERODED_PILLARS",
+        "CARVING_OCEAN",
+        "ORES_EMERALD",
+        "DEPOSITS_INFESTED",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "JUNGLE_CAVES",
+        "USE_TROPICAL_RIVER",
+        "DEEP_DARK"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 7,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.88,
+        "terra:biome/downfall": 0.92,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#788f83",
+        "terra:biome/water_color": "#4d8990",
+        "minecraft:visual/water_fog_color": "#4d8990",
+        "minecraft:visual/sky_color": "#91a99a",
+        "terra:biome/grass_color": "#5d9564",
+        "terra:biome/foliage_color": "#477d55"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "CROSSING_VINES",
+          "LARGE_LEAF_VINES",
+          "LARGE_CEILING_VINES",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "ROSE_BUSH_PATCH",
+          "PEONY_PATCH",
+          "LILAC_PATCH",
+          "LILY_OF_THE_VALLEY_PATCH",
+          "SMALL_DRIPLEAF",
+          "BIG_DRIPLEAF",
+          "BAMBOO_PATCHES"
+        ],
+        "trees": [
+          "CLOUD_FOREST_TREES",
+          "SAKURA_TREES",
+          "JUNGLE_BUSHES",
+          "DENSE_FALLEN_JUNGLE_TREES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_ORCHID_CLOISTERS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 13,
+        "trees": 4,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 29,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "COLD_RIVER",
+      "source": "biomes/river/continental/cold_river.yml",
+      "biome_class": "river",
+      "vanilla_mapping": "minecraft:river",
+      "extends": [
+        "RIVER_DRIPSTONE",
+        "ENVIRONMENT_MARINE_RIVER_COLD",
+        "EQ_GLOBAL_RIVER",
+        "CARVING_OCEAN",
+        "BASE"
+      ],
+      "tags": [],
+      "palette_entries": 3,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": -0.35,
+        "terra:biome/downfall": 0.42,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#a7b9c8",
+        "terra:biome/water_color": "#7896a8",
+        "minecraft:visual/water_fog_color": "#7896a8",
+        "minecraft:visual/sky_color": "#9bb3c2",
+        "terra:biome/grass_color": "#849eac",
+        "terra:biome/foliage_color": "#7893a2"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "FERNS",
+          "GRASS"
+        ],
+        "landforms": [
+          "RIVER_BOULDERS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 2,
+        "landforms": 1
+      },
+      "local_feature_total": 3,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "COLD_STEPPE",
+      "source": "biomes/land/dry/cold_semi_arid/cold_steppe.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:taiga",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_COLD_SEMI_ARID",
+        "EQ_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 3,
+      "slant_depth": 5,
+      "climate": {
+        "terra:biome/temperature": -0.35,
+        "terra:biome/downfall": 0.42,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#a7b9c8",
+        "terra:biome/water_color": "#7896a8",
+        "minecraft:visual/water_fog_color": "#7896a8",
+        "minecraft:visual/sky_color": "#9bb3c2",
+        "terra:biome/grass_color": "#849eac",
+        "terra:biome/foliage_color": "#7893a2"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "DRY_GRASS",
+          "SMALL_GRANITE_BOULDER_PATCHES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_BURIAL_MOUNDS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 3,
+        "landforms": 3,
+        "structures": 9
+      },
+      "local_feature_total": 15,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DARK_FOREST",
+      "source": "biomes/land/temperate/oceanic/forest/dark_forest.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:dark_forest",
+      "extends": [
+        "ENVIRONMENT_LAND_TEMPERATE_OCEANIC",
+        "EQ_MULTI_TERRACED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "SPIDER_CAVES",
+        "USE_RIVER_TEMPERATE_MARSH"
+      ],
+      "palette_entries": 4,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.48,
+        "terra:biome/downfall": 0.62,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#78969a",
+        "terra:biome/water_color": "#4d8793",
+        "minecraft:visual/water_fog_color": "#4d8793",
+        "minecraft:visual/sky_color": "#9bb4b2",
+        "terra:biome/grass_color": "#789d79",
+        "terra:biome/foliage_color": "#648c6b"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "GRASS",
+          "LEAF_LITTER"
+        ],
+        "trees": [
+          "SPARSE_LARGE_MUSHROOMS",
+          "DENSE_DARK_FOREST_TREES",
+          "DENSE_FALLEN_DARK_OAK_TREES"
+        ],
+        "landforms": [
+          "MOSSY_BOULDERS",
+          "SMALL_MOSSY_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_WITCH_HUTS"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 2,
+        "trees": 3,
+        "landforms": 5,
+        "structures": 9
+      },
+      "local_feature_total": 19,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DENSELY_WOODED_HIGHLANDS",
+      "source": "biomes/land/temperate/oceanic/mountain/densely_wooded_highlands.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:windswept_hills",
+      "extends": [
+        "ENVIRONMENT_LAND_TEMPERATE_OCEANIC",
+        "EQ_LAND",
+        "CARVING_LAND",
+        "ORES_EMERALD",
+        "DEPOSITS_INFESTED",
+        "BASE"
+      ],
+      "tags": [
+        "DEEP_DARK",
+        "USE_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 4,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 0.48,
+        "terra:biome/downfall": 0.62,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#78969a",
+        "terra:biome/water_color": "#4d8793",
+        "minecraft:visual/water_fog_color": "#4d8793",
+        "minecraft:visual/sky_color": "#9bb4b2",
+        "terra:biome/grass_color": "#789d79",
+        "terra:biome/foliage_color": "#648c6b"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "SMALL_MOSSY_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "flora": [
+          "GRASS",
+          "DANDELION_PATCH",
+          "SWEET_BERRY_BUSH_PATCHES",
+          "WILDFLOWERS"
+        ],
+        "trees": [
+          "OAK_BUSH_PATCHES",
+          "SPRUCE_TREES"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_CHARCOAL_DEPOTS"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 4,
+        "flora": 4,
+        "trees": 2,
+        "structures": 9
+      },
+      "local_feature_total": 19,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT",
+      "source": "biomes/land/dry/desert/white/desert.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:desert",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_WHITE_DESERT",
+        "EQ_GLOBAL_DUNES",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 1,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "DESERT_WELLS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_SUN_TOMBS"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 3,
+        "structures": 12,
+        "landforms": 3
+      },
+      "local_feature_total": 18,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT_PILLARS",
+      "source": "biomes/land/dry/desert/white/desert_pillars.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:desert",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_WHITE_DESERT",
+        "EQ_GLOBAL_ERODED_PILLARS",
+        "CARVING_OCEAN",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 2,
+      "slant_depth": 50,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "DESERT_WELLS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_SAND_ORACLES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 3,
+        "structures": 12,
+        "landforms": 3
+      },
+      "local_feature_total": 18,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT_RIVER",
+      "source": "biomes/river/dry/desert/white/desert_river.yml",
+      "biome_class": "river",
+      "vanilla_mapping": null,
+      "extends": [
+        "EQ_GLOBAL_RIVER",
+        "CARVING_OCEAN",
+        "DESERT"
+      ],
+      "tags": [],
+      "palette_entries": 0,
+      "slant_profiles": 0,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {},
+      "local_feature_counts": {},
+      "local_feature_total": 0,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT_SPIKES",
+      "source": "biomes/land/dry/desert/white/desert_spikes.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:desert",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_WHITE_DESERT",
+        "EQ_SPIKES",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 4,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "preprocessors": [
+          "DEL_FLOATING_BLOCKS"
+        ],
+        "flora": [
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "DESERT_WELLS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_SUNDIAL_PLAZAS"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ]
+      },
+      "local_feature_counts": {
+        "preprocessors": 1,
+        "flora": 3,
+        "structures": 12,
+        "landforms": 3
+      },
+      "local_feature_total": 19,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT_SPIKES_GOLD",
+      "source": "biomes/land/dry/desert/white/desert_spikes_gold.yml",
+      "biome_class": "land",
+      "vanilla_mapping": null,
+      "extends": "DESERT_SPIKES",
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 0,
+      "slant_profiles": 4,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "flora": [
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "DESERT_WELLS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES"
+        ],
+        "landforms": [
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ]
+      },
+      "local_feature_counts": {
+        "flora": 3,
+        "structures": 11,
+        "landforms": 3
+      },
+      "local_feature_total": 17,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DESERT_TERRACES",
+      "source": "biomes/land/dry/desert/white/desert_terraces.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:desert",
+      "extends": [
+        "ENVIRONMENT_LAND_DRY_WHITE_DESERT",
+        "EQ_STRATIFIED_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 2,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "SMALL_SANDSTONE_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "flora": [
+          "CACTUS_SPARSE",
+          "DEAD_BUSHES",
+          "DRY_GRASS"
+        ],
+        "structures": [
+          "MOB_ROOMS",
+          "DESERT_WELLS",
+          "SPARSE_FOSSILS",
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_CAMEL_CORRALS"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 4,
+        "flora": 3,
+        "structures": 12
+      },
+      "local_feature_total": 19,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DIKSAM_PLATEAU",
+      "source": "biomes/land/dry/warm_semi_arid/mountain/white/diksam_plateau.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:desert",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID",
+        "EQ_ROCKY_BUTTES",
+        "CARVING_LAND",
+        "ORES_EMERALD",
+        "DEPOSITS_INFESTED",
+        "BASE"
+      ],
+      "tags": [
+        "DEEP_DARK"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 2,
+      "slant_depth": null,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "BOULDERS_FLAT",
+          "SMALL_BOULDER_PATCHES_FLAT",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "flora": [
+          "GRASS",
+          "DEAD_BUSHES",
+          "CACTUS_SPARSE",
+          "DENSE_DRY_GRASS"
+        ],
+        "trees": [
+          "OAK_BUSHES",
+          "SPARSE_OAK_TREES",
+          "DRAGON_BLOOD_TREES"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_STAR_DOMES"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 5,
+        "flora": 4,
+        "trees": 3,
+        "structures": 9
+      },
+      "local_feature_total": 21,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    },
+    {
+      "id": "DRYBRUSH",
+      "source": "biomes/land/dry/warm_semi_arid/plain/white/drybrush.yml",
+      "biome_class": "land",
+      "vanilla_mapping": "minecraft:savanna",
+      "extends": [
+        "COLOR_XERIC",
+        "ENVIRONMENT_LAND_DRY_WARM_SEMI_ARID",
+        "EQ_LAND",
+        "CARVING_LAND",
+        "BASE"
+      ],
+      "tags": [
+        "LAND_CAVES",
+        "USE_DESERT_RIVER"
+      ],
+      "palette_entries": 3,
+      "slant_profiles": 3,
+      "slant_depth": 5,
+      "climate": {
+        "terra:biome/temperature": 1.45,
+        "terra:biome/downfall": 0.08,
+        "terra:biome/has_precipitation": true
+      },
+      "visual_palette": {
+        "minecraft:visual/fog_color": "#b9a17d",
+        "terra:biome/water_color": "#8aa6a5",
+        "minecraft:visual/water_fog_color": "#8aa6a5",
+        "minecraft:visual/sky_color": "#c6ad83",
+        "terra:biome/grass_color": "#a58a58",
+        "terra:biome/foliage_color": "#8c784d"
+      },
+      "local_feature_groups": {
+        "landforms": [
+          "BOULDERS",
+          "SMALL_BOULDER_PATCHES",
+          "FANTASY_FLOATING_ISLANDS",
+          "FANTASY_FLOATING_ISLANDS_SMALL",
+          "FANTASY_FLOATING_ISLANDS_GIANT"
+        ],
+        "flora": [
+          "TALL_GRASS",
+          "DENSE_DRY_GRASS",
+          "POPPY_PATCH",
+          "DANDELION_PATCH",
+          "BLUE_ORCHID_PATCH"
+        ],
+        "trees": [
+          "DENSE_FIR_TREE_PATCHES",
+          "CACTUS_SPARSE",
+          "DEAD_TREES_SPARSE"
+        ],
+        "structures": [
+          "FANTASY_RUINED_WATCHTOWERS",
+          "FANTASY_CASTLE_KEEPS",
+          "FANTASY_ANCIENT_SANCTUARIES",
+          "FANTASY_VILLAGES",
+          "FANTASY_HOMESTEADS",
+          "FANTASY_ANCIENT_CITIES",
+          "FANTASY_LAKES",
+          "FANTASY_WATER_BRIDGES",
+          "FANTASY_AMPHITHEATRES"
+        ]
+      },
+      "local_feature_counts": {
+        "landforms": 5,
+        "flora": 5,
+        "trees": 3,
+        "structures": 9
+      },
+      "local_feature_total": 22,
+      "passport_status": "static_profile_documented_not_runtime_accepted"
+    }
+  ],
+  "limitations": [
+    "Passports record local YAML declarations; Terra inheritance is not flattened or simulated.",
+    "Feature names are recorded as authored; runtime registration and spawn success are not proven.",
+    "Climate values and visuals are configuration data, not evidence of in-game seasonal or weather behavior.",
+    "No biome is marked accepted by this static audit."
+  ]
+}

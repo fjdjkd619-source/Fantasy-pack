@@ -1,0 +1,73 @@
+{
+  "iteration": 21,
+  "scope": "source-level verification of repeated distance-expression caching in four underground liquid TESF scripts",
+  "records": [
+    {
+      "file": "structures/geological/large_underground_water_lake.tesf",
+      "cache_declarations": 1,
+      "distance_threshold_uses": 3,
+      "remaining_inline_distance_expressions": 0,
+      "simplex_sampler_calls_per_voxel": 3,
+      "check_calls_per_voxel": 1,
+      "getBlock_calls_per_voxel": 0,
+      "pow_calls_in_distance_expression_before": 9,
+      "pow_calls_in_distance_expression_after": 3,
+      "distance_pow_call_reduction_percent": 66.7,
+      "passed": true
+    },
+    {
+      "file": "structures/geological/large_underground_lava_lake.tesf",
+      "cache_declarations": 1,
+      "distance_threshold_uses": 3,
+      "remaining_inline_distance_expressions": 0,
+      "simplex_sampler_calls_per_voxel": 3,
+      "check_calls_per_voxel": 1,
+      "getBlock_calls_per_voxel": 4,
+      "pow_calls_in_distance_expression_before": 9,
+      "pow_calls_in_distance_expression_after": 3,
+      "distance_pow_call_reduction_percent": 66.7,
+      "passed": true
+    },
+    {
+      "file": "structures/geological/underground_water_stream.tesf",
+      "cache_declarations": 1,
+      "distance_threshold_uses": 3,
+      "remaining_inline_distance_expressions": 0,
+      "simplex_sampler_calls_per_voxel": 3,
+      "check_calls_per_voxel": 1,
+      "getBlock_calls_per_voxel": 1,
+      "pow_calls_in_distance_expression_before": 9,
+      "pow_calls_in_distance_expression_after": 3,
+      "distance_pow_call_reduction_percent": 66.7,
+      "passed": true
+    },
+    {
+      "file": "structures/geological/underground_lava_stream.tesf",
+      "cache_declarations": 1,
+      "distance_threshold_uses": 3,
+      "remaining_inline_distance_expressions": 0,
+      "simplex_sampler_calls_per_voxel": 3,
+      "check_calls_per_voxel": 1,
+      "getBlock_calls_per_voxel": 2,
+      "pow_calls_in_distance_expression_before": 9,
+      "pow_calls_in_distance_expression_after": 3,
+      "distance_pow_call_reduction_percent": 66.7,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "scripts_checked": 4,
+    "scripts_passed": 4,
+    "distance_expression_evaluations_per_voxel_before": 3,
+    "distance_expression_evaluations_per_voxel_after": 1,
+    "pow_calls_per_distance_expression_before": 9,
+    "pow_calls_per_distance_expression_after": 3,
+    "distance_pow_call_reduction_percent": 66.7,
+    "simplex_sampler_calls_unchanged": true
+  },
+  "limitations": [
+    "This is a source-level operation-count comparison, not a measured runtime speedup.",
+    "Sampler calls, block reads/writes, loop bounds, geometry, random parameters, feature bindings, salts, and biome registrations were not changed.",
+    "TerraScript parser/runtime compatibility and generated terrain shape require target-runtime validation."
+  ]
+}

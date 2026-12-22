@@ -1,0 +1,586 @@
+{
+  "iteration": 11,
+  "category": "30 designated rare/fantasy profiles",
+  "static_only": true,
+  "configured_profiles": 30,
+  "profiles_with_complete_explicit_climate": 30,
+  "unique_design_signatures": 30,
+  "errors": [],
+  "biomes": [
+    {
+      "id": "ANCIENT_HIGHLANDS",
+      "source": "biomes/land/temperate/oceanic/fantasy/ancient_highlands.yml",
+      "vanilla_mapping": "minecraft:windswept_hills",
+      "temperature": 0.42,
+      "downfall": 0.58,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "flora": 2,
+        "trees": 2,
+        "landforms": 4,
+        "structures": 10
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "ANCIENT_HIGHLANDS_MEDITERRANEAN",
+      "source": "biomes/land/temperate/mediterranean/fantasy/ancient_highlands_mediterranean.yml",
+      "vanilla_mapping": "minecraft:windswept_hills",
+      "temperature": 0.8,
+      "downfall": 0.3,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "flora": 1,
+        "trees": 2,
+        "landforms": 4,
+        "structures": 8
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "AZURE_MIST_FEN",
+      "source": "biomes/land/temperate/subtropical_humid/fantasy/azure_mist_fen.yml",
+      "vanilla_mapping": "minecraft:mangrove_swamp",
+      "temperature": 0.95,
+      "downfall": 1.0,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "flora": 5,
+        "trees": 2,
+        "landforms": 1,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "BASALT_SMOKER_FIELD",
+      "source": "biomes/ocean/temperate/fantasy/basalt_smoker_field.yml",
+      "vanilla_mapping": "minecraft:deep_ocean",
+      "temperature": 0.35,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 2,
+      "feature_stages": {
+        "landforms": 1,
+        "structures": 1
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "CRYSTAL_HIGHLANDS",
+      "source": "biomes/land/temperate/oceanic/fantasy/crystal_highlands.yml",
+      "vanilla_mapping": "minecraft:stony_peaks",
+      "temperature": 0.25,
+      "downfall": 0.4,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "landforms": 7,
+        "flora": 1,
+        "trees": 2,
+        "structures": 10
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "CRYSTAL_HIGHLANDS_MEDITERRANEAN",
+      "source": "biomes/land/temperate/mediterranean/fantasy/crystal_highlands_mediterranean.yml",
+      "vanilla_mapping": "minecraft:stony_peaks",
+      "temperature": 0.62,
+      "downfall": 0.24,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "landforms": 7,
+        "flora": 1,
+        "trees": 1,
+        "structures": 8
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "EMBERGLASS_VENTS",
+      "source": "biomes/ocean/warm/trench/emberglass_vents.yml",
+      "vanilla_mapping": "minecraft:warm_ocean",
+      "temperature": 1.35,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 2,
+      "feature_stages": {
+        "landforms": 2,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "ENCHANTED_GROVE",
+      "source": "biomes/land/temperate/oceanic/fantasy/enchanted_grove.yml",
+      "vanilla_mapping": "minecraft:dark_forest",
+      "temperature": 0.55,
+      "downfall": 0.8,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 5,
+        "flora": 9,
+        "trees": 4,
+        "structures": 13
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "ENCHANTED_GROVE_SUBTROPICAL",
+      "source": "biomes/land/temperate/subtropical_humid/fantasy/enchanted_grove_subtropical.yml",
+      "vanilla_mapping": "minecraft:dark_forest",
+      "temperature": 0.95,
+      "downfall": 0.95,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 5,
+        "flora": 9,
+        "trees": 4,
+        "structures": 10
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_CANYONLANDS",
+      "source": "biomes/land/temperate/mediterranean/fantasy/fantasy_canyonlands.yml",
+      "vanilla_mapping": "minecraft:badlands",
+      "temperature": 1.15,
+      "downfall": 0.2,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 5,
+        "flora": 5,
+        "structures": 10
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_CRYSTAL_CAVES",
+      "source": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "vanilla_mapping": "minecraft:dripstone_caves",
+      "temperature": 0.5,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 1,
+        "flora": 4,
+        "structures": 4
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_DEEPSLATE_ABYSS",
+      "source": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "vanilla_mapping": "minecraft:dripstone_caves",
+      "temperature": 0.35,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "flora": 1,
+        "preprocessors": 2,
+        "postprocessors": 3,
+        "landforms": 2,
+        "structures": 3
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_MOSS_GROTTO",
+      "source": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "vanilla_mapping": "minecraft:lush_caves",
+      "temperature": 1.0,
+      "downfall": 1.0,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "landforms": 3,
+        "flora": 9,
+        "structures": 2,
+        "postprocessors": 1
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_WHISPERING_PLAINS",
+      "source": "biomes/land/temperate/oceanic/fantasy/whispering_plains.yml",
+      "vanilla_mapping": "minecraft:plains",
+      "temperature": 0.52,
+      "downfall": 0.48,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "trees": 1,
+        "flora": 3,
+        "structures": 11,
+        "landforms": 3
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FANTASY_WHISPERING_VALLEYS",
+      "source": "biomes/land/temperate/oceanic/fantasy/whispering_valleys.yml",
+      "vanilla_mapping": "minecraft:meadow",
+      "temperature": 0.45,
+      "downfall": 0.75,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "landforms": 5,
+        "flora": 3,
+        "structures": 9
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "FROSTFIRE_CALDERA",
+      "source": "biomes/land/temperate/mediterranean/fantasy/frostfire_caldera.yml",
+      "vanilla_mapping": "minecraft:stony_peaks",
+      "temperature": 1.2,
+      "downfall": 0.1,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "landforms": 3,
+        "flora": 2,
+        "trees": 1,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "GLASSWIND_BADLANDS",
+      "source": "biomes/land/dry/desert/red/glasswind_badlands.yml",
+      "vanilla_mapping": "minecraft:badlands",
+      "temperature": 1.8,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 3,
+        "flora": 3,
+        "trees": 1,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "GLOAMFATHOM_TRENCH",
+      "source": "biomes/ocean/cold/trench/gloamfathom_trench.yml",
+      "vanilla_mapping": "minecraft:deep_ocean",
+      "temperature": 0.05,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 2,
+      "feature_stages": {
+        "landforms": 2,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "GOLDEN_ASPEN_SANCTUM",
+      "source": "biomes/land/continental/humid_continental/forest/golden_aspen_sanctum.yml",
+      "vanilla_mapping": "minecraft:old_growth_birch_forest",
+      "temperature": 0.55,
+      "downfall": 0.75,
+      "has_precipitation": true,
+      "palette_entries": 4,
+      "feature_stages": {
+        "flora": 4,
+        "trees": 3,
+        "landforms": 1,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "LUMEN_MYCOGLEN",
+      "source": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "vanilla_mapping": "minecraft:lush_caves",
+      "temperature": 0.45,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "flora": 4,
+        "landforms": 1,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "MESQUITE_RIFTS",
+      "source": "biomes/land/dry/fantasy/mesquite_rifts.yml",
+      "vanilla_mapping": "minecraft:savanna",
+      "temperature": 1.3,
+      "downfall": 0.25,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "flora": 2,
+        "trees": 2,
+        "landforms": 3,
+        "structures": 9
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "MOONLIT_CYPRESS_MARSH",
+      "source": "biomes/land/maritime/wet/moonlit_cypress_marsh.yml",
+      "vanilla_mapping": "minecraft:swamp",
+      "temperature": 0.8,
+      "downfall": 1.0,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "flora": 5,
+        "trees": 3,
+        "landforms": 1,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "OBSIDIAN_CROWN_RANGE",
+      "source": "biomes/land/temperate/mediterranean/fantasy/obsidian_crown_range.yml",
+      "vanilla_mapping": "minecraft:stony_peaks",
+      "temperature": 1.1,
+      "downfall": 0.05,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "postprocessors": 1,
+        "landforms": 2,
+        "flora": 1,
+        "trees": 1,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "ROOTWOUND_HOLLOW",
+      "source": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "vanilla_mapping": "minecraft:dripstone_caves",
+      "temperature": 0.55,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 3,
+      "feature_stages": {
+        "flora": 3,
+        "landforms": 1,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "SAPPHIRE_TIDAL_REACH",
+      "source": "biomes/land/maritime/wet/sapphire_tidal_reach.yml",
+      "vanilla_mapping": "minecraft:beach",
+      "temperature": 0.75,
+      "downfall": 0.85,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "preprocessors": 1,
+        "landforms": 2,
+        "flora": 2,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "SKYFALL_MEADOW",
+      "source": "biomes/land/temperate/oceanic/fantasy/skyfall_meadow.yml",
+      "vanilla_mapping": "minecraft:meadow",
+      "temperature": 0.45,
+      "downfall": 0.7,
+      "has_precipitation": true,
+      "palette_entries": 4,
+      "feature_stages": {
+        "landforms": 4,
+        "flora": 3,
+        "trees": 2,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "SUNKEN_KELP_CATHEDRAL",
+      "source": "biomes/ocean/temperate/fantasy/sunken_kelp_cathedral.yml",
+      "vanilla_mapping": "minecraft:deep_cold_ocean",
+      "temperature": 0.45,
+      "downfall": 0.0,
+      "has_precipitation": false,
+      "palette_entries": 2,
+      "feature_stages": {
+        "landforms": 3,
+        "flora": 3,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "THUNDERROOT_WOODLAND",
+      "source": "biomes/land/temperate/oceanic/fantasy/thunderroot_woodland.yml",
+      "vanilla_mapping": "minecraft:old_growth_spruce_taiga",
+      "temperature": 0.75,
+      "downfall": 0.95,
+      "has_precipitation": true,
+      "palette_entries": 4,
+      "feature_stages": {
+        "landforms": 2,
+        "flora": 4,
+        "trees": 3,
+        "structures": 5
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "TIDAL_GROTTO_CLIFFS",
+      "source": "biomes/land/maritime/dry/fantasy/tidal_grotto_cliffs.yml",
+      "vanilla_mapping": "minecraft:stony_shore",
+      "temperature": 0.72,
+      "downfall": 0.28,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 4,
+        "postprocessors": 1,
+        "structures": 9
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    },
+    {
+      "id": "WRAITHBONE_STEPPE",
+      "source": "biomes/land/dry/cold_semi_arid/wraithbone_steppe.yml",
+      "vanilla_mapping": "minecraft:windswept_savanna",
+      "temperature": 0.15,
+      "downfall": 0.2,
+      "has_precipitation": true,
+      "palette_entries": 3,
+      "feature_stages": {
+        "landforms": 3,
+        "flora": 2,
+        "trees": 2,
+        "structures": 6
+      },
+      "explicit_climate_complete": true,
+      "color_registered": true,
+      "distribution_registered": true,
+      "status": "configured_unverified"
+    }
+  ],
+  "note": "This verifies config completeness and signature diversity only. It does not test generated biome distribution, terrain visuals, weather simulation, or seasonal transitions."
+}

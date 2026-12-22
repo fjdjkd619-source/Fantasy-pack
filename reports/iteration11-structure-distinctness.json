@@ -1,0 +1,9 @@
+{
+  "iteration": 11,
+  "scope": "structures/fantasy/*.tesf",
+  "files": 160,
+  "exact_source_duplicate_groups": [],
+  "normalized_literal_placement_duplicate_groups": [],
+  "scripts_with_literal_block_calls": 149,
+  "assessment": "No exact duplicates detected by these static fingerprints. This does not establish architectural or gameplay uniqueness."
+}

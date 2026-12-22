@@ -1,0 +1,65 @@
+id: CRYSTAL_HIGHLANDS_MEDITERRANEAN
+type: BIOME
+extends:
+- ENVIRONMENT_LAND_TEMPERATE_MEDITERRANEAN
+- EQ_MOUNTAINS
+- CARVING_LAND
+- BASE
+color: $biomes/colors.yml:CRYSTAL_HIGHLANDS_MEDITERRANEAN
+tags:
+- LAND_CAVES
+- USE_RIVER
+vanilla: minecraft:stony_peaks
+palette:
+- TUFF_STONE: $meta.yml:top-y
+- TUFF_STONE: ${meta.yml:top-y} - 1
+- << meta.yml:palette-bottom
+slant:
+- threshold: 0.9
+  palette:
+  - BLOCK:minecraft:calcite: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+- threshold: 0.75
+  palette:
+  - BLOCK:minecraft:stone: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+- threshold: 0.35
+  palette:
+  - TUFF_STONE: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+features:
+  preprocessors:
+  - TRAVERTINE_WATER
+  postprocessors:
+  - TRAVERTINE_WATERFALLS
+  landforms:
+  - SMALL_MOSSY_BOULDER_PATCHES
+  - MOSSY_BOULDERS
+  - FANTASY_FLOATING_ISLANDS
+  - FANTASY_FLOATING_ISLANDS_SMALL
+  - FANTASY_FLOATING_ISLANDS_GIANT
+  - FANTASY_SURFACE_CRYSTAL_GARDEN
+  - FANTASY_CRYSTAL_CLUSTERS
+  flora:
+  - GRASS
+  trees:
+  - SPARSE_OAK_TREES
+  structures:
+  - FANTASY_RUINED_WATCHTOWERS
+  - FANTASY_CASTLE_KEEPS
+  - FANTASY_ANCIENT_SANCTUARIES
+  - FANTASY_WATER_BRIDGES
+  - FANTASY_VILLAGES
+  - FANTASY_HOMESTEADS
+  - FANTASY_ANCIENT_CITIES
+  - FANTASY_LAKES
+attributes:
+  minecraft:visual/fog_color: '#7a7291'
+  terra:biome/water_color: '#527c9c'
+  minecraft:visual/water_fog_color: '#527c9c'
+  minecraft:visual/sky_color: '#c3a9a1'
+  terra:biome/grass_color: '#8a987b'
+  terra:biome/foliage_color: '#6e8b9b'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.62
+  terra:biome/downfall: 0.24

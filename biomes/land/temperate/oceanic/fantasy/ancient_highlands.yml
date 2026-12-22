@@ -1,0 +1,70 @@
+id: ANCIENT_HIGHLANDS
+type: BIOME
+extends:
+- ENVIRONMENT_LAND_TEMPERATE_OCEANIC
+- EQ_ROCKY
+- CARVING_LAND
+- BASE
+color: $biomes/colors.yml:ANCIENT_HIGHLANDS
+tags:
+- ANCIENT_CAVES
+- USE_RIVER
+vanilla: minecraft:windswept_hills
+palette:
+- MOSS_STONE: $meta.yml:top-y
+- << meta.yml:palette-underwater
+- << meta.yml:palette-bottom
+slant:
+- threshold: 0.9
+  palette:
+  - BLOCK:minecraft:calcite: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+- threshold: 0.8
+  palette:
+  - BLOCK:minecraft:stone: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+- threshold: 0.35
+  palette:
+  - MOSSY_COBBLESTONE_STONE: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+- threshold: 0.2
+  palette:
+  - TUFF_STONE: $meta.yml:top-y
+  - << meta.yml:palette-bottom
+features:
+  preprocessors:
+  - TRAVERTINE_WATER
+  postprocessors:
+  - TRAVERTINE_WATERFALLS
+  flora:
+  - FERNS
+  - GRASS
+  trees:
+  - FANTASY_ELDER_TREE
+  - SPARSE_OAK_TREES
+  landforms:
+  - FANTASY_CRYSTAL_CLUSTERS
+  - FANTASY_FLOATING_ISLANDS
+  - FANTASY_FLOATING_ISLANDS_SMALL
+  - FANTASY_FLOATING_ISLANDS_GIANT
+  structures:
+  - FANTASY_ANCIENT_CITIES
+  - FANTASY_RUINED_WATCHTOWERS
+  - FANTASY_CASTLE_KEEPS
+  - FANTASY_ANCIENT_SANCTUARIES
+  - FANTASY_WATER_BRIDGES
+  - FANTASY_VILLAGES
+  - FANTASY_HOMESTEADS
+  - FANTASY_LAKES
+  - FANTASY_AQUEDUCTS
+  - FANTASY_OATH_HALLS
+attributes:
+  minecraft:visual/fog_color: '#6f857a'
+  terra:biome/water_color: '#527b7f'
+  minecraft:visual/water_fog_color: '#527b7f'
+  minecraft:visual/sky_color: '#93a9a0'
+  terra:biome/grass_color: '#72875c'
+  terra:biome/foliage_color: '#577c52'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.42
+  terra:biome/downfall: 0.58

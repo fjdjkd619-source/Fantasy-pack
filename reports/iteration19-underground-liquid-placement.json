@@ -1,0 +1,149 @@
+{
+  "iteration": 19,
+  "scope": "static source audit of five existing underground liquid feature configs; no feature bindings modified",
+  "candidate_count": 5,
+  "records": [
+    {
+      "id": "UNDERGROUND_WATER_LAKES",
+      "file": "features/geological/underground_water_lakes.yml",
+      "extends": null,
+      "distributor_type": "PADDED_GRID",
+      "distributor_width": 33,
+      "distributor_padding": 87,
+      "salt": 1146,
+      "locator_type": "AND",
+      "height_expressions": [
+        "${meta.yml:deepslate-top} + 5",
+        "${meta.yml:ocean-level} - 20"
+      ],
+      "structure_targets": [
+        {
+          "target": "large_underground_water_lake",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        }
+      ],
+      "has_blank_fallback": false,
+      "notes": [],
+      "salt_collisions": []
+    },
+    {
+      "id": "UNDERGROUND_WATER_STREAMS",
+      "file": "features/geological/underground_water_streams.yml",
+      "extends": null,
+      "distributor_type": "PADDED_GRID",
+      "distributor_width": 23,
+      "distributor_padding": 47,
+      "salt": 5678,
+      "locator_type": "AND",
+      "height_expressions": [
+        "${meta.yml:bottom-y} + 14",
+        "${meta.yml:ocean-level} - 20"
+      ],
+      "structure_targets": [
+        {
+          "target": "underground_water_stream",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        },
+        {
+          "target": "blank",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        }
+      ],
+      "has_blank_fallback": true,
+      "notes": [],
+      "salt_collisions": []
+    },
+    {
+      "id": "UNDERGROUND_LAVA_LAKES",
+      "file": "features/geological/underground_lava_lakes.yml",
+      "extends": null,
+      "distributor_type": "PADDED_GRID",
+      "distributor_width": 33,
+      "distributor_padding": 87,
+      "salt": 5368,
+      "locator_type": "AND",
+      "height_expressions": [
+        "${meta.yml:deepslate-top} + 5",
+        "${meta.yml:ocean-level} - 20"
+      ],
+      "structure_targets": [
+        {
+          "target": "large_underground_lava_lake",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        }
+      ],
+      "has_blank_fallback": false,
+      "notes": [
+        "Distributor salt 5368 is also used by SPARSE_HORNITOS. This is a genuine distributor-salt collision; correlation/impact is unknown, so it is documented but not changed without runtime evidence."
+      ],
+      "salt_collisions": [
+        "SPARSE_HORNITOS"
+      ]
+    },
+    {
+      "id": "UNDERGROUND_LAVA_STREAMS",
+      "file": "features/geological/underground_lava_streams.yml",
+      "extends": null,
+      "distributor_type": "PADDED_GRID",
+      "distributor_width": 23,
+      "distributor_padding": 47,
+      "salt": 6894,
+      "locator_type": "AND",
+      "height_expressions": [
+        "${meta.yml:bottom-y} + 14",
+        "${meta.yml:ocean-level} - 20"
+      ],
+      "structure_targets": [
+        {
+          "target": "underground_lava_stream",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        },
+        {
+          "target": "blank",
+          "kind": "structure_id",
+          "source_file_stem_found": true
+        }
+      ],
+      "has_blank_fallback": true,
+      "notes": [],
+      "salt_collisions": []
+    },
+    {
+      "id": "VOLCANO_WATER",
+      "file": "features/geological/volcano/volcano_water.yml",
+      "extends": "VOLCANO_FLUID",
+      "distributor_type": null,
+      "distributor_width": null,
+      "distributor_padding": null,
+      "salt": null,
+      "locator_type": null,
+      "height_expressions": [],
+      "structure_targets": [
+        {
+          "target": "BLOCK:minecraft:water",
+          "kind": "block_literal",
+          "exists_in_source": true
+        }
+      ],
+      "has_blank_fallback": false,
+      "notes": []
+    }
+  ],
+  "findings": [
+    "Water/lava lake features use PADDED_GRID width 33 and padding 87, with vertical expressions bounded by deepslate-top + 5 and ocean-level - 20.",
+    "Water/lava stream features use PADDED_GRID width 23 and padding 47, with vertical expressions bounded by bottom-y + 14 and ocean-level - 20.",
+    "VOLCANO_WATER inherits VOLCANO_FLUID; its locator uses bottom-y/top-y and terrain/spot samplers rather than the lake/stream height envelope.",
+    "Structure target existence is checked only by matching source file stems; this does not prove Terra resource resolution or placement correctness.",
+    "UNDERGROUND_LAVA_LAKES and SPARSE_HORNITOS share distributor salt 5368. Potential sampling correlation is unverified; no automatic salt rewrite was made."
+  ],
+  "limitations": [
+    "YAML source inspection only; no expression evaluation against actual world metadata.",
+    "No validation of feature stage compatibility, inherited feature semantics, liquid containment, fluid updates, chunk seams, or runtime placement.",
+    "Block literal syntax and structure file stems are not a complete registry/API validation."
+  ]
+}

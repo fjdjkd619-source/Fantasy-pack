@@ -1,0 +1,80 @@
+{
+  "iteration": 16,
+  "scope": "two explicit fantasy cave biome palette pairs",
+  "palette_bindings": [
+    {
+      "palette_id": "FANTASY_CRYSTAL_CAVERNS",
+      "biome_file": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "palette_files": [
+        "palettes/cave/fantasy-crystal/crystal_caverns.yml"
+      ],
+      "resolved": true
+    },
+    {
+      "palette_id": "FANTASY_CRYSTAL_CAVERNS_DEEPSLATE",
+      "biome_file": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "palette_files": [
+        "palettes/cave/fantasy-crystal/crystal_caverns_deepslate.yml"
+      ],
+      "resolved": true
+    },
+    {
+      "palette_id": "FANTASY_ABYSSAL_STONE",
+      "biome_file": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "palette_files": [
+        "palettes/cave/fantasy-abyss/abyssal_stone.yml"
+      ],
+      "resolved": true
+    },
+    {
+      "palette_id": "FANTASY_ABYSSAL_DEEPSLATE",
+      "biome_file": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "palette_files": [
+        "palettes/cave/fantasy-abyss/abyssal_deepslate.yml"
+      ],
+      "resolved": true
+    }
+  ],
+  "all_bindings_resolve_uniquely": true,
+  "palette_materials": {
+    "FANTASY_CRYSTAL_CAVERNS": {
+      "files": [
+        "palettes/cave/fantasy-crystal/crystal_caverns.yml",
+        "palettes/cave/fantasy-crystal/crystal_caverns_deepslate.yml"
+      ],
+      "material_entries": 18,
+      "unique_materials": [
+        "minecraft:amethyst_block",
+        "minecraft:amethyst_cluster",
+        "minecraft:calcite",
+        "minecraft:deepslate",
+        "minecraft:dripstone_block",
+        "minecraft:smooth_basalt",
+        "minecraft:stone",
+        "minecraft:tuff"
+      ]
+    },
+    "FANTASY_ABYSSAL": {
+      "files": [
+        "palettes/cave/fantasy-abyss/abyssal_stone.yml",
+        "palettes/cave/fantasy-abyss/abyssal_deepslate.yml"
+      ],
+      "material_entries": 18,
+      "unique_materials": [
+        "minecraft:basalt",
+        "minecraft:blackstone",
+        "minecraft:deepslate",
+        "minecraft:polished_deepslate",
+        "minecraft:reinforced_deepslate",
+        "minecraft:sculk",
+        "minecraft:stone",
+        "minecraft:tuff"
+      ]
+    }
+  },
+  "limitations": [
+    "Checks YAML identity and explicit biome-to-palette bindings only.",
+    "Does not validate material availability against the target Bedrock version or Terra palette runtime semantics.",
+    "Does not establish geological transition continuity, chunk-boundary behavior, or in-world appearance."
+  ]
+}

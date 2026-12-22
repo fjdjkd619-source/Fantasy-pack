@@ -1,0 +1,71 @@
+id: ASPEN_FOREST
+type: BIOME
+extends:
+  - ENVIRONMENT_LAND_CONTINENTAL_MONSOON
+  - EQ_MULTI_TERRACED_LAND
+  - CARVING_LAND
+  - BASE
+color: $biomes/colors.yml:ASPEN_FOREST
+
+tags:
+  - LAND_CAVES
+  - USE_RIVER
+
+vanilla: minecraft:birch_forest
+
+palette:
+  - GRASS: $meta.yml:top-y
+  - << meta.yml:palette-underwater
+  - << meta.yml:palette-bottom
+
+slant:
+  - threshold: 0.8
+    palette:
+      - GRASS: $meta.yml:top-y
+      - << meta.yml:palette-underwater
+      - << meta.yml:palette-bottom
+  - threshold: 0.4
+    palette:
+      - CALCITE_SLANT: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - GRASS
+    - POPPY_PATCH
+    - DANDELION_PATCH
+    - ROSE_BUSH_PATCH
+    - PEONY_PATCH
+    - LILAC_PATCH
+    - LILY_OF_THE_VALLEY_PATCH
+    - PUMPKIN_PATCHES
+  trees:
+    - SEASONAL_TREES
+    - SPARSE_FALLEN_BIRCH_TREES
+    - SPARSE_SPRUCE_TREES
+    - SPARSE_FALLEN_ASPEN_TREES
+  landforms:
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+  structures:
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+    - FANTASY_WOODLAND_SCHOOLS
+
+attributes:
+  minecraft:visual/fog_color: '#788f83'
+  terra:biome/water_color: '#4d8990'
+  minecraft:visual/water_fog_color: '#4d8990'
+  minecraft:visual/sky_color: '#91a99a'
+  terra:biome/grass_color: '#5d9564'
+  terra:biome/foliage_color: '#477d55'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.88
+  terra:biome/downfall: 0.92

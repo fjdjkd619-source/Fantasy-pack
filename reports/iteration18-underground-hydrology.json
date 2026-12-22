@@ -1,0 +1,474 @@
+{
+  "iteration": 18,
+  "scope": "explicit local feature references in biomes/cave/**/*.yml plus candidate feature inventory",
+  "cave_profile_count": 18,
+  "profiles_with_explicit_liquid_or_cryogenic_feature": 12,
+  "profiles_without_explicit_liquid_or_cryogenic_feature": [
+    "ANCIENT_CAVES",
+    "DEEP_DARK",
+    "DEEP_DARK_GROVE",
+    "FANTASY_DEEPSLATE_ABYSS",
+    "LUMEN_MYCOGLEN",
+    "SPIDER_CAVES"
+  ],
+  "feature_reference_count": 33,
+  "feature_classes": {
+    "ice_or_drip": 18,
+    "water": 13,
+    "lava": 5
+  },
+  "candidate_features": [
+    {
+      "id": "LAVA_TUNNEL",
+      "file": "features/geological/volcano/lava_tunnel.yml",
+      "referenced_by_cave_profile": true,
+      "extends": null
+    },
+    {
+      "id": "UNDERGROUND_WATER_LAKES",
+      "file": "features/geological/underground_water_lakes.yml",
+      "referenced_by_cave_profile": false,
+      "extends": null
+    },
+    {
+      "id": "UNDERGROUND_WATER_STREAMS",
+      "file": "features/geological/underground_water_streams.yml",
+      "referenced_by_cave_profile": false,
+      "extends": null
+    },
+    {
+      "id": "VOLCANO_WATER",
+      "file": "features/geological/volcano/volcano_water.yml",
+      "referenced_by_cave_profile": false,
+      "extends": "VOLCANO_FLUID"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ANCIENT_CAVES",
+      "file": "biomes/cave/ancient_caves.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 9
+    },
+    {
+      "id": "DEEP_DARK",
+      "file": "biomes/cave/deep_dark.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 6
+    },
+    {
+      "id": "DEEP_DARK_GROVE",
+      "file": "biomes/cave/deep_dark_grove.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 8
+    },
+    {
+      "id": "DRIPSTONE_CAVES",
+      "file": "biomes/cave/dripstone_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "DRIPSTONE_COLUMNS",
+          "stage": "preprocessors",
+          "file": "features/geological/dripstone/dripstone_columns.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "DRIPSTONE_CAVE_POOLS",
+          "stage": "preprocessors",
+          "file": "features/geological/dripstone/dripstone_cave_pools.yml",
+          "classes": [
+            "water",
+            "lava",
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "CEILING_DRIPSTONE",
+          "stage": "preprocessors",
+          "file": "features/geological/dripstone/ceiling_dripstone_blocks.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "DRIPSTONE_CAVES_LARGE_CEILING_DRIPSTONE",
+          "stage": "landforms",
+          "file": "features/geological/dripstone/dripstone_caves_large_ceiling_dripstone.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "DRIPSTONE_CAVES_BOULDER_PATCHES",
+          "stage": "landforms",
+          "file": "features/geological/boulders/dripstone_caves_boulder_patches.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "DRIPSTONE_CAVES_CEILING_POINTED_DRIPSTONE",
+          "stage": "flora",
+          "file": "features/geological/dripstone/dripstone_caves_ceiling_pointed_dripstone.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "DRIPSTONE_CAVES_FLOOR_POINTED_DRIPSTONE",
+          "stage": "flora",
+          "file": "features/geological/dripstone/dripstone_caves_floor_pointed_dripstone.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 8
+    },
+    {
+      "id": "FANTASY_CRYSTAL_CAVES",
+      "file": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "SMALL_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "BIG_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 9
+    },
+    {
+      "id": "FANTASY_DEEPSLATE_ABYSS",
+      "file": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 11
+    },
+    {
+      "id": "FANTASY_MOSS_GROTTO",
+      "file": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "LUSH_CAVE_WATER_POOLS",
+          "stage": "preprocessors",
+          "file": "features/geological/lush_cave_water_pools.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "SMALL_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "BIG_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 16
+    },
+    {
+      "id": "LUMEN_MYCOGLEN",
+      "file": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 10
+    },
+    {
+      "id": "ROOTWOUND_HOLLOW",
+      "file": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "PALE_MOSS_CARPET_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/pale_moss_carpet_caves.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 9
+    },
+    {
+      "id": "ICE_CAVES",
+      "file": "biomes/cave/ice_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "ICE_CAVE_STALACTITES",
+          "stage": "landforms",
+          "file": "features/geological/ice/ice_cave_stalactites.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "ICE_CAVE_STALAGMITES",
+          "stage": "landforms",
+          "file": "features/geological/ice/ice_cave_stalagmites.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "ICE_CAVE_SNOW",
+          "stage": "postprocessors",
+          "file": "features/geological/ice_cave_snow.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "FANTASY_FROST_THRONES",
+          "stage": "structures",
+          "file": "features/fantasy/frost_thrones.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 4
+    },
+    {
+      "id": "JUNGLE_CAVES",
+      "file": "biomes/cave/jungle_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "CAVE_BLUE_ORCHID_PATCH",
+          "stage": "flora",
+          "file": "features/vegetation/flowers/cave_blue_orchid_patch.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 8
+    },
+    {
+      "id": "LAVA_TUBES",
+      "file": "biomes/cave/lava_tubes.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "HORNITOS",
+          "stage": "landforms",
+          "file": "features/geological/hornitos.yml",
+          "classes": [
+            "water",
+            "lava"
+          ],
+          "extends": null
+        },
+        {
+          "id": "MOLTEN_ROCKS",
+          "stage": "landforms",
+          "file": "features/geological/molten_rocks.yml",
+          "classes": [
+            "lava"
+          ],
+          "extends": null
+        },
+        {
+          "id": "LAVA_TUNNEL",
+          "stage": "landforms",
+          "file": "features/geological/volcano/lava_tunnel.yml",
+          "classes": [
+            "lava"
+          ],
+          "extends": null
+        },
+        {
+          "id": "FANTASY_MAGMA_CONDUITS",
+          "stage": "structures",
+          "file": "features/fantasy/magma_conduits.yml",
+          "classes": [
+            "lava"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 5
+    },
+    {
+      "id": "LUSH_CAVES",
+      "file": "biomes/cave/lush_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "LUSH_CAVE_WATER_POOLS",
+          "stage": "preprocessors",
+          "file": "features/geological/lush_cave_water_pools.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "SMALL_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "BIG_DRIPLEAF_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 12
+    },
+    {
+      "id": "ICE_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/ice/ice_mushroom_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "CAVE_GLOW_LICHEN",
+          "stage": "flora",
+          "file": "features/vegetation/cave_glow_lichen.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        },
+        {
+          "id": "ICE_CAVE_STALACTITES",
+          "stage": "landforms",
+          "file": "features/geological/ice/ice_cave_stalactites.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "ICE_CAVE_STALAGMITES",
+          "stage": "landforms",
+          "file": "features/geological/ice/ice_cave_stalagmites.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "ICE_CAVE_SNOW",
+          "stage": "postprocessors",
+          "file": "features/geological/ice_cave_snow.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 10
+    },
+    {
+      "id": "MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/mushroom_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "CAVE_GLOW_LICHEN",
+          "stage": "flora",
+          "file": "features/vegetation/cave_glow_lichen.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 7
+    },
+    {
+      "id": "TROPICAL_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/tropical_mushroom_caves.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "CAVE_GLOW_LICHEN",
+          "stage": "flora",
+          "file": "features/vegetation/cave_glow_lichen.yml",
+          "classes": [
+            "water"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 10
+    },
+    {
+      "id": "RESIN_ROOTS",
+      "file": "biomes/cave/resin_roots.yml",
+      "local_liquid_or_cryogenic_features": [
+        {
+          "id": "PALE_MOSS_CARPET_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/pale_moss_carpet_caves.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        },
+        {
+          "id": "EYEBLOSSOM_PATCH_CAVES",
+          "stage": "flora",
+          "file": "features/vegetation/flowers/eyeblossom_patch_caves.yml",
+          "classes": [
+            "ice_or_drip"
+          ],
+          "extends": null
+        }
+      ],
+      "local_feature_count": 9
+    },
+    {
+      "id": "SPIDER_CAVES",
+      "file": "biomes/cave/spider_caves.yml",
+      "local_liquid_or_cryogenic_features": [],
+      "local_feature_count": 6
+    }
+  ],
+  "limitations": [
+    "Classification is lexical and based on explicit feature IDs/source text; it does not prove that a feature places liquid blocks successfully.",
+    "Inherited feature groups are not expanded.",
+    "No feature was attached to a biome in this iteration because the repository does not establish a safe, intended cave-stage binding for the orphan underground stream candidate.",
+    "No Terra compilation, world generation, fluid simulation, chunk-boundary, or visual test was run."
+  ]
+}

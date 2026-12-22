@@ -1,0 +1,76 @@
+id: DENSELY_WOODED_HIGHLANDS
+type: BIOME
+extends:
+  - ENVIRONMENT_LAND_TEMPERATE_OCEANIC
+  - EQ_LAND
+  - CARVING_LAND
+  - ORES_EMERALD
+  - DEPOSITS_INFESTED
+  - BASE
+color: $biomes/colors.yml:DENSELY_WOODED_HIGHLANDS
+
+vanilla: minecraft:windswept_hills
+
+tags:
+  - DEEP_DARK
+  - USE_RIVER
+
+palette:
+  - GRASS_MOSSY: $meta.yml:top-y
+  - << meta.yml:palette-underwater
+  - << meta.yml:palette-bottom
+
+slant:
+  - threshold: 0.8
+    palette:
+      - GRASS: $meta.yml:top-y
+      - << meta.yml:palette-underwater
+      - << meta.yml:palette-bottom
+  - threshold: 0.5
+    palette:
+      - MOSS_STONE: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+  - threshold: 0.45
+    palette:
+      - MOSSY_COBBLESTONE_STONE: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+  - threshold: 0.4
+    palette:
+      - BLOCK:minecraft:andesite: $meta.yml:top-y
+      - << meta.yml:palette-bottom
+
+features:
+  landforms:
+    - SMALL_MOSSY_BOULDER_PATCHES
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+  flora:
+    - GRASS
+    - DANDELION_PATCH
+    - SWEET_BERRY_BUSH_PATCHES
+    - WILDFLOWERS
+  trees:
+    - OAK_BUSH_PATCHES
+    - SPRUCE_TREES
+  structures:
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+    - FANTASY_CHARCOAL_DEPOTS
+
+attributes:
+  minecraft:visual/fog_color: '#78969a'
+  terra:biome/water_color: '#4d8793'
+  minecraft:visual/water_fog_color: '#4d8793'
+  minecraft:visual/sky_color: '#9bb4b2'
+  terra:biome/grass_color: '#789d79'
+  terra:biome/foliage_color: '#648c6b'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.48
+  terra:biome/downfall: 0.62

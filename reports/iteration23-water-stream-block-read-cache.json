@@ -1,0 +1,25 @@
+{
+  "iteration": 23,
+  "scope": "source-level audit of duplicate block reads in underground_water_stream.tesf",
+  "file": "structures/geological/underground_water_stream.tesf",
+  "checks": {
+    "guarded_check_present": true,
+    "one_cached_existing_block_read": true,
+    "water_exclusion_uses_cached_value": true,
+    "no_repeated_getblock_at_target": true,
+    "water_write_unchanged": true
+  },
+  "summary": {
+    "guarded_getBlock_calls_before": 1,
+    "guarded_getBlock_calls_after": 1,
+    "duplicate_reads_removed": 0,
+    "reduction_percent_in_guarded_branch": 0.0,
+    "passed": true
+  },
+  "limitations": [
+    "The original condition contained one getBlock call, so this change restructures the guard for explicit single-read caching but does not reduce its call count.",
+    "This verifies source structure only; no TerraScript compile or runtime profiler was available.",
+    "The optimization assumes a stable block value during this synchronous branch.",
+    "No fluid placement, geometry, loop bounds, random parameters, sampler calls, feature bindings, salts, or biome registrations were changed."
+  ]
+}

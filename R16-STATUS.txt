@@ -1,0 +1,121 @@
+UNFINISHED DEVELOPMENT BUILD. Not a complete R16 pack.
+Reworked scripts: fantasy_ancient_city, fantasy_castle_keep, fantasy_dark_citadel, fantasy_dragon_roost, fantasy_elder_tree, fantasy_floating_island, fantasy_floating_island_giant, fantasy_floating_island_small, fantasy_rune_library, fantasy_surface_crystal_garden, fantasy_village
+Remaining: individual redesign of other legacy structures, full 30+30 biome acceptance, actual texture resource pack, seasonal/weather integration, terrain-aware placement and cross-chunk persistence, runtime and visual validation.
+YAML parser errors: 0
+
+Iteration 3: three island scripts redesigned; not visually accepted. Waterfall, linked islands and terrain collision remain pending.
+
+Iteration 4: castle replaced with asymmetric curtain, gatehouse, great hall, chapel, service wings, keep and courtyard. Stair traversal, terrain fit, block registry and visual acceptance pending. Accepted structures 0/150; biomes 0/60.
+
+
+Iteration 8 — rare biome tranche and static authoring cleanup
+Added 15 independently configured fantasy biome profiles and registered them in the existing climate/cave providers: Frostfire Caldera, Glasswind Badlands, Thunderroot Woodland, Moonlit Cypress Marsh, Azure Mist Fen, Obsidian Crown Range, Skyfall Meadow, Wraithbone Steppe, Golden Aspen Sanctum, Sapphire Tidal Reach, Gloamfathom Trench, Emberglass Vents, Sunken Kelp Cathedral, Lumen Mycoglen, and Rootwound Hollow. Each new config defines an environment/terrain parent, block palette, climate/visual attributes, feature groups, and distribution placement.
+Removed only byte-identical repeated top-level block-placement loops from four previously redesigned scripts (fantasy_castle_keep, fantasy_village, fantasy_ancient_city, fantasy_dragon_roost); generated block states are unchanged for those repeated writes.
+Static validation is documented by tools/validate_r16.py. Terra runtime, PNX adapter, cross-chunk behavior, block registry and visual inspection were not available in this session. Accepted structures: 0/150. Accepted biomes: 0/60 (ordinary 0/30, fantasy 0/30). The new 15 fantasy biomes are configured but not runtime-accepted.
+
+
+Iteration 8 final static verification: 1,040/1,040 YAML files parsed; 0 duplicate IDs by type; 0 missing biome feature refs; 0 missing palette refs; 0 missing feature-to-structure refs; all 30 catalogued rare-fantasy IDs have configs, distribution registration, and color keys; 0 TerraScript delimiter errors; 0 unresolved nested structure() targets. Remaining static warning: 267 getBlock() calls need manual performance review (no blind replacement). Static validation does not compile TerraScript or prove Terra/PNX runtime, block registry, cross-chunk, BlockEntity, visual or performance behavior. Reports and catalog: docs/R16_ITERATION8_CATALOG.md, docs/R16_ENGINE_ADAPTER_GAPS.md, catalog/r16_catalog.json, reports/iteration8-static-validation.json, reports/iteration8-terrascript-performance.json.
+
+Iteration 9: optimized 68 direct air/non-air getBlock comparisons to check() across 29 scripts. Added a bounded downward terrain search and fail-closed behavior to 16 fallen-tree scripts (single-point and four-corner scans), preventing unbounded descent when no supporting terrain is found. Specific-material getBlock() calls were intentionally retained. Runtime TerraScript compilation and world generation remain unverified. Acceptance remains structures 0/150; biomes 0/60 (ordinary 0/30, fantasy 0/30).
+
+Iteration 11 — architecture and biome climate tranche:
+- Added 6 configured structure roots with 6 feature configs; new roots have 3,707 unique literal block placements and are connected to matching biome feature stages.
+- Updated 12 rare-fantasy biomes with explicit temperature/downfall and visual atmosphere attributes; all 30 designated rare-fantasy profiles now pass the climate completeness audit and have unique config signatures.
+- Full inventory: 160 fantasy TerraScript structure roots; 282 non-abstract biome configs, including 30 designated rare-fantasy profiles; 482 features; 1,046 YAML files.
+- Static validation: 0 YAML errors, 0 missing biome-feature/palette/structure/nested-structure refs, 0 TerraScript delimiter errors. The new-tranche geometry audit has 0 errors.
+- Runtime and visual acceptance were not run. Accepted structures remain 0/150; accepted biomes remain 0/60. Runtime/adapter gaps remain tracked in docs/R16_ENGINE_ADAPTER_GAPS.md.
+
+
+Iteration 12 — ordinary biome climate/visual tranche:
+- Added explicit temperature, downfall/precipitation, fog, water, sky, grass and foliage attributes to 30 ordinary land/river biome profiles that previously relied on inherited environment values.
+- Climate envelopes were conservatively inferred from biome IDs, source paths and declared environment parents; they are configuration authoring values, not measured climate simulation.
+- Terra runtime and visual generation were not available. Accepted structures remain 0/150; accepted biomes remain 0/60 (ordinary 0/30, fantasy 0/30).
+
+Iteration 13 — ordinary biome passport tranche:
+- Generated source-faithful passports for the 30 ordinary biome profiles updated in Iteration 12: 26 land and 4 river profiles.
+- Recorded 519 local feature references, explicit climate fields, visual color attributes, declared parents, tags, palettes and local feature groups.
+- Audit: 30/30 profiles documented; 0 missing source profiles; 0 errors; 0 warnings.
+- This is documentation/static coverage, not Terra inheritance simulation or runtime acceptance. Accepted structures: 0/150. Accepted biomes: 0/60 (ordinary 0/30, rare/fantasy 0/30).
+
+ITERATION 14 — UNDERGROUND BIOME AUDIT
+- 18 cave-biome YAML profiles documented in source-grounded passports.
+- 157 local feature references inventoried; 14 profiles declare local structure groups.
+- 5 profiles explicitly declare the complete local climate field set; other profiles may inherit values, which this static audit does not resolve or runtime-verify.
+- Full static validation: 1,046 YAML parsed; 0 parse errors; 0 missing biome-feature, palette, feature-structure, or nested-structure references; 0 delimiter errors; 0 hard errors.
+- Existing performance warning: 201 getBlock() calls.
+- Runtime/visual validation: NOT RUN. Acceptance remains 0/150 structures and 0/60 biomes.
+
+
+ITERATION 15 — UNDERGROUND FEATURE-CHAIN AUDIT
+- Added tools/audit_underground_feature_chains.py and docs/R16_UNDERGROUND_FEATURE_CHAIN_AUDIT.md.
+- Audited all 18 explicit cave-biome YAML profiles: 157 local feature references across flora, preprocessors, postprocessors, landforms, structures, and trees.
+- Resolved all 157 local feature references to feature configs; 0 missing feature IDs.
+- Traced 88 structure-target references from 109 feature configs with structure targets; 0 unknown target IDs.
+- 14 cave profiles declare a local structures stage. Inherited stages are intentionally not expanded or counted.
+- Static validator: 1,046 YAML parsed; 0 parse errors; 0 missing biome-feature, palette, feature-structure, or nested-structure references; 0 delimiter errors; 0 hard errors. Existing warning: 201 getBlock() calls.
+- TerraScript compile, Terra/PNX runtime, cross-chunk behavior, and visual generation remain unverified. Acceptance remains 0/150 structures and 0/60 biomes.
+
+
+ITERATION 16 — FANTASY CAVE GEOLOGY PALETTES
+- Added four dedicated upper/deepslate palette configs for FANTASY_CRYSTAL_CAVES and FANTASY_DEEPSLATE_ABYSS.
+- Replaced shared ANCIENT_CAVES palette bindings in those two profiles with biome-specific palette pairs.
+- Palette audit: all 4 IDs resolve uniquely; 36 material entries across the four files; 12 unique block IDs across both palette families.
+- Static validator: 1,050 YAML parsed, 0 parse errors, 0 missing biome-palette refs, 0 hard errors.
+- Catalog rebuilt. Runtime palette semantics, target-version block availability, geological continuity and visual output are NOT verified.
+- Existing performance warning: 201 getBlock() calls. Accepted structures 0/150; accepted biomes 0/60.
+
+ITERATION 17 — ADDITIONAL FANTASY CAVE GEOLOGY PALETTES
+- Added six dedicated upper/deepslate palette resources for FANTASY_MOSS_GROTTO, LUMEN_MYCOGLEN, and ROOTWOUND_HOLLOW; replaced their generic lush-cave, mushroom-cave, and resin-root palette bindings.
+- New tranche: 6 palette files, 6 unique palette IDs, 6 explicit biome-to-palette bindings; 96 material entries across all 10 fantasy-cave palette files (including Iteration 16).
+- Material identifiers were cross-checked for textual presence in existing pack sources; this is not a target-version Bedrock registry check.
+- Static validator: 1,056 YAML parsed; 0 parse errors; 0 missing biome-palette refs; 0 missing biome-feature, feature-structure, or nested-structure refs; 0 delimiter errors; 0 hard errors.
+- Existing warning: 201 getBlock() calls remain for manual review. Runtime palette semantics, target-version block availability, geological continuity, chunk-boundary behavior, and visual output are NOT verified.
+- Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+ITERATION 18 — UNDERGROUND HYDROLOGY LINK AUDIT
+- Added tools/audit_underground_hydrology.py, docs/R16_UNDERGROUND_HYDROLOGY_AUDIT.md, and reports/iteration18-underground-hydrology.json.
+- Audited explicit local feature lists in all 18 cave-biome profiles. 12 profiles contain at least one lexically identified water/lava/ice/drip feature; 6 have no such explicit local reference (ANCIENT_CAVES, DEEP_DARK, DEEP_DARK_GROVE, FANTASY_DEEPSLATE_ABYSS, LUMEN_MYCOGLEN, SPIDER_CAVES).
+- Found existing but locally unreferenced underground liquid feature candidates UNDERGROUND_WATER_LAKES, UNDERGROUND_WATER_STREAMS, and VOLCANO_WATER. No biome links were added: intended stages, inheritance, placement semantics, and runtime safety are not established by source evidence.
+- Static validator: 1,056 YAML parsed; 0 parse errors; 0 missing biome-feature/palette/feature-structure/nested-structure refs; 0 delimiter errors; 0 hard errors. Existing warning: 201 getBlock() calls. Validator reports 66 unreferenced feature configs; this is retained as a review inventory, not automatically treated as defect.
+- No Terra compile, fluid simulation, chunk-boundary, runtime, or visual test was run. Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+ITERATION 19 — UNDERGROUND LIQUID PLACEMENT AUDIT
+- Added reproducible static inspection for UNDERGROUND_WATER_LAKES, UNDERGROUND_WATER_STREAMS, UNDERGROUND_LAVA_LAKES, UNDERGROUND_LAVA_STREAMS, and VOLCANO_WATER.
+- Recorded distributor geometry, vertical expressions, inheritance, and structure/block targets in docs/R16_UNDERGROUND_LIQUID_PLACEMENT_AUDIT.md and reports/iteration19-underground-liquid-placement.json.
+- Confirmed distributor salt 5368 is shared by UNDERGROUND_LAVA_LAKES and SPARSE_HORNITOS. Correlation impact is unknown; left unchanged pending runtime evidence.
+- No new feature bindings were introduced.
+- Static validation: 1,056 YAML parsed; 0 hard errors; 0 missing references; existing warning: 201 getBlock() calls.
+- Runtime/fluid/chunk-boundary/visual validation NOT RUN. Accepted structures: 0/150. Accepted biomes: 0/60.
+
+ITERATION 20 — UNDERGROUND LIQUID GEOMETRY AUDIT
+- Added a reproducible static geometry/workload audit for four existing liquid structure scripts: large water/lava lakes and underground water/lava streams.
+- Conservative horizontal half-extents: water lake 8.49 blocks; lava lake 10.97; both streams 18.99. Stream loop upper estimate: 103,173 inner iterations and up to 309,519 simplex sampler calls per placement, based on source parameter bounds; not measured runtime counts.
+- Stream structures are prioritized for later profiling. No script geometry, feature bindings, salts, or biome registrations changed.
+- Static validation: 1,056 YAML parsed; 0 parse errors; 0 missing refs; 0 delimiter errors; 0 hard errors. Existing warning: 201 getBlock() calls.
+- Runtime/performance/chunk/fluid/visual behavior NOT VERIFIED. Accepted structures 0/150; accepted biomes 0/60.
+
+ITERATION 21 — UNDERGROUND LIQUID DISTANCE-EXPRESSION CACHE
+- In four existing liquid TESF scripts (large water/lava lakes and underground water/lava streams), consolidated three identical per-voxel distance-expression evaluations into one `distanceSquared` value reused by the three threshold checks.
+- Source-level arithmetic count for the distance expression: 9 `pow()` calls per voxel before, 3 after (66.7% fewer distance-expression `pow()` calls); expression evaluations reduced 3 -> 1 per voxel.
+- Kept all three simplex sampler calls, loop bounds, shape thresholds, geometry parameters, random parameters, block reads/writes, feature bindings, salts, and biome registrations unchanged.
+- Added `tools/audit_liquid_distance_cache.py`, `docs/R16_LIQUID_DISTANCE_CACHE_OPTIMIZATION.md`, and `reports/iteration21-liquid-distance-cache.json`.
+- Dedicated source audit: 4/4 scripts passed; one cache declaration and three threshold uses in each script; no remaining inline duplicate expression.
+- Full static validation: 1,056 YAML parsed; 0 parse errors; 0 missing references; 0 delimiter errors; 0 hard errors. Existing warning remains: 201 `getBlock()` calls. Catalog rebuilt.
+- No TerraScript runtime compile, profiler, fluid simulation, chunk-seam, or visual test was available. The operation-count reduction is not a measured runtime speedup. Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+ITERATION 22 — GUARDED BLOCK-READ CACHE IN UNDERGROUND LAVA STREAM
+- In structures/geological/underground_lava_stream.tesf, consolidated two getBlock() calls at the same coordinates into one `existingBlock` local read, retaining the outer check(...) != "AIR" guard and both lava/magma exclusions.
+- Dedicated audit: 5/5 assertions passed; guarded getBlock calls 2 → 1 (50% reduction in this branch).
+- No changes to fluid writes, geometry, loop bounds, random parameters, sampler calls, feature bindings, salts, or biome registrations.
+- Full static validation: 1,056 YAML parsed; 0 parse errors; 0 missing biome-feature/palette/feature-structure/nested-structure refs; 0 delimiter errors; 0 hard errors; 1 warning remains. Global getBlock() calls: 200 (down from 201).
+- Added tools/audit_liquid_block_read_cache.py, docs/R16_LIQUID_BLOCK_READ_CACHE_OPTIMIZATION.md, reports/iteration22-liquid-block-read-cache.json, and reports/iteration22-static-validation.json.
+- No TerraScript runtime compile, profiler, fluid simulation, chunk-seam, or visual test. Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+ITERATION 23 — EXPLICIT GUARDED BLOCK READ IN UNDERGROUND WATER STREAM
+- In structures/geological/underground_water_stream.tesf, retained the existing AIR check as an outer guard and moved the single getBlock() result into a local existingBlock variable before testing minecraft:water.
+- The source already performed one getBlock() call in this branch; this is a control-flow/readability alignment with the lava-stream implementation, not a call-count reduction. No performance gain is claimed.
+- Preserved the water exclusion, rock replacement target, water placement statement, geometry, loop bounds, random parameters, sampler calls, feature bindings, salts, and biome registrations.
+- Added tools/audit_water_stream_block_read_cache.py, docs/R16_WATER_STREAM_BLOCK_READ_CACHE.md, reports/iteration23-water-stream-block-read-cache.json, and reports/iteration23-static-validation.json.
+- Dedicated source audit: 5/5 assertions passed. Target branch getBlock calls remain 1 -> 1.
+- Full static validation: 1,056 YAML parsed; 0 parse errors; 0 missing biome-feature/palette/feature-structure/nested-structure refs; 0 delimiter errors; 0 hard errors. Existing warning remains: 200 getBlock() calls. Catalog rebuilt.
+- TerraScript runtime compile, profiler, fluid simulation, chunk seam, and visual validation NOT RUN. Accepted structures remain 0/150; accepted biomes remain 0/60.

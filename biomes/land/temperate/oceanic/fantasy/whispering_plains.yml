@@ -1,0 +1,49 @@
+id: FANTASY_WHISPERING_PLAINS
+type: BIOME
+extends:
+- ENVIRONMENT_LAND_TEMPERATE_OCEANIC
+- EQ_FLAT_BUMPY
+- CARVING_LAND
+- BASE
+color: $biomes/colors.yml:FANTASY_WHISPERING_PLAINS
+tags:
+- LAND_CAVES
+- USE_RIVER
+vanilla: minecraft:plains
+palette:
+- GRASS: $meta.yml:top-y
+- << meta.yml:palette-underwater
+- << meta.yml:palette-bottom
+features:
+  trees:
+  - SPARSE_OAK_TREES
+  flora:
+  - TALL_GRASS
+  - WHITE_FLOWER_COVER
+  - BUSH
+  structures:
+  - FANTASY_LAKES
+  - FANTASY_VILLAGES
+  - FANTASY_HOMESTEADS
+  - FANTASY_WATER_BRIDGES
+  - FANTASY_RUINED_WATCHTOWERS
+  - FANTASY_CASTLE_KEEPS
+  - FANTASY_ANCIENT_SANCTUARIES
+  - FANTASY_ANCIENT_CITIES
+  - FANTASY_GRAIN_MARKETS
+  - FANTASY_WINDMILLS
+  - FANTASY_HARVEST_FAIRS
+  landforms:
+  - FANTASY_FLOATING_ISLANDS
+  - FANTASY_FLOATING_ISLANDS_SMALL
+  - FANTASY_FLOATING_ISLANDS_GIANT
+attributes:
+  minecraft:visual/fog_color: '#788b83'
+  terra:biome/water_color: '#5e8b86'
+  minecraft:visual/water_fog_color: '#5e8b86'
+  minecraft:visual/sky_color: '#a8b7a0'
+  terra:biome/grass_color: '#91a36b'
+  terra:biome/foliage_color: '#7d965d'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.52
+  terra:biome/downfall: 0.48

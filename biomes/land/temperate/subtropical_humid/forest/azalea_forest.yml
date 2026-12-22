@@ -1,0 +1,81 @@
+id: AZALEA_FOREST
+type: BIOME
+extends:
+  - ENVIRONMENT_LAND_TEMPERATE_SUBTROPICAL_HUMID
+  - EQ_MULTI_TERRACED_LAND
+  - CARVING_LAND
+  - BASE
+color: $biomes/colors.yml:AZALEA_FOREST
+
+tags:
+  - LAND_CAVES
+  - USE_RIVER
+
+vanilla: minecraft:forest
+
+palette:
+  - GRASS: $meta.yml:top-y
+  - GRASS_MOSSY: 90
+  - << meta.yml:palette-underwater
+  - << meta.yml:palette-bottom
+
+slant:
+  - threshold: 0.8
+    palette:
+      - GRASS: $meta.yml:top-y
+      - << meta.yml:palette-underwater
+      - << meta.yml:palette-bottom
+  - threshold: 0.6
+    palette:
+      - CALCITE_DIORITE_MIX: $meta.yml:top-y
+      - << meta.yml:palette-underwater
+      - << meta.yml:palette-bottom
+  - threshold: 0.3
+    palette:
+      - << meta.yml:palette-slant-generic
+      - << meta.yml:palette-bottom
+
+features:
+  flora:
+    - TALL_GRASS
+    - DRY_GRASS
+    - POPPY_PATCH
+    - DANDELION_PATCH
+    - ROSE_BUSH_PATCH
+    - PEONY_PATCH
+    - LILAC_PATCH
+    - LILY_OF_THE_VALLEY_PATCH
+    - BUSH
+    - AZALEA_BLOCK
+  trees:
+    - DENSE_AZALEA_TREE_PATCHES
+    - SUBTROPICAL_BUSHES
+    - SPARSE_DARK_OAK_TREE_PATCHES
+    - SPARSE_FALLEN_DARK_OAK_TREES
+  landforms:
+    - MOSSY_BOULDERS
+    - SMALL_MOSSY_BOULDER_PATCHES
+    - FANTASY_FLOATING_ISLANDS
+    - FANTASY_FLOATING_ISLANDS_SMALL
+    - FANTASY_FLOATING_ISLANDS_GIANT
+  structures:
+    - FANTASY_RUINED_WATCHTOWERS
+    - FANTASY_CASTLE_KEEPS
+    - FANTASY_ANCIENT_SANCTUARIES
+    - FANTASY_VILLAGES
+    - FANTASY_HOMESTEADS
+    - FANTASY_ANCIENT_CITIES
+    - FANTASY_LAKES
+    - FANTASY_WATER_BRIDGES
+    - FANTASY_APOTHECARY_HALLS
+
+attributes:
+  minecraft:visual/fog_color: '#788f83'
+  terra:biome/water_color: '#4d8990'
+  minecraft:visual/water_fog_color: '#4d8990'
+  minecraft:visual/sky_color: '#91a99a'
+  terra:biome/grass_color: '#5d9564'
+  terra:biome/foliage_color: '#477d55'
+  terra:biome/has_precipitation: true
+  terra:biome/temperature: 0.88
+  terra:biome/downfall: 0.92

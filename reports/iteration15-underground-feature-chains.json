@@ -1,0 +1,1880 @@
+{
+  "iteration": 15,
+  "scope": "explicit local references in biomes/cave/**/*.yml",
+  "cave_profile_count": 18,
+  "local_feature_references": 157,
+  "missing_feature_references": 0,
+  "feature_configs_with_structure_targets": 109,
+  "structure_target_references": 88,
+  "unknown_structure_targets": [],
+  "stage_counts": {
+    "flora": 16,
+    "preprocessors": 7,
+    "postprocessors": 10,
+    "landforms": 16,
+    "structures": 14,
+    "trees": 7
+  },
+  "biomes": [
+    {
+      "id": "ANCIENT_CAVES",
+      "file": "biomes/cave/ancient_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 9,
+      "stages": {
+        "flora": [
+          {
+            "id": "ANCIENT_FLOWER_COVER",
+            "feature_file": "features/vegetation/flowers/torchflower_cover.yml",
+            "targets": []
+          }
+        ],
+        "preprocessors": [
+          {
+            "id": "SUSPICIOUS_SAND_DEPOSITS",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_sand_deposits.yml",
+            "targets": [
+              "SUSPICIOUS_SAND_DEPOSIT"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_GRAVEL_DEPOSITS",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_gravel_deposits.yml",
+            "targets": [
+              "SUSPICIOUS_GRAVEL_DEPOSIT"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "TRIAL_RUIN_REMNANTS",
+            "feature_file": "features/misc/trial_ruin_remnants.yml",
+            "targets": [
+              "trial_ruin_remnant"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_SAND",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_sand.yml",
+            "targets": [
+              "suspicious_sand"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_GRAVEL",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_gravel.yml",
+            "targets": [
+              "suspicious_gravel"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "GREAT_BAOBAB_TREES",
+            "feature_file": "features/vegetation/trees/great_baobab_trees.yml",
+            "targets": [
+              "place_great_baobab_tree_underground"
+            ]
+          },
+          {
+            "id": "FOSSILS",
+            "feature_file": "features/geological/fossils.yml",
+            "targets": []
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_ABANDONED_MINES",
+            "feature_file": "features/fantasy/abandoned_mines.yml",
+            "targets": [
+              "fantasy_abandoned_mine"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "SUSPICIOUS_SAND_DEPOSITS",
+          "target": "SUSPICIOUS_SAND_DEPOSIT",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_GRAVEL_DEPOSITS",
+          "target": "SUSPICIOUS_GRAVEL_DEPOSIT",
+          "known": true
+        },
+        {
+          "feature": "TRIAL_RUIN_REMNANTS",
+          "target": "trial_ruin_remnant",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_SAND",
+          "target": "suspicious_sand",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_GRAVEL",
+          "target": "suspicious_gravel",
+          "known": true
+        },
+        {
+          "feature": "GREAT_BAOBAB_TREES",
+          "target": "place_great_baobab_tree_underground",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ABANDONED_MINES",
+          "target": "fantasy_abandoned_mine",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 7
+    },
+    {
+      "id": "DEEP_DARK",
+      "file": "biomes/cave/deep_dark.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 6,
+      "stages": {
+        "preprocessors": [
+          {
+            "id": "SCULK_WEBS",
+            "feature_file": "features/vegetation/sculk/sculk_webs.yml",
+            "targets": [
+              "BLOCK:minecraft:sculk"
+            ]
+          },
+          {
+            "id": "SCULK_PATCHES",
+            "feature_file": "features/vegetation/sculk/sculk_patches.yml",
+            "targets": []
+          },
+          {
+            "id": "SCULK_TENDRIL",
+            "feature_file": "features/vegetation/sculk/sculk_tendril.yml",
+            "targets": []
+          }
+        ],
+        "trees": [
+          {
+            "id": "SCULK_BLOBS",
+            "feature_file": "features/vegetation/sculk/sculk_blobs.yml",
+            "targets": [
+              "sculk_blob"
+            ]
+          }
+        ],
+        "flora": [
+          {
+            "id": "SCULK_FLORA",
+            "feature_file": "features/vegetation/sculk/sculk_flora.yml",
+            "targets": []
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_ECHO_LABYRINTHS",
+            "feature_file": "features/fantasy/echo_labyrinths.yml",
+            "targets": [
+              "fantasy_echo_labyrinth"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "SCULK_BLOBS",
+          "target": "sculk_blob",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ECHO_LABYRINTHS",
+          "target": "fantasy_echo_labyrinth",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 3
+    },
+    {
+      "id": "DEEP_DARK_GROVE",
+      "file": "biomes/cave/deep_dark_grove.yml",
+      "extends": [
+        "CAVE",
+        "EQ_GLOBAL_OCEAN",
+        "BASE"
+      ],
+      "local_feature_count": 8,
+      "stages": {
+        "preprocessors": [
+          {
+            "id": "SCULK_WEBS",
+            "feature_file": "features/vegetation/sculk/sculk_webs.yml",
+            "targets": [
+              "BLOCK:minecraft:sculk"
+            ]
+          },
+          {
+            "id": "SCULK_PATCHES",
+            "feature_file": "features/vegetation/sculk/sculk_patches.yml",
+            "targets": []
+          },
+          {
+            "id": "SCULK_TENDRIL",
+            "feature_file": "features/vegetation/sculk/sculk_tendril.yml",
+            "targets": []
+          }
+        ],
+        "trees": [
+          {
+            "id": "SCULK_BLOBS",
+            "feature_file": "features/vegetation/sculk/sculk_blobs.yml",
+            "targets": [
+              "sculk_blob"
+            ]
+          }
+        ],
+        "flora": [
+          {
+            "id": "SCULK_FLORA",
+            "feature_file": "features/vegetation/sculk/sculk_flora.yml",
+            "targets": []
+          },
+          {
+            "id": "LARGE_CEILING_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_ceiling_vines_underground.yml",
+            "targets": [
+              "large_ceiling_vines"
+            ]
+          },
+          {
+            "id": "LARGE_OAK_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_oak_leaf_vines_underground.yml",
+            "targets": [
+              "BLOCK:minecraft:oak_leaves[persistent=true]"
+            ]
+          },
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "SCULK_BLOBS",
+          "target": "sculk_blob",
+          "known": true
+        },
+        {
+          "feature": "LARGE_CEILING_VINES_UNDERGROUND",
+          "target": "large_ceiling_vines",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 4
+    },
+    {
+      "id": "DRIPSTONE_CAVES",
+      "file": "biomes/cave/dripstone_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 8,
+      "stages": {
+        "preprocessors": [
+          {
+            "id": "DRIPSTONE_COLUMNS",
+            "feature_file": "features/geological/dripstone/dripstone_columns.yml",
+            "targets": [
+              "dripstone_column"
+            ]
+          },
+          {
+            "id": "DRIPSTONE_CAVE_POOLS",
+            "feature_file": "features/geological/dripstone/dripstone_cave_pools.yml",
+            "targets": []
+          },
+          {
+            "id": "CEILING_DRIPSTONE",
+            "feature_file": "features/geological/dripstone/ceiling_dripstone_blocks.yml",
+            "targets": [
+              "BLOCK:minecraft:dripstone_block"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "DRIPSTONE_CAVES_LARGE_CEILING_DRIPSTONE",
+            "feature_file": "features/geological/dripstone/dripstone_caves_large_ceiling_dripstone.yml",
+            "targets": [
+              "large_ceiling_pointed_dripstone"
+            ]
+          },
+          {
+            "id": "DRIPSTONE_CAVES_BOULDER_PATCHES",
+            "feature_file": "features/geological/boulders/dripstone_caves_boulder_patches.yml",
+            "targets": [
+              "dripstone_caves_boulder"
+            ]
+          }
+        ],
+        "flora": [
+          {
+            "id": "DRIPSTONE_CAVES_CEILING_POINTED_DRIPSTONE",
+            "feature_file": "features/geological/dripstone/dripstone_caves_ceiling_pointed_dripstone.yml",
+            "targets": [
+              "small_ceiling_pointed_dripstone"
+            ]
+          },
+          {
+            "id": "DRIPSTONE_CAVES_FLOOR_POINTED_DRIPSTONE",
+            "feature_file": "features/geological/dripstone/dripstone_caves_floor_pointed_dripstone.yml",
+            "targets": [
+              "small_floor_pointed_dripstone"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_FOSSIL_GALLERIES",
+            "feature_file": "features/fantasy/fossil_galleries.yml",
+            "targets": [
+              "fantasy_fossil_gallery"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "DRIPSTONE_COLUMNS",
+          "target": "dripstone_column",
+          "known": true
+        },
+        {
+          "feature": "DRIPSTONE_CAVES_LARGE_CEILING_DRIPSTONE",
+          "target": "large_ceiling_pointed_dripstone",
+          "known": true
+        },
+        {
+          "feature": "DRIPSTONE_CAVES_BOULDER_PATCHES",
+          "target": "dripstone_caves_boulder",
+          "known": true
+        },
+        {
+          "feature": "DRIPSTONE_CAVES_CEILING_POINTED_DRIPSTONE",
+          "target": "small_ceiling_pointed_dripstone",
+          "known": true
+        },
+        {
+          "feature": "DRIPSTONE_CAVES_FLOOR_POINTED_DRIPSTONE",
+          "target": "small_floor_pointed_dripstone",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_FOSSIL_GALLERIES",
+          "target": "fantasy_fossil_gallery",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 7
+    },
+    {
+      "id": "FANTASY_CRYSTAL_CAVES",
+      "file": "biomes/cave/fantasy/fantasy_crystal_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 9,
+      "stages": {
+        "landforms": [
+          {
+            "id": "FANTASY_CRYSTAL_CLUSTERS",
+            "feature_file": "features/fantasy/crystal_clusters.yml",
+            "targets": [
+              "fantasy_crystal_cluster"
+            ]
+          }
+        ],
+        "flora": [
+          {
+            "id": "CAVE_SPORE_BLOSSOMS",
+            "feature_file": "features/vegetation/cave_spore_blossoms.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_GLOW_BERRIES",
+            "feature_file": "features/vegetation/vines/cave_glow_berries.yml",
+            "targets": [
+              "glow_berries"
+            ]
+          },
+          {
+            "id": "SMALL_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+            "targets": [
+              "small_dripleaf"
+            ]
+          },
+          {
+            "id": "BIG_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+            "targets": [
+              "big_dripleaf"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_UNDERGROUND_CRYPTS",
+            "feature_file": "features/fantasy/underground_crypts.yml",
+            "targets": [
+              "fantasy_underground_crypt"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_HALLS",
+            "feature_file": "features/fantasy/underground_halls.yml",
+            "targets": [
+              "fantasy_underground_hall"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_CATACOMBS",
+            "feature_file": "features/fantasy/underground_catacombs.yml",
+            "targets": [
+              "fantasy_underground_catacombs"
+            ]
+          },
+          {
+            "id": "FANTASY_CRYSTAL_CHOIRS",
+            "feature_file": "features/fantasy/crystal_choirs.yml",
+            "targets": [
+              "fantasy_crystal_choir"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "FANTASY_CRYSTAL_CLUSTERS",
+          "target": "fantasy_crystal_cluster",
+          "known": true
+        },
+        {
+          "feature": "CAVE_GLOW_BERRIES",
+          "target": "glow_berries",
+          "known": true
+        },
+        {
+          "feature": "SMALL_DRIPLEAF_CAVES",
+          "target": "small_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "BIG_DRIPLEAF_CAVES",
+          "target": "big_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CRYPTS",
+          "target": "fantasy_underground_crypt",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_HALLS",
+          "target": "fantasy_underground_hall",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CATACOMBS",
+          "target": "fantasy_underground_catacombs",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_CRYSTAL_CHOIRS",
+          "target": "fantasy_crystal_choir",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 8
+    },
+    {
+      "id": "FANTASY_DEEPSLATE_ABYSS",
+      "file": "biomes/cave/fantasy/fantasy_deepslate_abyss.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 11,
+      "stages": {
+        "flora": [
+          {
+            "id": "ANCIENT_FLOWER_COVER",
+            "feature_file": "features/vegetation/flowers/torchflower_cover.yml",
+            "targets": []
+          }
+        ],
+        "preprocessors": [
+          {
+            "id": "SUSPICIOUS_SAND_DEPOSITS",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_sand_deposits.yml",
+            "targets": [
+              "SUSPICIOUS_SAND_DEPOSIT"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_GRAVEL_DEPOSITS",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_gravel_deposits.yml",
+            "targets": [
+              "SUSPICIOUS_GRAVEL_DEPOSIT"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "TRIAL_RUIN_REMNANTS",
+            "feature_file": "features/misc/trial_ruin_remnants.yml",
+            "targets": [
+              "trial_ruin_remnant"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_SAND",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_sand.yml",
+            "targets": [
+              "suspicious_sand"
+            ]
+          },
+          {
+            "id": "SUSPICIOUS_GRAVEL",
+            "feature_file": "features/geological/deposits/deposits/suspicious/suspicious_gravel.yml",
+            "targets": [
+              "suspicious_gravel"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "FANTASY_CRYSTAL_CLUSTERS",
+            "feature_file": "features/fantasy/crystal_clusters.yml",
+            "targets": [
+              "fantasy_crystal_cluster"
+            ]
+          },
+          {
+            "id": "FOSSILS",
+            "feature_file": "features/geological/fossils.yml",
+            "targets": []
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_UNDERGROUND_CRYPTS",
+            "feature_file": "features/fantasy/underground_crypts.yml",
+            "targets": [
+              "fantasy_underground_crypt"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_CATACOMBS",
+            "feature_file": "features/fantasy/underground_catacombs.yml",
+            "targets": [
+              "fantasy_underground_catacombs"
+            ]
+          },
+          {
+            "id": "FANTASY_ABYSS_CHECKPOINTS",
+            "feature_file": "features/fantasy/abyss_checkpoints.yml",
+            "targets": [
+              "fantasy_abyss_checkpoint"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "SUSPICIOUS_SAND_DEPOSITS",
+          "target": "SUSPICIOUS_SAND_DEPOSIT",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_GRAVEL_DEPOSITS",
+          "target": "SUSPICIOUS_GRAVEL_DEPOSIT",
+          "known": true
+        },
+        {
+          "feature": "TRIAL_RUIN_REMNANTS",
+          "target": "trial_ruin_remnant",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_SAND",
+          "target": "suspicious_sand",
+          "known": true
+        },
+        {
+          "feature": "SUSPICIOUS_GRAVEL",
+          "target": "suspicious_gravel",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_CRYSTAL_CLUSTERS",
+          "target": "fantasy_crystal_cluster",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CRYPTS",
+          "target": "fantasy_underground_crypt",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CATACOMBS",
+          "target": "fantasy_underground_catacombs",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ABYSS_CHECKPOINTS",
+          "target": "fantasy_abyss_checkpoint",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 9
+    },
+    {
+      "id": "FANTASY_MOSS_GROTTO",
+      "file": "biomes/cave/fantasy/fantasy_moss_grotto.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 16,
+      "stages": {
+        "preprocessors": [
+          {
+            "id": "LUSH_CAVE_WATER_POOLS",
+            "feature_file": "features/geological/lush_cave_water_pools.yml",
+            "targets": [
+              "BLOCK:minecraft:water"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "FANTASY_CRYSTAL_CLUSTERS",
+            "feature_file": "features/fantasy/crystal_clusters.yml",
+            "targets": [
+              "fantasy_crystal_cluster"
+            ]
+          },
+          {
+            "id": "GREAT_AZALEA_TREES",
+            "feature_file": "features/vegetation/trees/great_azalea_trees.yml",
+            "targets": [
+              "place_great_azalea_tree_underground"
+            ]
+          },
+          {
+            "id": "LARGE_UNDERGROUND_BEE_NESTS",
+            "feature_file": "features/misc/bee-nest/large_underground_bee_nests.yml",
+            "targets": []
+          }
+        ],
+        "flora": [
+          {
+            "id": "LARGE_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_leaf_vines_underground.yml",
+            "targets": []
+          },
+          {
+            "id": "MOSS_CARPET",
+            "feature_file": "features/vegetation/moss_carpet.yml",
+            "targets": [
+              "BLOCK:minecraft:moss_carpet"
+            ]
+          },
+          {
+            "id": "CAVE_GLOW_BERRIES",
+            "feature_file": "features/vegetation/vines/cave_glow_berries.yml",
+            "targets": [
+              "glow_berries"
+            ]
+          },
+          {
+            "id": "CAVE_SPORE_BLOSSOMS",
+            "feature_file": "features/vegetation/cave_spore_blossoms.yml",
+            "targets": []
+          },
+          {
+            "id": "SMALL_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+            "targets": [
+              "small_dripleaf"
+            ]
+          },
+          {
+            "id": "BIG_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+            "targets": [
+              "big_dripleaf"
+            ]
+          },
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          },
+          {
+            "id": "AZALEA_BLOCK",
+            "feature_file": "features/vegetation/bushes/azalea_block.yml",
+            "targets": [
+              "BLOCK:minecraft:azalea"
+            ]
+          },
+          {
+            "id": "FLOWERING_AZALEA_BLOCK",
+            "feature_file": "features/vegetation/bushes/flowering_azalea_block.yml",
+            "targets": [
+              "BLOCK:minecraft:flowering_azalea"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_UNDERGROUND_HALLS",
+            "feature_file": "features/fantasy/underground_halls.yml",
+            "targets": [
+              "fantasy_underground_hall"
+            ]
+          },
+          {
+            "id": "FANTASY_SPORE_TERRACES",
+            "feature_file": "features/fantasy/spore_terraces.yml",
+            "targets": [
+              "fantasy_spore_terrace"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "HONEY_DRIPS",
+            "feature_file": "features/misc/bee-nest/honey_drips.yml",
+            "targets": [
+              "honey_drip"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "FANTASY_CRYSTAL_CLUSTERS",
+          "target": "fantasy_crystal_cluster",
+          "known": true
+        },
+        {
+          "feature": "GREAT_AZALEA_TREES",
+          "target": "place_great_azalea_tree_underground",
+          "known": true
+        },
+        {
+          "feature": "CAVE_GLOW_BERRIES",
+          "target": "glow_berries",
+          "known": true
+        },
+        {
+          "feature": "SMALL_DRIPLEAF_CAVES",
+          "target": "small_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "BIG_DRIPLEAF_CAVES",
+          "target": "big_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_HALLS",
+          "target": "fantasy_underground_hall",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_SPORE_TERRACES",
+          "target": "fantasy_spore_terrace",
+          "known": true
+        },
+        {
+          "feature": "HONEY_DRIPS",
+          "target": "honey_drip",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 12
+    },
+    {
+      "id": "LUMEN_MYCOGLEN",
+      "file": "biomes/cave/fantasy/lumen_mycoglen.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 10,
+      "stages": {
+        "flora": [
+          {
+            "id": "CAVE_MEDIUM_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_medium_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_SMALL_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_small_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_SPORE_BLOSSOMS",
+            "feature_file": "features/vegetation/cave_spore_blossoms.yml",
+            "targets": []
+          },
+          {
+            "id": "MUSHROOM_DISK_PATCHES",
+            "feature_file": "features/vegetation/mushrooms/mushroom_disk_patches.yml",
+            "targets": [
+              "small_brown_mushroom_disk"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "FANTASY_CRYSTAL_CLUSTERS",
+            "feature_file": "features/fantasy/crystal_clusters.yml",
+            "targets": [
+              "fantasy_crystal_cluster"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_SPORE_GARDENS",
+            "feature_file": "features/fantasy/spore_gardens.yml",
+            "targets": [
+              "fantasy_spore_garden"
+            ]
+          },
+          {
+            "id": "FANTASY_SPORE_BELLS",
+            "feature_file": "features/fantasy/spore_bells.yml",
+            "targets": [
+              "fantasy_spore_bell"
+            ]
+          },
+          {
+            "id": "FANTASY_SPORE_TERRACES",
+            "feature_file": "features/fantasy/spore_terraces.yml",
+            "targets": [
+              "fantasy_spore_terrace"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_HALLS",
+            "feature_file": "features/fantasy/underground_halls.yml",
+            "targets": [
+              "fantasy_underground_hall"
+            ]
+          },
+          {
+            "id": "FANTASY_CRYSTAL_CHOIRS",
+            "feature_file": "features/fantasy/crystal_choirs.yml",
+            "targets": [
+              "fantasy_crystal_choir"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "MUSHROOM_DISK_PATCHES",
+          "target": "small_brown_mushroom_disk",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_CRYSTAL_CLUSTERS",
+          "target": "fantasy_crystal_cluster",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_SPORE_GARDENS",
+          "target": "fantasy_spore_garden",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_SPORE_BELLS",
+          "target": "fantasy_spore_bell",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_SPORE_TERRACES",
+          "target": "fantasy_spore_terrace",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_HALLS",
+          "target": "fantasy_underground_hall",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_CRYSTAL_CHOIRS",
+          "target": "fantasy_crystal_choir",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 7
+    },
+    {
+      "id": "ROOTWOUND_HOLLOW",
+      "file": "biomes/cave/fantasy/rootwound_hollow.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 9,
+      "stages": {
+        "flora": [
+          {
+            "id": "PALE_HANGING_MOSS_CAVES",
+            "feature_file": "features/vegetation/pale_hanging_moss_caves.yml",
+            "targets": [
+              "pale_hanging_moss_caves"
+            ]
+          },
+          {
+            "id": "PALE_MOSS_CARPET_CAVES",
+            "feature_file": "features/vegetation/pale_moss_carpet_caves.yml",
+            "targets": [
+              "pale_moss_carpet"
+            ]
+          },
+          {
+            "id": "LARGE_OAK_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_oak_leaf_vines_underground.yml",
+            "targets": [
+              "BLOCK:minecraft:oak_leaves[persistent=true]"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "MOSSY_BOULDERS",
+            "feature_file": "features/geological/boulders/mossy_boulders.yml",
+            "targets": [
+              "boulder_textured"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_ROOT_LIBRARIES",
+            "feature_file": "features/fantasy/root_libraries.yml",
+            "targets": [
+              "fantasy_root_library"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_CATACOMBS",
+            "feature_file": "features/fantasy/underground_catacombs.yml",
+            "targets": [
+              "fantasy_underground_catacombs"
+            ]
+          },
+          {
+            "id": "FANTASY_ECHO_LABYRINTHS",
+            "feature_file": "features/fantasy/echo_labyrinths.yml",
+            "targets": [
+              "fantasy_echo_labyrinth"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_CRYPTS",
+            "feature_file": "features/fantasy/underground_crypts.yml",
+            "targets": [
+              "fantasy_underground_crypt"
+            ]
+          },
+          {
+            "id": "FANTASY_UNDERGROUND_HALLS",
+            "feature_file": "features/fantasy/underground_halls.yml",
+            "targets": [
+              "fantasy_underground_hall"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "PALE_HANGING_MOSS_CAVES",
+          "target": "pale_hanging_moss_caves",
+          "known": true
+        },
+        {
+          "feature": "PALE_MOSS_CARPET_CAVES",
+          "target": "pale_moss_carpet",
+          "known": true
+        },
+        {
+          "feature": "MOSSY_BOULDERS",
+          "target": "boulder_textured",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ROOT_LIBRARIES",
+          "target": "fantasy_root_library",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CATACOMBS",
+          "target": "fantasy_underground_catacombs",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ECHO_LABYRINTHS",
+          "target": "fantasy_echo_labyrinth",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_CRYPTS",
+          "target": "fantasy_underground_crypt",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_UNDERGROUND_HALLS",
+          "target": "fantasy_underground_hall",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 9
+    },
+    {
+      "id": "ICE_CAVES",
+      "file": "biomes/cave/ice_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 4,
+      "stages": {
+        "landforms": [
+          {
+            "id": "ICE_CAVE_STALACTITES",
+            "feature_file": "features/geological/ice/ice_cave_stalactites.yml",
+            "targets": [
+              "ice_stalactite"
+            ]
+          },
+          {
+            "id": "ICE_CAVE_STALAGMITES",
+            "feature_file": "features/geological/ice/ice_cave_stalagmites.yml",
+            "targets": [
+              "ice_stalagmite"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "ICE_CAVE_SNOW",
+            "feature_file": "features/geological/ice_cave_snow.yml",
+            "targets": [
+              "BLOCK:minecraft:snow"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_FROST_THRONES",
+            "feature_file": "features/fantasy/frost_thrones.yml",
+            "targets": [
+              "fantasy_frost_throne"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "ICE_CAVE_STALACTITES",
+          "target": "ice_stalactite",
+          "known": true
+        },
+        {
+          "feature": "ICE_CAVE_STALAGMITES",
+          "target": "ice_stalagmite",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_FROST_THRONES",
+          "target": "fantasy_frost_throne",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 4
+    },
+    {
+      "id": "JUNGLE_CAVES",
+      "file": "biomes/cave/jungle_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE",
+        "MOB_JUNGLE"
+      ],
+      "local_feature_count": 8,
+      "stages": {
+        "flora": [
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          },
+          {
+            "id": "LARGE_CEILING_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_ceiling_vines_underground.yml",
+            "targets": [
+              "large_ceiling_vines"
+            ]
+          },
+          {
+            "id": "LARGE_JUNGLE_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_jungle_leaf_vines_underground.yml",
+            "targets": [
+              "BLOCK:minecraft:jungle_leaves[persistent=true]"
+            ]
+          },
+          {
+            "id": "CAVE_BLUE_ORCHID_PATCH",
+            "feature_file": "features/vegetation/flowers/cave_blue_orchid_patch.yml",
+            "targets": []
+          }
+        ],
+        "trees": [
+          {
+            "id": "JUNGLE_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/jungle_vines_underground.yml",
+            "targets": []
+          }
+        ],
+        "landforms": [
+          {
+            "id": "LARGE_UNDERGROUND_BEE_NESTS",
+            "feature_file": "features/misc/bee-nest/large_underground_bee_nests.yml",
+            "targets": []
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "HONEY_DRIPS",
+            "feature_file": "features/misc/bee-nest/honey_drips.yml",
+            "targets": [
+              "honey_drip"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_ROOT_LIBRARIES",
+            "feature_file": "features/fantasy/root_libraries.yml",
+            "targets": [
+              "fantasy_root_library"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "LARGE_CEILING_VINES_UNDERGROUND",
+          "target": "large_ceiling_vines",
+          "known": true
+        },
+        {
+          "feature": "HONEY_DRIPS",
+          "target": "honey_drip",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_ROOT_LIBRARIES",
+          "target": "fantasy_root_library",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 4
+    },
+    {
+      "id": "LAVA_TUBES",
+      "file": "biomes/cave/lava_tubes.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 5,
+      "stages": {
+        "landforms": [
+          {
+            "id": "HORNITOS",
+            "feature_file": "features/geological/hornitos.yml",
+            "targets": [
+              "hornito"
+            ]
+          },
+          {
+            "id": "MOLTEN_ROCKS",
+            "feature_file": "features/geological/molten_rocks.yml",
+            "targets": [
+              "molten_rock"
+            ]
+          },
+          {
+            "id": "TUFF_BOULDERS",
+            "feature_file": "features/geological/boulders/tuff_boulders.yml",
+            "targets": [
+              "tuff_boulder"
+            ]
+          },
+          {
+            "id": "LAVA_TUNNEL",
+            "feature_file": "features/geological/volcano/lava_tunnel.yml",
+            "targets": [
+              "place_lava_tunnel_underground"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_MAGMA_CONDUITS",
+            "feature_file": "features/fantasy/magma_conduits.yml",
+            "targets": [
+              "fantasy_magma_conduit"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "HORNITOS",
+          "target": "hornito",
+          "known": true
+        },
+        {
+          "feature": "MOLTEN_ROCKS",
+          "target": "molten_rock",
+          "known": true
+        },
+        {
+          "feature": "TUFF_BOULDERS",
+          "target": "tuff_boulder",
+          "known": true
+        },
+        {
+          "feature": "LAVA_TUNNEL",
+          "target": "place_lava_tunnel_underground",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_MAGMA_CONDUITS",
+          "target": "fantasy_magma_conduit",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 5
+    },
+    {
+      "id": "LUSH_CAVES",
+      "file": "biomes/cave/lush_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 12,
+      "stages": {
+        "preprocessors": [
+          {
+            "id": "LUSH_CAVE_WATER_POOLS",
+            "feature_file": "features/geological/lush_cave_water_pools.yml",
+            "targets": [
+              "BLOCK:minecraft:water"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "GREAT_AZALEA_TREES",
+            "feature_file": "features/vegetation/trees/great_azalea_trees.yml",
+            "targets": [
+              "place_great_azalea_tree_underground"
+            ]
+          }
+        ],
+        "flora": [
+          {
+            "id": "LARGE_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_leaf_vines_underground.yml",
+            "targets": []
+          },
+          {
+            "id": "MOSS_CARPET",
+            "feature_file": "features/vegetation/moss_carpet.yml",
+            "targets": [
+              "BLOCK:minecraft:moss_carpet"
+            ]
+          },
+          {
+            "id": "CAVE_GLOW_BERRIES",
+            "feature_file": "features/vegetation/vines/cave_glow_berries.yml",
+            "targets": [
+              "glow_berries"
+            ]
+          },
+          {
+            "id": "CAVE_SPORE_BLOSSOMS",
+            "feature_file": "features/vegetation/cave_spore_blossoms.yml",
+            "targets": []
+          },
+          {
+            "id": "SMALL_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/small_dripleaf_caves.yml",
+            "targets": [
+              "small_dripleaf"
+            ]
+          },
+          {
+            "id": "BIG_DRIPLEAF_CAVES",
+            "feature_file": "features/vegetation/dripleaf/big_dripleaf_caves.yml",
+            "targets": [
+              "big_dripleaf"
+            ]
+          },
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          },
+          {
+            "id": "AZALEA_BLOCK",
+            "feature_file": "features/vegetation/bushes/azalea_block.yml",
+            "targets": [
+              "BLOCK:minecraft:azalea"
+            ]
+          },
+          {
+            "id": "FLOWERING_AZALEA_BLOCK",
+            "feature_file": "features/vegetation/bushes/flowering_azalea_block.yml",
+            "targets": [
+              "BLOCK:minecraft:flowering_azalea"
+            ]
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_MOSS_CISTERNS",
+            "feature_file": "features/fantasy/moss_cisterns.yml",
+            "targets": [
+              "fantasy_moss_cistern"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "GREAT_AZALEA_TREES",
+          "target": "place_great_azalea_tree_underground",
+          "known": true
+        },
+        {
+          "feature": "CAVE_GLOW_BERRIES",
+          "target": "glow_berries",
+          "known": true
+        },
+        {
+          "feature": "SMALL_DRIPLEAF_CAVES",
+          "target": "small_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "BIG_DRIPLEAF_CAVES",
+          "target": "big_dripleaf",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_MOSS_CISTERNS",
+          "target": "fantasy_moss_cistern",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 9
+    },
+    {
+      "id": "ICE_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/ice/ice_mushroom_caves.yml",
+      "extends": [
+        "MUSHROOM_CAVES"
+      ],
+      "local_feature_count": 10,
+      "stages": {
+        "flora": [
+          {
+            "id": "CAVE_GLOW_LICHEN",
+            "feature_file": "features/vegetation/cave_glow_lichen.yml",
+            "targets": [
+              "glow_lichen"
+            ]
+          },
+          {
+            "id": "CAVE_SMALL_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_small_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "HANGING_ROOTS",
+            "feature_file": "features/vegetation/hanging_roots.yml",
+            "targets": [
+              "BLOCK:minecraft:hanging_roots"
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "id": "CAVE_MUSHROOM_DISK_PATCHES",
+            "feature_file": "features/vegetation/mushrooms/cave_mushroom_disk_patches.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_MEDIUM_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_medium_mushrooms.yml",
+            "targets": []
+          }
+        ],
+        "landforms": [
+          {
+            "id": "GREAT_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/great_mushrooms.yml",
+            "targets": [
+              "place_great_mushroom_underground"
+            ]
+          },
+          {
+            "id": "ICE_CAVE_STALACTITES",
+            "feature_file": "features/geological/ice/ice_cave_stalactites.yml",
+            "targets": [
+              "ice_stalactite"
+            ]
+          },
+          {
+            "id": "ICE_CAVE_STALAGMITES",
+            "feature_file": "features/geological/ice/ice_cave_stalagmites.yml",
+            "targets": [
+              "ice_stalagmite"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "GLOW_LICHEN_TENDRIL_CAVES",
+            "feature_file": "features/vegetation/glow_lichen_tendril_caves.yml",
+            "targets": []
+          },
+          {
+            "id": "ICE_CAVE_SNOW",
+            "feature_file": "features/geological/ice_cave_snow.yml",
+            "targets": [
+              "BLOCK:minecraft:snow"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "CAVE_GLOW_LICHEN",
+          "target": "glow_lichen",
+          "known": true
+        },
+        {
+          "feature": "GREAT_MUSHROOMS",
+          "target": "place_great_mushroom_underground",
+          "known": true
+        },
+        {
+          "feature": "ICE_CAVE_STALACTITES",
+          "target": "ice_stalactite",
+          "known": true
+        },
+        {
+          "feature": "ICE_CAVE_STALAGMITES",
+          "target": "ice_stalagmite",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 6
+    },
+    {
+      "id": "MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/mushroom_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 7,
+      "stages": {
+        "flora": [
+          {
+            "id": "CAVE_GLOW_LICHEN",
+            "feature_file": "features/vegetation/cave_glow_lichen.yml",
+            "targets": [
+              "glow_lichen"
+            ]
+          },
+          {
+            "id": "CAVE_SMALL_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_small_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "HANGING_ROOTS",
+            "feature_file": "features/vegetation/hanging_roots.yml",
+            "targets": [
+              "BLOCK:minecraft:hanging_roots"
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "id": "CAVE_MUSHROOM_DISK_PATCHES",
+            "feature_file": "features/vegetation/mushrooms/cave_mushroom_disk_patches.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_MEDIUM_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_medium_mushrooms.yml",
+            "targets": []
+          }
+        ],
+        "landforms": [
+          {
+            "id": "GREAT_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/great_mushrooms.yml",
+            "targets": [
+              "place_great_mushroom_underground"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "GLOW_LICHEN_TENDRIL_CAVES",
+            "feature_file": "features/vegetation/glow_lichen_tendril_caves.yml",
+            "targets": []
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "CAVE_GLOW_LICHEN",
+          "target": "glow_lichen",
+          "known": true
+        },
+        {
+          "feature": "GREAT_MUSHROOMS",
+          "target": "place_great_mushroom_underground",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 3
+    },
+    {
+      "id": "TROPICAL_MUSHROOM_CAVES",
+      "file": "biomes/cave/mushroom/tropical_mushroom_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 10,
+      "stages": {
+        "flora": [
+          {
+            "id": "CAVE_GLOW_LICHEN",
+            "feature_file": "features/vegetation/cave_glow_lichen.yml",
+            "targets": [
+              "glow_lichen"
+            ]
+          },
+          {
+            "id": "CAVE_SMALL_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_small_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "HANGING_ROOTS",
+            "feature_file": "features/vegetation/hanging_roots.yml",
+            "targets": [
+              "BLOCK:minecraft:hanging_roots"
+            ]
+          },
+          {
+            "id": "LARGE_CEILING_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_ceiling_vines_underground.yml",
+            "targets": [
+              "large_ceiling_vines"
+            ]
+          },
+          {
+            "id": "LARGE_JUNGLE_LEAF_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/large_jungle_leaf_vines_underground.yml",
+            "targets": [
+              "BLOCK:minecraft:jungle_leaves[persistent=true]"
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "id": "CAVE_MUSHROOM_DISK_PATCHES",
+            "feature_file": "features/vegetation/mushrooms/cave_mushroom_disk_patches.yml",
+            "targets": []
+          },
+          {
+            "id": "CAVE_MEDIUM_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/cave_medium_mushrooms.yml",
+            "targets": []
+          },
+          {
+            "id": "JUNGLE_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/jungle_vines_underground.yml",
+            "targets": []
+          }
+        ],
+        "landforms": [
+          {
+            "id": "GREAT_MUSHROOMS",
+            "feature_file": "features/vegetation/mushrooms/great_mushrooms.yml",
+            "targets": [
+              "place_great_mushroom_underground"
+            ]
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "GLOW_LICHEN_TENDRIL_CAVES",
+            "feature_file": "features/vegetation/glow_lichen_tendril_caves.yml",
+            "targets": []
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "CAVE_GLOW_LICHEN",
+          "target": "glow_lichen",
+          "known": true
+        },
+        {
+          "feature": "LARGE_CEILING_VINES_UNDERGROUND",
+          "target": "large_ceiling_vines",
+          "known": true
+        },
+        {
+          "feature": "GREAT_MUSHROOMS",
+          "target": "place_great_mushroom_underground",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 5
+    },
+    {
+      "id": "RESIN_ROOTS",
+      "file": "biomes/cave/resin_roots.yml",
+      "extends": [
+        "CAVE",
+        "BASE"
+      ],
+      "local_feature_count": 9,
+      "stages": {
+        "flora": [
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          },
+          {
+            "id": "PALE_MOSS_CARPET_CAVES",
+            "feature_file": "features/vegetation/pale_moss_carpet_caves.yml",
+            "targets": [
+              "pale_moss_carpet"
+            ]
+          },
+          {
+            "id": "EYEBLOSSOM_PATCH_CAVES",
+            "feature_file": "features/vegetation/flowers/eyeblossom_patch_caves.yml",
+            "targets": [
+              "BLOCK:minecraft:closed_eyeblossom"
+            ]
+          },
+          {
+            "id": "PALE_HANGING_MOSS_CAVES",
+            "feature_file": "features/vegetation/pale_hanging_moss_caves.yml",
+            "targets": [
+              "pale_hanging_moss_caves"
+            ]
+          }
+        ],
+        "landforms": [
+          {
+            "id": "WEEPING_WILLOW_TREES",
+            "feature_file": "features/vegetation/trees/great_willow_trees.yml",
+            "targets": [
+              "place_weeping_willow_tree_underground"
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "id": "PALE_OAK_VINES_UNDERGROUND",
+            "feature_file": "features/vegetation/vines/pale_oak_vines_underground.yml",
+            "targets": []
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "CREAKING_HEARTS_CAVES",
+            "feature_file": "features/vegetation/creaking_hearts_caves.yml",
+            "targets": [
+              "creaking_heart"
+            ]
+          },
+          {
+            "id": "GLOW_LICHEN_TENDRIL_CAVES",
+            "feature_file": "features/vegetation/glow_lichen_tendril_caves.yml",
+            "targets": []
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_RESIN_WORKSHOPS",
+            "feature_file": "features/fantasy/resin_workshops.yml",
+            "targets": [
+              "fantasy_resin_workshop"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "PALE_MOSS_CARPET_CAVES",
+          "target": "pale_moss_carpet",
+          "known": true
+        },
+        {
+          "feature": "PALE_HANGING_MOSS_CAVES",
+          "target": "pale_hanging_moss_caves",
+          "known": true
+        },
+        {
+          "feature": "WEEPING_WILLOW_TREES",
+          "target": "place_weeping_willow_tree_underground",
+          "known": true
+        },
+        {
+          "feature": "CREAKING_HEARTS_CAVES",
+          "target": "creaking_heart",
+          "known": true
+        },
+        {
+          "feature": "FANTASY_RESIN_WORKSHOPS",
+          "target": "fantasy_resin_workshop",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 6
+    },
+    {
+      "id": "SPIDER_CAVES",
+      "file": "biomes/cave/spider_caves.yml",
+      "extends": [
+        "CAVE",
+        "BASE",
+        "MOB_SPIDER"
+      ],
+      "local_feature_count": 6,
+      "stages": {
+        "landforms": [
+          {
+            "id": "SPIDER_NESTS",
+            "feature_file": "features/misc/web/spider_nests.yml",
+            "targets": []
+          },
+          {
+            "id": "DENSE_PROCEDURAL_COBWEBS",
+            "feature_file": "features/misc/dense_procedural_cobwebs.yml",
+            "targets": []
+          }
+        ],
+        "postprocessors": [
+          {
+            "id": "WEB_CROSS_STRANDS",
+            "feature_file": "features/misc/web/spider_web_strands.yml",
+            "targets": []
+          },
+          {
+            "id": "HANGING_WEB_STRANDS",
+            "feature_file": "features/misc/web/hanging_web_strands.yml",
+            "targets": []
+          }
+        ],
+        "flora": [
+          {
+            "id": "GRASS_CAVES",
+            "feature_file": "features/vegetation/grass/grass_caves.yml",
+            "targets": []
+          }
+        ],
+        "structures": [
+          {
+            "id": "FANTASY_SILK_PRISONS",
+            "feature_file": "features/fantasy/silk_prisons.yml",
+            "targets": [
+              "fantasy_silk_prison"
+            ]
+          }
+        ]
+      },
+      "missing_features": [],
+      "structure_targets": [
+        {
+          "feature": "FANTASY_SILK_PRISONS",
+          "target": "fantasy_silk_prison",
+          "known": true
+        }
+      ],
+      "local_structure_feature_count": 1
+    }
+  ],
+  "limitations": [
+    "Only explicit local feature lists are counted; inherited feature groups are not expanded.",
+    "A feature reference and target ID do not prove Terra placement or successful generation.",
+    "No TerraScript compilation, runtime, cross-chunk, or visual test was run."
+  ]
+}
