@@ -51,6 +51,7 @@ features:
   - FANTASY_STAR_DOMES
   - FANTASY_ANCIENT_SANCTUARIES
   - FANTASY_SURFACE_CRYSTAL_GARDEN
+  - FANTASY_CRYSTAL_CATHEDRALS
 attributes:
   minecraft:visual/fog_color: '#6d7897'
   terra:biome/water_color: '#4a77a4'
