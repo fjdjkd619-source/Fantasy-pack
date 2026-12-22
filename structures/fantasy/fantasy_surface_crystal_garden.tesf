@@ -5,16 +5,16 @@ for (num x=-18; x<=18; x=x+1) { for (num z=-18; z<=18; z=z+1) { block(x,0,z,"min
 // Perimeter walls, with four open gates.
 for (num y=1; y<=5; y=y+1) {
   for (num x=-18; x<=18; x=x+1) {
-    if (x < -3 || x > 3) { block(x,y,-18,"minecraft:quartz_bricks",true); block(x,y,18,"minecraft:quartz_bricks",true); }
+    if (x < -3 || x > 3) { block(x,y,-18,"minecraft:quartz_block",true); block(x,y,18,"minecraft:quartz_block",true); }
   }
   for (num z=-17; z<=17; z=z+1) {
-    if (z < -3 || z > 3) { block(-18,y,z,"minecraft:quartz_bricks",true); block(18,y,z,"minecraft:quartz_bricks",true); }
+    if (z < -3 || z > 3) { block(-18,y,z,"minecraft:quartz_block",true); block(18,y,z,"minecraft:quartz_block",true); }
   }
 }
 // Four corner towers and roof caps.
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) {
   for (num y=1; y<=10; y=y+1) {
-    for (num dx=0; dx<=3; dx=dx+1) { for (num dz=0; dz<=3; dz=dz+1) { if (dx==0 || dx==3 || dz==0 || dz==3) { block(sx*(14+dx),y,sz*(14+dz),"minecraft:quartz_bricks",true); } } }
+    for (num dx=0; dx<=3; dx=dx+1) { for (num dz=0; dz<=3; dz=dz+1) { if (dx==0 || dx==3 || dz==0 || dz==3) { block(sx*(14+dx),y,sz*(14+dz),"minecraft:quartz_block",true); } } }
   }
   for (num dx=0; dx<=3; dx=dx+1) { for (num dz=0; dz<=3; dz=dz+1) { block(sx*(14+dx),11,sz*(14+dz),"minecraft:amethyst_block",true); } }
 } }
@@ -27,21 +27,21 @@ for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) {
     num cx=sx*(7+i%2*4);
     num cz=sz*(7+i/2*3);
     for (num y=1; y<=4+i%3; y=y+1) { block(cx,y,cz,"minecraft:amethyst_block",true); }
-    block(cx,5+i%3,cz,"minecraft:amethyst_cluster",true);
+    block(cx,5+i%3,cz,"minecraft:amethyst_block",true);
   }
 } }
 // Central conservatory: broad plinth, four glazed walls and roof ribs.
-for (num x=-7; x<=7; x=x+1) { for (num z=-7; z<=7; z=z+1) { block(x,2,z,"minecraft:quartz_bricks",true); } }
+for (num x=-7; x<=7; x=x+1) { for (num z=-7; z<=7; z=z+1) { block(x,2,z,"minecraft:quartz_block",true); } }
 for (num y=3; y<=10; y=y+1) {
   for (num n=-6; n<=6; n=n+1) {
     block(n,y,-7,"minecraft:glass",true); block(n,y,7,"minecraft:glass",true);
     block(-7,y,n,"minecraft:glass",true); block(7,y,n,"minecraft:glass",true);
   }
-  block(-7,y,-7,"minecraft:quartz_bricks",true); block(7,y,-7,"minecraft:quartz_bricks",true);
-  block(-7,y,7,"minecraft:quartz_bricks",true); block(7,y,7,"minecraft:quartz_bricks",true);
+  block(-7,y,-7,"minecraft:quartz_block",true); block(7,y,-7,"minecraft:quartz_block",true);
+  block(-7,y,7,"minecraft:quartz_block",true); block(7,y,7,"minecraft:quartz_block",true);
 }
-for (num x=-7; x<=7; x=x+1) { block(x,11,-7,"minecraft:quartz_bricks",true); block(x,11,7,"minecraft:quartz_bricks",true); }
-for (num z=-6; z<=6; z=z+1) { block(-7,11,z,"minecraft:quartz_bricks",true); block(7,11,z,"minecraft:quartz_bricks",true); }
+for (num x=-7; x<=7; x=x+1) { block(x,11,-7,"minecraft:quartz_block",true); block(x,11,7,"minecraft:quartz_block",true); }
+for (num z=-6; z<=6; z=z+1) { block(-7,11,z,"minecraft:quartz_block",true); block(7,11,z,"minecraft:quartz_block",true); }
 // Inner crystal pool and raised display dais.
 for (num x=-4; x<=4; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,3,z,"minecraft:water",true); } }
 for (num x=-2; x<=2; x=x+1) { for (num z=-2; z<=2; z=z+1) { block(x,4,z,"minecraft:amethyst_block",true); } }
