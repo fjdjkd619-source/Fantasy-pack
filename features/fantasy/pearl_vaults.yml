@@ -2,7 +2,7 @@ id: FANTASY_PEARL_VAULTS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 576
+  width: 1408
   padding: 128
   salt: 48404
 locator:
