@@ -189,7 +189,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 100. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 104. Four natural landmark scripts were restored to landform use; their architectural counterparts are separate structures. The 14 natural/decorative assets are excluded, leaving a 150-file architectural target. Acceptance remains pending individual audit and runtime/visual evidence.
 
 
 ## Tenth structure redesign tranche
@@ -271,3 +271,15 @@ All five scripts passed delimiter-balance and common BlockEntity-ID scans. Their
 - `fantasy_grain_market.tesf`: rebuilt as a public market with central hall, stall arcades, storehouse and gate pavilions.
 
 All five scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
+
+
+## Sixteenth structure tranche — separating landforms from architecture
+
+Restored the original natural-landmark scripts for `fantasy_glacial_chimney`, `fantasy_lake`, `fantasy_glacier_rift` and `fantasy_crystal_cluster`; they remain landforms and are excluded from the architectural count. Added four separate architectural counterparts:
+
+- `fantasy_glacial_spire_sanctuary.tesf` — monumental ice-spire sanctuary.
+- `fantasy_lakeside_sanctuary.tesf` — submerged lake sanctuary with causeways and towers.
+- `fantasy_glacier_rift_bridge.tesf` — large bridge-sanctuary over an ice rift.
+- `fantasy_crystal_cathedral.tesf` — full crystal cathedral with central nave and four spires.
+
+Registered four dedicated feature configs and assigned them only to matching regional biomes. All four new scripts passed delimiter-balance checks. Runtime/visual acceptance remains pending.
