@@ -95,7 +95,7 @@ All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explic
 - `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
 - `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
 
-The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 32. Runtime and visual acceptance remain pending.
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 36. Runtime and visual acceptance remain pending.
 
 
 ## Further R16 structural rebuilds
@@ -137,3 +137,13 @@ Removed floating-island landforms from the canyonlands, mesquite rifts, whisperi
 - `fantasy_charcoal_depot.tesf`: expanded into a charcoal works with large storage barn, twin kiln towers, timber racks and workers' hall.
 
 Their feature distributor widths were increased to 1408 blocks to better match the larger footprints. Static source syntax and target runtime validation remain pending.
+
+
+## Fifth structure redesign tranche
+
+- `fantasy_root_library.tesf`: expanded into a 33×33 underground archive with upper gallery, paired reading wings, archive vaults and central root column.
+- `fantasy_orchid_cloister.tesf`: expanded into a 31×31 monastery quadrangle with covered galleries, chapel, dormitory wing, reflecting pool and bell tower.
+- `fantasy_mangrove_boardwalk.tesf`: expanded into an elevated stilt settlement with central lodge, four platforms, raised walkways, landing deck and lookout mast.
+- `fantasy_rain_court.tesf`: expanded into a 29×29 sanctuary with reflecting pool, four galleries, corner pavilions and shrine hall.
+
+These four scripts passed delimiter-balance checks and contain no obvious container/sign/furnace/campfire BlockEntity block IDs. This is static source inspection only. Total identified source redesigns: 36; accepted toward 150 remains 0 until full source, runtime and visual acceptance.
