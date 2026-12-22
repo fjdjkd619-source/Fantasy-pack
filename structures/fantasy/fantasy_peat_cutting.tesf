@@ -2052,3 +2052,11 @@ block(14, 1, 3, "minecraft:spruce_log");
 block(14, 2, 3, "minecraft:spruce_log");
 block(14, 3, 3, "minecraft:spruce_log");
 block(14, 4, 3, "minecraft:spruce_log");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, -5, "minecraft:air");
+block(0, 2, -5, "minecraft:air");
+block(-13, 1, -4, "minecraft:air");
+block(-13, 2, -4, "minecraft:air");
+block(13, 1, -4, "minecraft:air");
+block(13, 2, -4, "minecraft:air");
