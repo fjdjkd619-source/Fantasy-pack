@@ -38,6 +38,6 @@ def main():
  out=ROOT/args.report;out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps({"strict_roots_checked":len(STRICT),"strict_roots_with_risky_ids":len(errors),
   "structures_with_block_entity_like_ids":len(rows),"block_id_totals":dict(sorted(totals.items())),
-  "errors":len(errors),"report":str(out)},ensure_ascii=False,indent=2))
+  "findings":[{"structure":x["structure"],"ids":x["block_entity_like_ids"],"state_calls":x["state_calls"],"loot_calls":x["loot_calls"]} for x in rows],"errors":len(errors),"report":str(out)},ensure_ascii=False,indent=2))
  if errors: print("\n".join(errors));raise SystemExit(1)
 if __name__=="__main__":main()
