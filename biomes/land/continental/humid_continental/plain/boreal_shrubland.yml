@@ -48,7 +48,6 @@ features:
   trees:
     - SPARSE_FALLEN_SPRUCE_TREES
     - MIXED_BUSHES
-  landforms:
   structures:
     - FANTASY_SNOW_SHELTERS
     - FANTASY_HUNTING_LODGES
