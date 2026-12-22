@@ -2588,3 +2588,13 @@ block(11, 1, 2, "minecraft:hay_block");
 block(11, 2, 2, "minecraft:hay_block");
 block(13, 1, 2, "minecraft:hay_block");
 block(13, 2, 2, "minecraft:hay_block");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, -7, "minecraft:air");
+block(0, 2, -7, "minecraft:air");
+block(0, 1, 7, "minecraft:air");
+block(0, 2, 7, "minecraft:air");
+block(-13, 1, -2, "minecraft:air");
+block(-13, 2, -2, "minecraft:air");
+block(13, 1, -2, "minecraft:air");
+block(13, 2, -2, "minecraft:air");
