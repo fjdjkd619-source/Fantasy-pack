@@ -1,192 +1,46 @@
-block(-4, 0, -3, "minecraft:cobblestone");
-block(-4, 0, -2, "minecraft:cobblestone");
-block(-4, 0, -1, "minecraft:cobblestone");
-block(-4, 0, 0, "minecraft:cobblestone");
-block(-4, 0, 1, "minecraft:cobblestone");
-block(-4, 0, 2, "minecraft:cobblestone");
-block(-4, 0, 3, "minecraft:cobblestone");
-block(-3, 0, -1, "minecraft:cobblestone");
-block(-3, 0, 0, "minecraft:cobblestone");
-block(-3, 0, 1, "minecraft:cobblestone");
-block(-2, 0, -1, "minecraft:cobblestone");
-block(-2, 0, 0, "minecraft:cobblestone");
-block(-2, 0, 1, "minecraft:cobblestone");
-block(-1, 0, -1, "minecraft:cobblestone");
-block(-1, 0, 0, "minecraft:cobblestone");
-block(-1, 0, 1, "minecraft:cobblestone");
-block(0, 0, -3, "minecraft:cobblestone");
-block(0, 0, -2, "minecraft:cobblestone");
-block(0, 0, -1, "minecraft:cobblestone");
-block(0, 0, 0, "minecraft:cobblestone");
-block(0, 0, 1, "minecraft:cobblestone");
-block(0, 0, 2, "minecraft:cobblestone");
-block(0, 0, 3, "minecraft:cobblestone");
-block(1, 0, -1, "minecraft:cobblestone");
-block(1, 0, 0, "minecraft:cobblestone");
-block(1, 0, 1, "minecraft:cobblestone");
-block(2, 0, -1, "minecraft:cobblestone");
-block(2, 0, 0, "minecraft:cobblestone");
-block(2, 0, 1, "minecraft:cobblestone");
-block(3, 0, -1, "minecraft:cobblestone");
-block(3, 0, 0, "minecraft:cobblestone");
-block(3, 0, 1, "minecraft:cobblestone");
-block(4, 0, -3, "minecraft:cobblestone");
-block(4, 0, -2, "minecraft:cobblestone");
-block(4, 0, -1, "minecraft:cobblestone");
-block(4, 0, 0, "minecraft:cobblestone");
-block(4, 0, 1, "minecraft:cobblestone");
-block(4, 0, 2, "minecraft:cobblestone");
-block(4, 0, 3, "minecraft:cobblestone");
-block(-4, 1, -1, "minecraft:stone_bricks");
-block(-4, 1, 0, "minecraft:stone_bricks");
-block(-4, 1, 1, "minecraft:stone_bricks");
-block(-3, 1, -1, "minecraft:air");
-block(-3, 1, 0, "minecraft:air");
-block(-3, 1, 1, "minecraft:air");
-block(-2, 1, -1, "minecraft:air");
-block(-2, 1, 0, "minecraft:air");
-block(-2, 1, 1, "minecraft:air");
-block(-1, 1, -1, "minecraft:air");
-block(-1, 1, 0, "minecraft:air");
-block(-1, 1, 1, "minecraft:air");
-block(0, 1, -1, "minecraft:stone_bricks");
-block(0, 1, 0, "minecraft:stone_bricks");
-block(0, 1, 1, "minecraft:stone_bricks");
-block(1, 1, -1, "minecraft:air");
-block(1, 1, 0, "minecraft:air");
-block(1, 1, 1, "minecraft:air");
-block(2, 1, -1, "minecraft:air");
-block(2, 1, 0, "minecraft:air");
-block(2, 1, 1, "minecraft:air");
-block(3, 1, -1, "minecraft:air");
-block(3, 1, 0, "minecraft:air");
-block(3, 1, 1, "minecraft:air");
-block(4, 1, -1, "minecraft:stone_bricks");
-block(4, 1, 0, "minecraft:stone_bricks");
-block(4, 1, 1, "minecraft:stone_bricks");
-block(-4, 2, -1, "minecraft:stone_bricks");
-block(-4, 2, 0, "minecraft:stone_bricks");
-block(-4, 2, 1, "minecraft:stone_bricks");
-block(-3, 2, -1, "minecraft:air");
-block(-3, 2, 0, "minecraft:air");
-block(-3, 2, 1, "minecraft:air");
-block(-2, 2, -1, "minecraft:air");
-block(-2, 2, 0, "minecraft:air");
-block(-2, 2, 1, "minecraft:air");
-block(-1, 2, -1, "minecraft:air");
-block(-1, 2, 0, "minecraft:air");
-block(-1, 2, 1, "minecraft:air");
-block(0, 2, -1, "minecraft:stone_bricks");
-block(0, 2, 0, "minecraft:stone_bricks");
-block(0, 2, 1, "minecraft:stone_bricks");
-block(1, 2, -1, "minecraft:air");
-block(1, 2, 0, "minecraft:air");
-block(1, 2, 1, "minecraft:air");
-block(2, 2, -1, "minecraft:air");
-block(2, 2, 0, "minecraft:air");
-block(2, 2, 1, "minecraft:air");
-block(3, 2, -1, "minecraft:air");
-block(3, 2, 0, "minecraft:air");
-block(3, 2, 1, "minecraft:air");
-block(4, 2, -1, "minecraft:stone_bricks");
-block(4, 2, 0, "minecraft:stone_bricks");
-block(4, 2, 1, "minecraft:stone_bricks");
-block(-4, 3, -1, "minecraft:stone_bricks");
-block(-4, 3, 0, "minecraft:stone_bricks");
-block(-4, 3, 1, "minecraft:stone_bricks");
-block(-3, 3, -1, "minecraft:air");
-block(-3, 3, 0, "minecraft:air");
-block(-3, 3, 1, "minecraft:air");
-block(-2, 3, -1, "minecraft:air");
-block(-2, 3, 0, "minecraft:air");
-block(-2, 3, 1, "minecraft:air");
-block(-1, 3, -1, "minecraft:air");
-block(-1, 3, 0, "minecraft:air");
-block(-1, 3, 1, "minecraft:air");
-block(0, 3, -1, "minecraft:stone_bricks");
-block(0, 3, 0, "minecraft:stone_bricks");
-block(0, 3, 1, "minecraft:stone_bricks");
-block(1, 3, -1, "minecraft:air");
-block(1, 3, 0, "minecraft:air");
-block(1, 3, 1, "minecraft:air");
-block(2, 3, -1, "minecraft:air");
-block(2, 3, 0, "minecraft:air");
-block(2, 3, 1, "minecraft:air");
-block(3, 3, -1, "minecraft:air");
-block(3, 3, 0, "minecraft:air");
-block(3, 3, 1, "minecraft:air");
-block(4, 3, -1, "minecraft:stone_bricks");
-block(4, 3, 0, "minecraft:stone_bricks");
-block(4, 3, 1, "minecraft:stone_bricks");
-block(-4, 4, -1, "minecraft:stone_bricks");
-block(-4, 4, 0, "minecraft:stone_bricks");
-block(-4, 4, 1, "minecraft:stone_bricks");
-block(-3, 4, -1, "minecraft:stone_bricks");
-block(-3, 4, 0, "minecraft:stone_bricks");
-block(-3, 4, 1, "minecraft:stone_bricks");
-block(-2, 4, -1, "minecraft:air");
-block(-2, 4, 0, "minecraft:air");
-block(-2, 4, 1, "minecraft:air");
-block(-1, 4, -1, "minecraft:stone_bricks");
-block(-1, 4, 0, "minecraft:stone_bricks");
-block(-1, 4, 1, "minecraft:stone_bricks");
-block(0, 4, -1, "minecraft:stone_bricks");
-block(0, 4, 0, "minecraft:stone_bricks");
-block(0, 4, 1, "minecraft:stone_bricks");
-block(1, 4, -1, "minecraft:stone_bricks");
-block(1, 4, 0, "minecraft:stone_bricks");
-block(1, 4, 1, "minecraft:stone_bricks");
-block(2, 4, -1, "minecraft:air");
-block(2, 4, 0, "minecraft:air");
-block(2, 4, 1, "minecraft:air");
-block(3, 4, -1, "minecraft:stone_bricks");
-block(3, 4, 0, "minecraft:stone_bricks");
-block(3, 4, 1, "minecraft:stone_bricks");
-block(4, 4, -1, "minecraft:stone_bricks");
-block(4, 4, 0, "minecraft:stone_bricks");
-block(4, 4, 1, "minecraft:stone_bricks");
-block(-4, 5, -1, "minecraft:bricks");
-block(-4, 5, 0, "minecraft:bricks");
-block(-4, 5, 1, "minecraft:bricks");
-block(-3, 5, -1, "minecraft:bricks");
-block(-3, 5, 0, "minecraft:bricks");
-block(-3, 5, 1, "minecraft:bricks");
-block(-2, 5, -1, "minecraft:bricks");
-block(-2, 5, 0, "minecraft:bricks");
-block(-2, 5, 1, "minecraft:bricks");
-block(-1, 5, -1, "minecraft:bricks");
-block(-1, 5, 0, "minecraft:bricks");
-block(-1, 5, 1, "minecraft:bricks");
-block(0, 5, -1, "minecraft:bricks");
-block(0, 5, 0, "minecraft:bricks");
-block(0, 5, 1, "minecraft:bricks");
-block(1, 5, -1, "minecraft:bricks");
-block(1, 5, 0, "minecraft:bricks");
-block(1, 5, 1, "minecraft:bricks");
-block(2, 5, -1, "minecraft:bricks");
-block(2, 5, 0, "minecraft:bricks");
-block(2, 5, 1, "minecraft:bricks");
-block(3, 5, -1, "minecraft:bricks");
-block(3, 5, 0, "minecraft:bricks");
-block(3, 5, 1, "minecraft:bricks");
-block(4, 5, -1, "minecraft:bricks");
-block(4, 5, 0, "minecraft:bricks");
-block(4, 5, 1, "minecraft:bricks");
-block(-4, 6, -1, "minecraft:stone_bricks");
-block(-4, 6, 1, "minecraft:stone_bricks");
-block(-3, 6, -1, "minecraft:stone_bricks");
-block(-3, 6, 1, "minecraft:stone_bricks");
-block(-2, 6, -1, "minecraft:stone_bricks");
-block(-2, 6, 1, "minecraft:stone_bricks");
-block(-1, 6, -1, "minecraft:stone_bricks");
-block(-1, 6, 1, "minecraft:stone_bricks");
-block(0, 6, -1, "minecraft:stone_bricks");
-block(0, 6, 1, "minecraft:stone_bricks");
-block(1, 6, -1, "minecraft:stone_bricks");
-block(1, 6, 1, "minecraft:stone_bricks");
-block(2, 6, -1, "minecraft:stone_bricks");
-block(2, 6, 1, "minecraft:stone_bricks");
-block(3, 6, -1, "minecraft:stone_bricks");
-block(3, 6, 1, "minecraft:stone_bricks");
-block(4, 6, -1, "minecraft:stone_bricks");
-block(4, 6, 1, "minecraft:stone_bricks");
+// R16 monumental aqueduct segment: broad elevated water channel,
+// repeated stone piers, maintenance walkway and terminal inspection platforms.
+for (num x = -24; x <= 24; x = x + 1) {
+  for (num z = -5; z <= 5; z = z + 1) { block(x,0,z,"minecraft:stone_bricks",true); }
+}
+// Massive bridge piers at regular intervals.
+for (num x = -21; x <= 21; x = x + 7) {
+  for (num y = 1; y <= 13; y = y + 1) {
+    for (num z = -4; z <= -2; z = z + 1) { block(x,y,z,"minecraft:stone_bricks",true); }
+    for (num z = 2; z <= 4; z = z + 1) { block(x,y,z,"minecraft:stone_bricks",true); }
+    for (num z = -1; z <= 1; z = z + 1) { block(x-1,y,z,"minecraft:stone_bricks",true); block(x+1,y,z,"minecraft:stone_bricks",true); }
+  }
+  for (num z = -5; z <= 5; z = z + 1) { block(x,14,z,"minecraft:polished_andesite",true); }
+}
+// Continuous channel bed and raised side walls.
+for (num x = -24; x <= 24; x = x + 1) {
+  for (num z = -2; z <= 2; z = z + 1) { block(x,14,z,"minecraft:water",true); }
+  block(x,14,-4,"minecraft:stone_bricks",true);
+  block(x,14,4,"minecraft:stone_bricks",true);
+  block(x,15,-4,"minecraft:stone_bricks",true);
+  block(x,15,4,"minecraft:stone_bricks",true);
+}
+// Walkways and parapets.
+for (num x = -24; x <= 24; x = x + 1) {
+  block(x,13,-5,"minecraft:stone_bricks",true);
+  block(x,13,5,"minecraft:stone_bricks",true);
+  block(x,16,-5,"minecraft:stone_bricks",true);
+  block(x,16,5,"minecraft:stone_bricks",true);
+}
+for (num x = -24; x <= 24; x = x + 4) {
+  block(x,17,-5,"minecraft:stone_brick_wall",true);
+  block(x,17,5,"minecraft:stone_brick_wall",true);
+}
+// End towers and inspection platforms.
+for (num x = -24; x <= -20; x = x + 1) {
+  for (num z = -5; z <= 5; z = z + 1) { block(x,18,z,"minecraft:stone_bricks",true); }
+}
+for (num x = 20; x <= 24; x = x + 1) {
+  for (num z = -5; z <= 5; z = z + 1) { block(x,18,z,"minecraft:stone_bricks",true); }
+}
+for (num y = 19; y <= 25; y = y + 1) {
+  for (num x = -23; x <= -21; x = x + 1) { block(x,y,-4,"minecraft:stone_bricks",true); block(x,y,4,"minecraft:stone_bricks",true); }
+  for (num x = 21; x <= 23; x = x + 1) { block(x,y,-4,"minecraft:stone_bricks",true); block(x,y,4,"minecraft:stone_bricks",true); }
+}
+for (num x = -24; x <= -20; x = x + 1) { block(x,26,-5,"minecraft:stone_bricks",true); block(x,26,5,"minecraft:stone_bricks",true); }
+for (num x = 20; x <= 24; x = x + 1) { block(x,26,-5,"minecraft:stone_bricks",true); block(x,26,5,"minecraft:stone_bricks",true); }

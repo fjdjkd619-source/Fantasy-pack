@@ -43,3 +43,7 @@ Only a unique architectural/adventure design with a substantial authored footpri
 - `fantasy_abandoned_mine.tesf`: replaced a 7×5×5 object with a broad entrance complex, underground hall, timber roof frames, rail/ore work area and branching side chambers. Authored source only; target runtime checks pending.
 
 These are architectural-scale source redesigns, not accepted structures. No TerraScript compiler or target runtime was available to validate syntax, block states, terrain fit, or visual output.
+
+- `fantasy_aqueduct.tesf`: expanded to a 49-block-long raised waterway with repeated load-bearing piers, channel, parapets and inspection platforms.
+- `fantasy_abyssal_spire.tesf`: expanded to a 25×25 foundation and 45-block tower with buttresses, interior chamber levels, luminous core and observation crown.
+Both are authored only; runtime/visual acceptance pending.

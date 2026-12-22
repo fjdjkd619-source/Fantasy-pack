@@ -129,3 +129,7 @@ R16 autonomous content pass — structure-role correction:
 R16 structure tranche 2:
 - Rebuilt fantasy_alpine_chapel, fantasy_amphitheatre and fantasy_abandoned_mine from undersized source objects into substantial architectural/adventure complexes.
 - Authored only; static TerraScript compilation, block-state compatibility, runtime and visual validation remain pending. Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+R16 structure tranche 3:
+- Rebuilt fantasy_aqueduct as a 49-block raised waterway and fantasy_abyssal_spire as a 25×25, 45-block tower complex.
+- Authored only; TerraScript compile, target block-state, runtime and visual validation pending. Accepted structures 0/150; accepted biomes 0/60.
