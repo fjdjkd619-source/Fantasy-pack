@@ -65,3 +65,21 @@ Removed the generic eight-structure bundle and floating-island landform bundle f
 | BADLANDS | sandstone mazes, cliff dwellings, canyon stations, fossil galleries, wind harps, bandit dens | none |
 
 All referenced feature IDs were matched to existing feature configs by ID before editing. This tranche improves biome compatibility and suppresses anomalous floating-island spawns in ordinary regions. It does not claim that each referenced structure's architecture has passed the 150-structure quality audit. Static YAML parsing and runtime generation remain pending.
+
+
+## Additional monumental redesigns
+
+- `fantasy_drowned_colonnade.tesf`: rebuilt from a small colonnade into a 37×33 drowned sanctuary precinct with twin colonnades, an inner nave, raised altar and corner pavilions. A follow-up correction fixed the pavilion wall loop's local coordinate scope.
+- `fantasy_stone_circle.tesf`: rebuilt into a 41×41 ritual precinct with sixteen standing stones, inner markers, a central altar and four cardinal gates.
+- `fantasy_anchor_graveyard.tesf`: rebuilt into a 37×37 walled maritime necropolis with a gate, burial rows, two family mausoleums and a central anchor memorial.
+- `fantasy_surface_crystal_garden.tesf`: rebuilt from a small cluster into a 37×37 walled crystal sanctuary with four garden courts, arcades, glazed conservatory, central crystal beacon and corner towers. Replaced unverified block IDs with established vanilla block IDs.
+
+These are source-level redesigns only. None is TerraScript-compiled or runtime/visually accepted yet. Count of identified source redesigns in this audit: 10. Count accepted toward the 150 target remains 0 until the full catalogue audit and runtime evidence are complete.
+
+## Small assets excluded from the 150 architectural count
+
+The following are retained as optional natural/decorative landmarks or props, not counted as qualifying architecture in their current form: `fantasy_elder_tree`, `fantasy_floating_island`, `fantasy_floating_island_small`, `fantasy_floating_island_giant`, `fantasy_clam_bed`, `fantasy_whale_skeleton`, `fantasy_tidal_trap`, and `fantasy_frost_seal`. Other undersized assets remain to be audited; the 150 count is not certified.
+
+## Ordinary biome placement curation status
+
+The 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` have now been reviewed for the generic fantasy structure/landform bundle. Twenty-eight profiles received explicit local curation; two profiles with no local structure group were left unchanged pending inheritance review. Three river profiles with no local structure group were then given explicit river-compatible structures. Floating-island landforms were removed from the curated ordinary profiles. This is a placement-source pass, not a visual or runtime acceptance result.
