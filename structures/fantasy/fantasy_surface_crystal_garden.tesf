@@ -24,10 +24,10 @@ for (num n=-17; n<=17; n=n+1) { for (num w=-2; w<=2; w=w+1) { block(w,1,n,"minec
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) {
   for (num x=0; x<=9; x=x+1) { for (num z=0; z<=9; z=z+1) { if (x==0 || x==9 || z==0 || z==9) { block(sx*(4+x),1,sz*(4+z),"minecraft:mossy_stone_bricks",true); } } }
   for (num i=0; i<5; i=i+1) {
-    num cx=sx*(7+i%2*4);
+    num cx=sx*(7+(i-floor(i/2)*2)*4);
     num cz=sz*(7+i/2*3);
-    for (num y=1; y<=4+i%3; y=y+1) { block(cx,y,cz,"minecraft:amethyst_block",true); }
-    block(cx,5+i%3,cz,"minecraft:amethyst_block",true);
+    for (num y=1; y<=4+(i-floor(i/3)*3); y=y+1) { block(cx,y,cz,"minecraft:amethyst_block",true); }
+    block(cx,5+(i-floor(i/3)*3),cz,"minecraft:amethyst_block",true);
   }
 } }
 // Central conservatory: broad plinth, four glazed walls and roof ribs.
