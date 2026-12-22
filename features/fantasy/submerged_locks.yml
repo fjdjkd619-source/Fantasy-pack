@@ -2,7 +2,7 @@ id: FANTASY_SUBMERGED_LOCKS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 624
+  width: 1408
   padding: 128
   salt: 48407
 locator:
