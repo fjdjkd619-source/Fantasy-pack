@@ -9,8 +9,8 @@ vanilla: minecraft:frozen_ocean
 
 features:
   landforms:
-    - FANTASY_FROST_SEALS
   structures:
+    - FANTASY_FROST_SEALS
     - FANTASY_ICE_DOCKS
     - FANTASY_FROST_THRONES
     - FANTASY_WRECKED_GALLEYS
