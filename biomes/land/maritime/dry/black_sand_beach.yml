@@ -27,7 +27,6 @@ slant:
       - << meta.yml:palette-bottom
 
 features:
-  landforms:
   structures:
     - FANTASY_BASALT_FURNACES
     - FANTASY_CLIFF_SIGNALS
