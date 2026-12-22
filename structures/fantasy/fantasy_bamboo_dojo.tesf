@@ -2295,3 +2295,9 @@ block(0, 8, 12, "minecraft:dark_oak_slab");
 block(1, 8, 12, "minecraft:dark_oak_slab");
 block(2, 8, 12, "minecraft:dark_oak_slab");
 block(3, 8, 12, "minecraft:dark_oak_slab");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, -7, "minecraft:air");
+block(0, 2, -7, "minecraft:air");
+block(0, 1, -9, "minecraft:air");
+block(0, 2, -9, "minecraft:air");
