@@ -55,3 +55,17 @@ The prior tail entry in `R16-STATUS.txt` still reported 122 redesigned and 19 ca
 - No generated-world screenshots or placement evidence were available.
 - No chunk-boundary, restart, or performance tests were run.
 - Branch protection was reported disabled by the GitHub branch endpoint at the audited commit; this audit did not change repository settings.
+
+
+## Procedural candidate follow-up — loop-volume estimate
+
+A second source pass grouped the three nested coordinate loops in each statement and summed their inclusive iteration volumes:
+
+| Structure | Nested-loop statements | Loop-header count | Candidate voxel iterations (upper bound) | Coordinate bounds |
+|---|---:|---:|---:|---|
+| `dark_citadel` | 328 | 984 | 234,334 | X -37..37, Y -12..52, Z -50..53 |
+| `dragon_roost` | 186 | 558 | 801,870 | X -62..62, Y -4..46, Z -62..62 |
+
+These are static loop-volume estimates, not measured runtime writes. In `dragon_roost`, the largest single nested loop visits a 125×51×125 candidate grid (796,875 iterations) and applies a radial condition before placing blocks; actual placements therefore depend on the condition and sampler output. The `dark_citadel` total is also a sum of loop-body coordinate iterations and may include overwrites between separate passes.
+
+**Performance risk:** both scripts need a targeted rewrite/audit before source review can be closed. Preserve the intended silhouettes and architecture, but eliminate repeated full-volume fills where a boundary/shell pass can express the same geometry, reduce candidate grids, and avoid repeated writes to the same coordinates. Any optimization must be checked against the exact TerraScript semantics and target runtime; no blind change is justified from source counts alone.
