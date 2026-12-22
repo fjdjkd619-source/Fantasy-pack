@@ -186,3 +186,8 @@ R16 continuation — seventh structure tranche:
 R16 continuation — eighth structure tranche:
 - Rebuilt frost seal as a monumental ice sanctuary and moved its spawn from landforms to structures.
 - 51 source redesigns documented; 10 natural/decorative props tracked separately. The remaining 150 structure files still require individual source audit; none is marked accepted yet.
+
+R16 continuation — ninth structure tranche:
+- Rebuilt fairy ring, spore garden, spore bell and spore terrace as full-scale sanctuaries and moved their features to architectural structure placement.
+- Four scripts passed delimiter checks; feature spacing set to 1408.
+- Total source redesigns documented: 55. Ten natural/decorative props are excluded from the architectural count; 150 structure candidates remain to be individually audited. Accepted counters remain 0/150 and 0/60.
