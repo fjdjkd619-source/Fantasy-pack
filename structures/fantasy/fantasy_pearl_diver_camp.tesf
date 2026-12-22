@@ -21,7 +21,7 @@ for (num y=2; y<=6; y=y+1) {
 }
 // Pearl sorting tables and drying racks.
 for (num x=9; x<=14; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(x,1,z,"minecraft:oak_planks",true); } }
-for (num x=10; x<=13; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,2,z,"minecraft:barrel",true); } }
+for (num x=10; x<=13; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,2,z,"minecraft:oak_planks",true); } }
 for (num x=-12; x<=12; x=x+6) {
   for (num y=2; y<=5; y=y+1) { block(x,y,-11,"minecraft:oak_fence",true); block(x,y,-13,"minecraft:oak_fence",true); }
   for (num z=-13; z<=-11; z=z+1) { block(x,5,z,"minecraft:oak_planks",true); }
