@@ -28,7 +28,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_abandoned_mine` | 2665 | redesigned-source |
 | `fantasy_abyss_checkpoint` | 1341 | redesigned-source |
 | `fantasy_abyssal_spire` | 3776 | redesigned-source |
-| `fantasy_alpine_chapel` | 5075 | redesigned-source |
+| `fantasy_alpine_chapel` | 5077 | source-reviewed |
 | `fantasy_amphitheatre` | 3833 | redesigned-source |
 | `fantasy_anchor_graveyard` | 2665 | redesigned-source |
 | `fantasy_ancient_city` | 151609 | source-reviewed |
@@ -57,7 +57,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_caravan_camp` | 1796 | redesigned-source |
 | `fantasy_caravan_sled` | 2311 | redesigned-source |
 | `fantasy_caravanserai` | 1576 | redesigned-source |
-| `fantasy_castle_keep` | 175576 | source-reviewed |
+| `fantasy_castle_keep` | 175633 | source-reviewed |
 | `fantasy_charcoal_depot` | 2189 | redesigned-source |
 | `fantasy_charcoal_kiln` | 83247 | redesigned-source |
 | `fantasy_clam_bed` | 2600 | natural-landform |
@@ -68,8 +68,8 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_crystal_cathedral` | 1187 | redesigned-source |
 | `fantasy_crystal_choir` | 1326 | redesigned-source |
 | `fantasy_crystal_cluster` | 46731 | natural-landform |
-| `fantasy_dark_citadel` | 105533 | existing-candidate |
-| `fantasy_dragon_roost` | 30983 | existing-candidate |
+| `fantasy_dark_citadel` | 105533 | source-reviewed |
+| `fantasy_dragon_roost` | 30983 | source-reviewed |
 | `fantasy_drowned_colonnade` | 2821 | redesigned-source |
 | `fantasy_drowned_greenhouse` | 1381 | redesigned-source |
 | `fantasy_echo_labyrinth` | 1320 | redesigned-source |
@@ -175,10 +175,10 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_toll_barrier` | 1552 | redesigned-source |
 | `fantasy_tree_fort` | 1453 | redesigned-source |
 | `fantasy_underground_catacombs` | 184296 | source-reviewed |
-| `fantasy_underground_crypt` | 186570 | source-reviewed |
+| `fantasy_underground_crypt` | 186590 | source-reviewed |
 | `fantasy_underground_hall` | 188968 | source-reviewed |
 | `fantasy_vent_foundry` | 1655 | redesigned-source |
-| `fantasy_village` | 71093 | source-reviewed |
+| `fantasy_village` | 71114 | source-reviewed |
 | `fantasy_water_bridge` | 68955 | source-reviewed |
 | `fantasy_whale_skeleton` | 2626 | natural-landform |
 | `fantasy_wind_harp` | 1781 | redesigned-source |
