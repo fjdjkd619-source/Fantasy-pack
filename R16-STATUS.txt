@@ -151,3 +151,8 @@ R16 continuation — second structure tranche:
 - Avoided unverified BlockEntity dependencies in the new fishery/harbour structures.
 - All 30 ordinary biome passport profiles now have explicit regional structure placement; four river profiles use river-specific sets.
 - 17 source redesigns are documented; none has runtime/visual acceptance yet. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — third structure tranche:
+- Rebuilt fossil gallery, olive press, canyon station, cliff signal, wind harp, avalanche fence, caravan sled and cacao dryer into substantial sites/complexes.
+- Eight new scripts passed delimiter-balance checks; no TerraScript compiler or target runtime acceptance is claimed.
+- Total identified source redesigns documented: 25. Accepted structures 0/150; accepted biomes 0/60.
