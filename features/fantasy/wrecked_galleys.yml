@@ -2,7 +2,7 @@ id: FANTASY_WRECKED_GALLEYS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 528
+  width: 1408
   padding: 128
   salt: 48401
 locator:
