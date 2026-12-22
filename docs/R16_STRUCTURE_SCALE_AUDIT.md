@@ -34,3 +34,12 @@ The source is authored but **not yet TerraScript-compiled, runtime-tested, or vi
 ## Acceptance rule
 
 Only a unique architectural/adventure design with a substantial authored footprint, coherent circulation, silhouette, material language, and regionally appropriate placement can count toward 150. Decorative props remain useful but are tracked separately. The accepted counter stays at zero until static checks and runtime/visual evidence are recorded.
+
+
+## Additional R16 source redesigns
+
+- `fantasy_alpine_chapel.tesf`: replaced a 7×9×9 literal-block chapel with a cross-plan church complex, transept, rear sanctuary, nave galleries, seating, high windows and a 25+ block bell tower. Authored source only; target runtime checks pending.
+- `fantasy_amphitheatre.tesf`: replaced a 9×7×6 object with a 37×37 open-air arena, multiple stepped seating terraces, radial aisles and perimeter arcade. Authored source only; target runtime checks pending.
+- `fantasy_abandoned_mine.tesf`: replaced a 7×5×5 object with a broad entrance complex, underground hall, timber roof frames, rail/ore work area and branching side chambers. Authored source only; target runtime checks pending.
+
+These are architectural-scale source redesigns, not accepted structures. No TerraScript compiler or target runtime was available to validate syntax, block states, terrain fit, or visual output.
