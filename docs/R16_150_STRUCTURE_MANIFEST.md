@@ -6,16 +6,18 @@ Branch: `r16/fantasy-content-completion`
 
 - Target: **150 architectural/adventure structures**.
 - Natural/decorative landforms are tracked separately and do not count.
-- `redesigned-source` means the script was rebuilt at architectural scale; it is not runtime or visual acceptance.
-- `existing-candidate` means the existing script remains to be individually audited for footprint, silhouette, internal layout, material logic and regional fit.
-- No item is accepted until static checks and target-server/visual evidence are recorded.
+- `redesigned-source` means the script was rebuilt at architectural scale.
+- `source-reviewed` means an existing large design passed source-level review and delimiter checks.
+- `existing-candidate` means individual source review remains.
+- Neither redesigned nor source-reviewed means runtime or visual acceptance.
 
 ## Current inventory
 
 - Total TESF roots: 164
 - Redesigned source roots: 126
+- Existing source-reviewed roots: 9
 - Natural/decorative landforms excluded: 14
-- Existing candidates awaiting individual audit: 24
+- Existing candidates awaiting individual audit: 15
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -29,9 +31,9 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_alpine_chapel` | 5075 | redesigned-source |
 | `fantasy_amphitheatre` | 3833 | redesigned-source |
 | `fantasy_anchor_graveyard` | 2665 | redesigned-source |
-| `fantasy_ancient_city` | 151609 | existing-candidate |
+| `fantasy_ancient_city` | 151609 | source-reviewed |
 | `fantasy_ancient_rib_vault` | 1315 | redesigned-source |
-| `fantasy_ancient_sanctuary` | 73923 | existing-candidate |
+| `fantasy_ancient_sanctuary` | 73923 | source-reviewed |
 | `fantasy_apothecary_hall` | 16823 | existing-candidate |
 | `fantasy_aqueduct` | 2445 | redesigned-source |
 | `fantasy_archery_range` | 11181 | existing-candidate |
@@ -55,7 +57,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_caravan_camp` | 1796 | redesigned-source |
 | `fantasy_caravan_sled` | 2311 | redesigned-source |
 | `fantasy_caravanserai` | 1576 | redesigned-source |
-| `fantasy_castle_keep` | 175576 | existing-candidate |
+| `fantasy_castle_keep` | 175576 | source-reviewed |
 | `fantasy_charcoal_depot` | 2189 | redesigned-source |
 | `fantasy_charcoal_kiln` | 7073 | existing-candidate |
 | `fantasy_clam_bed` | 2600 | natural-landform |
@@ -138,7 +140,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_root_library` | 2596 | redesigned-source |
 | `fantasy_rope_bridge` | 1336 | redesigned-source |
 | `fantasy_ruined_watchtower` | 1333 | redesigned-source |
-| `fantasy_rune_library` | 242974 | existing-candidate |
+| `fantasy_rune_library` | 242974 | source-reviewed |
 | `fantasy_salt_blossom_field` | 4481 | natural-landform |
 | `fantasy_salt_pan` | 2331 | redesigned-source |
 | `fantasy_sand_oracle` | 3042 | redesigned-source |
@@ -172,12 +174,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_timber_stockade` | 6922 | existing-candidate |
 | `fantasy_toll_barrier` | 1552 | redesigned-source |
 | `fantasy_tree_fort` | 1453 | redesigned-source |
-| `fantasy_underground_catacombs` | 184296 | existing-candidate |
-| `fantasy_underground_crypt` | 186570 | existing-candidate |
-| `fantasy_underground_hall` | 188968 | existing-candidate |
+| `fantasy_underground_catacombs` | 184296 | source-reviewed |
+| `fantasy_underground_crypt` | 186570 | source-reviewed |
+| `fantasy_underground_hall` | 188968 | source-reviewed |
 | `fantasy_vent_foundry` | 1655 | redesigned-source |
-| `fantasy_village` | 71093 | existing-candidate |
-| `fantasy_water_bridge` | 68955 | existing-candidate |
+| `fantasy_village` | 71093 | source-reviewed |
+| `fantasy_water_bridge` | 68955 | source-reviewed |
 | `fantasy_whale_skeleton` | 2626 | natural-landform |
 | `fantasy_wind_harp` | 1781 | redesigned-source |
 | `fantasy_windmill` | 1241 | redesigned-source |
