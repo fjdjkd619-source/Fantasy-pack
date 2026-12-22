@@ -15,7 +15,8 @@ STRICT={
  "fantasy_apothecary_hall","fantasy_archery_range","fantasy_bamboo_dojo","fantasy_bandit_den",
  "fantasy_basalt_furnace","fantasy_charcoal_kiln","fantasy_forge","fantasy_hunting_lodge",
  "fantasy_hunting_pit","fantasy_jousting_field","fantasy_leviathan_cage","fantasy_peat_cutting",
- "fantasy_timber_stockade","fantasy_dark_citadel","fantasy_dragon_roost"
+ "fantasy_timber_stockade","fantasy_dark_citadel","fantasy_dragon_roost",
+ "fantasy_alpine_chapel","fantasy_castle_keep","fantasy_underground_crypt","fantasy_village"
 }
 def main():
  ap=argparse.ArgumentParser();ap.add_argument("--report",default="reports/r16-block-entity-risk-audit.json");args=ap.parse_args()
