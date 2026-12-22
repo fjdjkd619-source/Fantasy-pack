@@ -196,3 +196,8 @@ R16 continuation — tenth structure tranche:
 - Rebuilt 14 compact existing structures into larger regional complexes and raised their feature spacing to 1408.
 - All 14 passed delimiter-balance and common BlockEntity-ID scans; Terra runtime and visual checks remain pending.
 - Total source redesigns documented: 69. Ten natural/decorative props excluded; 81 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — eleventh structure tranche:
+- Rebuilt falcon roost, fur trader, mosaic bath, rope bridge, sun tomb, raised granary, winter arena, sky burial and toll barrier as full-scale sites.
+- Nine scripts passed delimiter and common BlockEntity-ID scans; feature spacing set to 1408 and raised granary feature registered.
+- Total source redesigns documented: 78. Ten natural/decorative props excluded; 72 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
