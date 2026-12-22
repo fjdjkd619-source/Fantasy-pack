@@ -324,3 +324,20 @@ All eight scripts passed delimiter-balance checks. Their feature distributor wid
 - `fantasy_echo_labyrinth.tesf`: rebuilt as a large labyrinth with layered corridor rings and central chamber.
 
 All ten scripts passed delimiter-balance checks. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
+
+
+## Existing large-structure source review
+
+The following nine existing roots were retained rather than rebuilt because their source already contains large, distinct architecture/complex layouts. All passed delimiter-balance checks and have substantial block-placement source. They are marked `source-reviewed`, not accepted:
+
+- `fantasy_water_bridge.tesf`
+- `fantasy_village.tesf`
+- `fantasy_ancient_sanctuary.tesf`
+- `fantasy_ancient_city.tesf`
+- `fantasy_castle_keep.tesf`
+- `fantasy_underground_catacombs.tesf`
+- `fantasy_underground_crypt.tesf`
+- `fantasy_underground_hall.tesf`
+- `fantasy_rune_library.tesf`
+
+Their TerraScript compilation, block-state compatibility, generation placement, visual quality, chunk-boundary behavior and performance still require target-server evidence.
