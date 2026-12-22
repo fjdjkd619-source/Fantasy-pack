@@ -200,7 +200,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 104. Four natural landmark scripts were restored to landform use; their architectural counterparts are separate structures. The 14 natural/decorative assets are excluded, leaving a 150-file architectural target. Acceptance remains pending individual audit and runtime/visual evidence.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 112. Four natural landmark scripts were restored to landform use; their architectural counterparts are separate structures. The 14 natural/decorative assets are excluded, leaving a 150-file architectural target. Acceptance remains pending individual audit and runtime/visual evidence.
 
 
 ## Tenth structure redesign tranche
@@ -294,3 +294,17 @@ Restored the original natural-landmark scripts for `fantasy_glacial_chimney`, `f
 - `fantasy_crystal_cathedral.tesf` — full crystal cathedral with central nave and four spires.
 
 Registered four dedicated feature configs and assigned them only to matching regional biomes. All four new scripts passed delimiter-balance checks. Runtime/visual acceptance remains pending.
+
+
+## Seventeenth structure redesign tranche
+
+- `fantasy_sawmill.tesf`: rebuilt as a riverside work estate with main hall, water channel, log galleries and storage wing.
+- `fantasy_tree_fort.tesf`: rebuilt as a 31×31 canopy refuge with central trunk tower, four platforms and connecting walks.
+- `fantasy_hay_barn.tesf`: rebuilt as an agricultural estate with two-level barn, paired wings and loading galleries.
+- `fantasy_woodland_school.tesf`: rebuilt as a campus with central hall, classroom wings, courtyard and bell tower.
+- `fantasy_sandstone_maze.tesf`: rebuilt as a monumental labyrinth with layered corridors, central sanctuary and gate towers.
+- `fantasy_avalanche_shelter.tesf`: rebuilt as an alpine refuge with snow court, shelter hall, sleeping wings and lookout.
+- `fantasy_jaguar_court.tesf`: rebuilt as a ceremonial precinct with stepped plaza, central sanctuary and four pillars.
+- `fantasy_coastal_beacon.tesf`: rebuilt as a lighthouse complex with seawall platform, keeper's hall and beacon tower.
+
+All eight scripts passed delimiter-balance checks. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
