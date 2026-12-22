@@ -16,7 +16,7 @@ for (num x=-8; x<=8; x=x+1) { block(x,12,-7,"minecraft:stone_bricks",true); bloc
 for (num z=-6; z<=6; z=z+1) { block(-8,12,z,"minecraft:stone_bricks",true); block(8,12,z,"minecraft:stone_bricks",true); }
 // Central fungal spire.
 for (num y=3; y<=17; y=y+1) { block(0,y,0,"minecraft:mushroom_stem",true); }
-for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if ((x*x+z*z)<=25) { block(x,17,z,"minecraft:red_mushroom_block",true); } } }
+for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if (((x*x+z*z))<=25) { block(x,17,z,"minecraft:red_mushroom_block",true); } } }
 // Side growing halls.
 for (num sx=-1; sx<=1; sx=sx+2) {
   for (num x=0; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(sx*(8+x),2,z,"minecraft:mossy_stone_bricks",true); } }
