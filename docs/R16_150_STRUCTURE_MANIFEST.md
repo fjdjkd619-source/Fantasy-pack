@@ -68,7 +68,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_crystal_cathedral` | 1187 | redesigned-source |
 | `fantasy_crystal_choir` | 1326 | redesigned-source |
 | `fantasy_crystal_cluster` | 46731 | natural-landform |
-| `fantasy_dark_citadel` | 56980 | existing-candidate |
+| `fantasy_dark_citadel` | 105476 | existing-candidate |
 | `fantasy_dragon_roost` | 30983 | existing-candidate |
 | `fantasy_drowned_colonnade` | 2821 | redesigned-source |
 | `fantasy_drowned_greenhouse` | 1381 | redesigned-source |
