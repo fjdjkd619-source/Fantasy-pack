@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 87
+- Redesigned source roots: 90
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 63
+- Existing candidates awaiting individual audit: 60
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -52,7 +52,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_camel_corral` | 1487 | redesigned-source |
 | `fantasy_canopy_walk` | 1667 | redesigned-source |
 | `fantasy_canyon_station` | 2772 | redesigned-source |
-| `fantasy_caravan_camp` | 9536 | existing-candidate |
+| `fantasy_caravan_camp` | 1796 | redesigned-source |
 | `fantasy_caravan_sled` | 2311 | redesigned-source |
 | `fantasy_caravanserai` | 31037 | existing-candidate |
 | `fantasy_castle_keep` | 175576 | existing-candidate |
@@ -149,7 +149,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_spore_bell` | 1381 | redesigned-source |
 | `fantasy_spore_garden` | 2024 | redesigned-source |
 | `fantasy_spore_terrace` | 1666 | redesigned-source |
-| `fantasy_spring_bathhouse` | 9825 | existing-candidate |
+| `fantasy_spring_bathhouse` | 1359 | redesigned-source |
 | `fantasy_star_dome` | 13592 | existing-candidate |
 | `fantasy_stepped_ziggurat` | 21997 | existing-candidate |
 | `fantasy_stone_circle` | 2138 | redesigned-source |
@@ -157,7 +157,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_sun_tomb` | 1390 | redesigned-source |
 | `fantasy_sundial_plaza` | 1869 | redesigned-source |
 | `fantasy_sunken_astrolabe` | 2230 | redesigned-source |
-| `fantasy_sunken_forum` | 9736 | existing-candidate |
+| `fantasy_sunken_forum` | 1443 | redesigned-source |
 | `fantasy_surface_crystal_garden` | 3703 | redesigned-source |
 | `fantasy_tar_extractor` | 2328 | redesigned-source |
 | `fantasy_termite_cathedral` | 1145 | redesigned-source |
