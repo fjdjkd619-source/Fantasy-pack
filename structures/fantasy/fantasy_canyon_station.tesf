@@ -1,227 +1,31 @@
-block(-6, 0, -3, "minecraft:red_sandstone");
-block(-6, 0, -2, "minecraft:red_sandstone");
-block(-6, 0, -1, "minecraft:red_sandstone");
-block(-6, 0, 0, "minecraft:red_sandstone");
-block(-6, 0, 1, "minecraft:red_sandstone");
-block(-6, 0, 2, "minecraft:red_sandstone");
-block(-6, 0, 3, "minecraft:red_sandstone");
-block(-5, 0, -3, "minecraft:red_sandstone");
-block(-5, 0, -2, "minecraft:red_sandstone");
-block(-5, 0, -1, "minecraft:red_sandstone");
-block(-5, 0, 0, "minecraft:red_sandstone");
-block(-5, 0, 1, "minecraft:red_sandstone");
-block(-5, 0, 2, "minecraft:red_sandstone");
-block(-5, 0, 3, "minecraft:red_sandstone");
-block(-4, 0, -3, "minecraft:red_sandstone");
-block(-4, 0, -2, "minecraft:red_sandstone");
-block(-4, 0, -1, "minecraft:red_sandstone");
-block(-4, 0, 0, "minecraft:red_sandstone");
-block(-4, 0, 1, "minecraft:red_sandstone");
-block(-4, 0, 2, "minecraft:red_sandstone");
-block(-4, 0, 3, "minecraft:red_sandstone");
-block(-3, 0, -3, "minecraft:red_sandstone");
-block(-3, 0, -2, "minecraft:red_sandstone");
-block(-3, 0, -1, "minecraft:red_sandstone");
-block(-3, 0, 0, "minecraft:red_sandstone");
-block(-3, 0, 1, "minecraft:red_sandstone");
-block(-3, 0, 2, "minecraft:red_sandstone");
-block(-3, 0, 3, "minecraft:red_sandstone");
-block(-2, 0, -3, "minecraft:red_sandstone");
-block(-2, 0, -2, "minecraft:red_sandstone");
-block(-2, 0, -1, "minecraft:red_sandstone");
-block(-2, 0, 0, "minecraft:red_sandstone");
-block(-2, 0, 1, "minecraft:red_sandstone");
-block(-2, 0, 2, "minecraft:red_sandstone");
-block(-2, 0, 3, "minecraft:red_sandstone");
-block(-1, 0, -3, "minecraft:red_sandstone");
-block(-1, 0, -2, "minecraft:red_sandstone");
-block(-1, 0, -1, "minecraft:red_sandstone");
-block(-1, 0, 0, "minecraft:red_sandstone");
-block(-1, 0, 1, "minecraft:red_sandstone");
-block(-1, 0, 2, "minecraft:red_sandstone");
-block(-1, 0, 3, "minecraft:red_sandstone");
-block(0, 0, -3, "minecraft:red_sandstone");
-block(0, 0, -2, "minecraft:red_sandstone");
-block(0, 0, -1, "minecraft:red_sandstone");
-block(0, 0, 0, "minecraft:red_sandstone");
-block(0, 0, 1, "minecraft:red_sandstone");
-block(0, 0, 2, "minecraft:red_sandstone");
-block(0, 0, 3, "minecraft:red_sandstone");
-block(1, 0, -3, "minecraft:red_sandstone");
-block(1, 0, -2, "minecraft:red_sandstone");
-block(1, 0, -1, "minecraft:red_sandstone");
-block(1, 0, 0, "minecraft:red_sandstone");
-block(1, 0, 1, "minecraft:red_sandstone");
-block(1, 0, 2, "minecraft:red_sandstone");
-block(1, 0, 3, "minecraft:red_sandstone");
-block(2, 0, -3, "minecraft:red_sandstone");
-block(2, 0, -2, "minecraft:red_sandstone");
-block(2, 0, -1, "minecraft:red_sandstone");
-block(2, 0, 0, "minecraft:red_sandstone");
-block(2, 0, 1, "minecraft:red_sandstone");
-block(2, 0, 2, "minecraft:red_sandstone");
-block(2, 0, 3, "minecraft:red_sandstone");
-block(3, 0, -3, "minecraft:red_sandstone");
-block(3, 0, -2, "minecraft:red_sandstone");
-block(3, 0, -1, "minecraft:red_sandstone");
-block(3, 0, 0, "minecraft:red_sandstone");
-block(3, 0, 1, "minecraft:red_sandstone");
-block(3, 0, 2, "minecraft:red_sandstone");
-block(3, 0, 3, "minecraft:red_sandstone");
-block(4, 0, -3, "minecraft:red_sandstone");
-block(4, 0, -2, "minecraft:red_sandstone");
-block(4, 0, -1, "minecraft:red_sandstone");
-block(4, 0, 0, "minecraft:red_sandstone");
-block(4, 0, 1, "minecraft:red_sandstone");
-block(4, 0, 2, "minecraft:red_sandstone");
-block(4, 0, 3, "minecraft:red_sandstone");
-block(5, 0, -3, "minecraft:red_sandstone");
-block(5, 0, -2, "minecraft:red_sandstone");
-block(5, 0, -1, "minecraft:red_sandstone");
-block(5, 0, 0, "minecraft:red_sandstone");
-block(5, 0, 1, "minecraft:red_sandstone");
-block(5, 0, 2, "minecraft:red_sandstone");
-block(5, 0, 3, "minecraft:red_sandstone");
-block(6, 0, -3, "minecraft:red_sandstone");
-block(6, 0, -2, "minecraft:red_sandstone");
-block(6, 0, -1, "minecraft:red_sandstone");
-block(6, 0, 0, "minecraft:red_sandstone");
-block(6, 0, 1, "minecraft:red_sandstone");
-block(6, 0, 2, "minecraft:red_sandstone");
-block(6, 0, 3, "minecraft:red_sandstone");
-block(-5, 1, -2, "minecraft:oak_log");
-block(-5, 1, 2, "minecraft:oak_log");
-block(-2, 1, -2, "minecraft:oak_log");
-block(-2, 1, 2, "minecraft:oak_log");
-block(2, 1, -2, "minecraft:oak_log");
-block(2, 1, 2, "minecraft:oak_log");
-block(5, 1, -2, "minecraft:oak_log");
-block(5, 1, 2, "minecraft:oak_log");
-block(-1, 1, -1, "minecraft:oak_planks");
-block(-1, 1, 0, "minecraft:oak_planks");
-block(-1, 1, 1, "minecraft:oak_planks");
-block(0, 1, -1, "minecraft:oak_planks");
-block(0, 1, 0, "minecraft:oak_planks");
-block(0, 1, 1, "minecraft:oak_planks");
-block(1, 1, -1, "minecraft:oak_planks");
-block(1, 1, 0, "minecraft:oak_planks");
-block(1, 1, 1, "minecraft:oak_planks");
-block(-5, 2, -2, "minecraft:oak_log");
-block(-5, 2, 2, "minecraft:oak_log");
-block(-2, 2, -2, "minecraft:oak_log");
-block(-2, 2, 2, "minecraft:oak_log");
-block(2, 2, -2, "minecraft:oak_log");
-block(2, 2, 2, "minecraft:oak_log");
-block(5, 2, -2, "minecraft:oak_log");
-block(5, 2, 2, "minecraft:oak_log");
-block(0, 2, 0, "minecraft:iron_block");
-block(-5, 3, -2, "minecraft:oak_log");
-block(-5, 3, 2, "minecraft:oak_log");
-block(-2, 3, -2, "minecraft:oak_log");
-block(-2, 3, 2, "minecraft:oak_log");
-block(2, 3, -2, "minecraft:oak_log");
-block(2, 3, 2, "minecraft:oak_log");
-block(5, 3, -2, "minecraft:oak_log");
-block(5, 3, 2, "minecraft:oak_log");
-block(0, 3, 0, "minecraft:iron_block");
-block(-5, 4, -2, "minecraft:oak_log");
-block(-5, 4, 2, "minecraft:oak_log");
-block(-2, 4, -2, "minecraft:oak_log");
-block(-2, 4, 2, "minecraft:oak_log");
-block(2, 4, -2, "minecraft:oak_log");
-block(2, 4, 2, "minecraft:oak_log");
-block(5, 4, -2, "minecraft:oak_log");
-block(5, 4, 2, "minecraft:oak_log");
-block(0, 4, 0, "minecraft:iron_block");
-block(-5, 5, -2, "minecraft:oak_log");
-block(-5, 5, 2, "minecraft:oak_log");
-block(-2, 5, -2, "minecraft:oak_log");
-block(-2, 5, 2, "minecraft:oak_log");
-block(2, 5, -2, "minecraft:oak_log");
-block(2, 5, 2, "minecraft:oak_log");
-block(5, 5, -2, "minecraft:oak_log");
-block(5, 5, 2, "minecraft:oak_log");
-block(0, 5, 0, "minecraft:iron_block");
-block(-5, 6, -2, "minecraft:oak_log[axis=z]");
-block(-5, 6, -1, "minecraft:oak_log[axis=z]");
-block(-5, 6, 0, "minecraft:oak_log[axis=x]");
-block(-5, 6, 1, "minecraft:oak_log[axis=z]");
-block(-5, 6, 2, "minecraft:oak_log[axis=z]");
-block(-2, 6, -2, "minecraft:oak_log[axis=z]");
-block(-2, 6, -1, "minecraft:oak_log[axis=z]");
-block(-2, 6, 0, "minecraft:oak_log[axis=x]");
-block(-2, 6, 1, "minecraft:oak_log[axis=z]");
-block(-2, 6, 2, "minecraft:oak_log[axis=z]");
-block(2, 6, -2, "minecraft:oak_log[axis=z]");
-block(2, 6, -1, "minecraft:oak_log[axis=z]");
-block(2, 6, 0, "minecraft:oak_log[axis=x]");
-block(2, 6, 1, "minecraft:oak_log[axis=z]");
-block(2, 6, 2, "minecraft:oak_log[axis=z]");
-block(5, 6, -2, "minecraft:oak_log[axis=z]");
-block(5, 6, -1, "minecraft:oak_log[axis=z]");
-block(5, 6, 0, "minecraft:oak_log[axis=x]");
-block(5, 6, 1, "minecraft:oak_log[axis=z]");
-block(5, 6, 2, "minecraft:oak_log[axis=z]");
-block(-4, 6, 0, "minecraft:oak_log[axis=x]");
-block(-3, 6, 0, "minecraft:oak_log[axis=x]");
-block(-1, 6, 0, "minecraft:oak_log[axis=x]");
-block(0, 6, 0, "minecraft:oak_log[axis=x]");
-block(1, 6, 0, "minecraft:oak_log[axis=x]");
-block(3, 6, 0, "minecraft:oak_log[axis=x]");
-block(4, 6, 0, "minecraft:oak_log[axis=x]");
-block(-5, 7, -3, "minecraft:red_sandstone");
-block(-5, 7, -2, "minecraft:red_sandstone");
-block(-5, 7, -1, "minecraft:red_sandstone");
-block(-5, 7, 0, "minecraft:red_sandstone");
-block(-5, 7, 1, "minecraft:red_sandstone");
-block(-5, 7, 2, "minecraft:red_sandstone");
-block(-5, 7, 3, "minecraft:red_sandstone");
-block(-4, 7, -3, "minecraft:red_sandstone");
-block(-4, 7, -2, "minecraft:red_sandstone");
-block(-4, 7, -1, "minecraft:red_sandstone");
-block(-4, 7, 0, "minecraft:red_sandstone");
-block(-4, 7, 1, "minecraft:red_sandstone");
-block(-4, 7, 2, "minecraft:red_sandstone");
-block(-4, 7, 3, "minecraft:red_sandstone");
-block(-3, 7, -3, "minecraft:red_sandstone");
-block(-3, 7, -2, "minecraft:red_sandstone");
-block(-3, 7, -1, "minecraft:red_sandstone");
-block(-3, 7, 0, "minecraft:red_sandstone");
-block(-3, 7, 1, "minecraft:red_sandstone");
-block(-3, 7, 2, "minecraft:red_sandstone");
-block(-3, 7, 3, "minecraft:red_sandstone");
-block(-2, 7, -3, "minecraft:red_sandstone");
-block(-2, 7, -2, "minecraft:red_sandstone");
-block(-2, 7, -1, "minecraft:red_sandstone");
-block(-2, 7, 0, "minecraft:red_sandstone");
-block(-2, 7, 1, "minecraft:red_sandstone");
-block(-2, 7, 2, "minecraft:red_sandstone");
-block(-2, 7, 3, "minecraft:red_sandstone");
-block(2, 7, -3, "minecraft:red_sandstone");
-block(2, 7, -2, "minecraft:red_sandstone");
-block(2, 7, -1, "minecraft:red_sandstone");
-block(2, 7, 0, "minecraft:red_sandstone");
-block(2, 7, 1, "minecraft:red_sandstone");
-block(2, 7, 2, "minecraft:red_sandstone");
-block(2, 7, 3, "minecraft:red_sandstone");
-block(3, 7, -3, "minecraft:red_sandstone");
-block(3, 7, -2, "minecraft:red_sandstone");
-block(3, 7, -1, "minecraft:red_sandstone");
-block(3, 7, 0, "minecraft:red_sandstone");
-block(3, 7, 1, "minecraft:red_sandstone");
-block(3, 7, 2, "minecraft:red_sandstone");
-block(3, 7, 3, "minecraft:red_sandstone");
-block(4, 7, -3, "minecraft:red_sandstone");
-block(4, 7, -2, "minecraft:red_sandstone");
-block(4, 7, -1, "minecraft:red_sandstone");
-block(4, 7, 0, "minecraft:red_sandstone");
-block(4, 7, 1, "minecraft:red_sandstone");
-block(4, 7, 2, "minecraft:red_sandstone");
-block(4, 7, 3, "minecraft:red_sandstone");
-block(5, 7, -3, "minecraft:red_sandstone");
-block(5, 7, -2, "minecraft:red_sandstone");
-block(5, 7, -1, "minecraft:red_sandstone");
-block(5, 7, 0, "minecraft:red_sandstone");
-block(5, 7, 1, "minecraft:red_sandstone");
-block(5, 7, 2, "minecraft:red_sandstone");
-block(5, 7, 3, "minecraft:red_sandstone");
+// R16 redesign: fortified canyon waystation spanning a 31x21 terrace,
+// with travellers' hall, stable wing, gatehouse, watchtower and bridge approach.
+for (num x=-15; x<=15; x=x+1) { for (num z=-10; z<=10; z=z+1) { block(x,0,z,"minecraft:red_sandstone",true); } }
+for (num x=-7; x<=7; x=x+1) { for (num z=-6; z<=6; z=z+1) { block(x,1,z,"minecraft:cut_sandstone",true); } }
+for (num y=2; y<=8; y=y+1) {
+  for (num x=-7; x<=7; x=x+1) { block(x,y,-6,"minecraft:sandstone_bricks",true); block(x,y,6,"minecraft:sandstone_bricks",true); }
+  for (num z=-5; z<=5; z=z+1) { block(-7,y,z,"minecraft:sandstone_bricks",true); block(7,y,z,"minecraft:sandstone_bricks",true); }
+}
+for (num x=-2; x<=2; x=x+1) { for (num y=2; y<=5; y=y+1) { block(x,y,6,"minecraft:air",true); } }
+for (num x=-8; x<=8; x=x+1) { block(x,9,-7,"minecraft:cut_sandstone",true); block(x,9,7,"minecraft:cut_sandstone",true); }
+for (num z=-6; z<=6; z=z+1) { block(-8,9,z,"minecraft:cut_sandstone",true); block(8,9,z,"minecraft:cut_sandstone",true); }
+// Stable wing to the west.
+for (num x=-14; x<=-9; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(x,1,z,"minecraft:oak_planks",true); } }
+for (num y=2; y<=5; y=y+1) {
+  for (num z=-5; z<=5; z=z+1) { block(-14,y,z,"minecraft:spruce_planks",true); block(-9,y,z,"minecraft:spruce_planks",true); }
+  for (num x=-13; x<=-10; x=x+1) { block(x,y,-5,"minecraft:spruce_planks",true); block(x,y,5,"minecraft:spruce_planks",true); }
+}
+// Gatehouse and toll arch to the east.
+for (num x=9; x<=14; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(x,1,z,"minecraft:cut_sandstone",true); } }
+for (num y=2; y<=8; y=y+1) {
+  for (num z=-5; z<=5; z=z+1) { block(9,y,z,"minecraft:sandstone_bricks",true); block(14,y,z,"minecraft:sandstone_bricks",true); }
+  for (num x=10; x<=13; x=x+1) { block(x,y,-5,"minecraft:sandstone_bricks",true); block(x,y,5,"minecraft:sandstone_bricks",true); }
+}
+for (num x=10; x<=13; x=x+1) { for (num y=2; y<=5; y=y+1) { block(x,y,5,"minecraft:air",true); } }
+// Watchtower above the gatehouse.
+for (num y=9; y<=18; y=y+1) { block(10,y,-4,"minecraft:cut_sandstone",true); block(13,y,-4,"minecraft:cut_sandstone",true); block(10,y,-1,"minecraft:cut_sandstone",true); block(13,y,-1,"minecraft:cut_sandstone",true); }
+for (num x=10; x<=13; x=x+1) { block(x,19,-4,"minecraft:chiseled_sandstone",true); block(x,19,-1,"minecraft:chiseled_sandstone",true); }
+for (num z=-3; z<=-2; z=z+1) { block(10,19,z,"minecraft:chiseled_sandstone",true); block(13,19,z,"minecraft:chiseled_sandstone",true); }
+// Canyon bridge approach.
+for (num z=-2; z<=2; z=z+1) { for (num x=14; x<=15; x=x+1) { block(x,2,z,"minecraft:cut_sandstone",true); } }
+for (num y=1; y<=7; y=y+1) { block(15,y,-3,"minecraft:sandstone_bricks",true); block(15,y,3,"minecraft:sandstone_bricks",true); }
