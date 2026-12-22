@@ -35,6 +35,7 @@ features:
     - TALL_DRY_GRASS
   landforms:
     - FANTASY_TIDAL_TRAPS
+    - FANTASY_WRECKERS_COVE
   structures:
     - FANTASY_COASTAL_BEACONS
     - FANTASY_TIDE_CHART_HOUSES
