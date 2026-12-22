@@ -6,17 +6,28 @@ Status: active audit; no runtime or visual acceptance is claimed.
 
 The existing `structures/fantasy/` directory contains both architectural/adventure structures and small environmental props. A file count of 160 therefore cannot be treated as 160 qualifying structures. Small props may remain as decoration, but they do not count toward the required 150.
 
-## Source-confirmed exclusions from the 150-structure architectural target
+## Natural/decorative assets excluded from the architectural count
 
-| Source | Observed source footprint / form | Role |
-|---|---|---|
-| `fantasy_clam_bed.tesf` | Small ground-level cluster, about 11×1×3 | Natural prop |
-| `fantasy_avalanche_fence.tesf` | Narrow linear fence | Terrain/safety prop |
-| `fantasy_caravan_sled.tesf` | Small vehicle-like object | Decorative prop |
-| `fantasy_cacao_dryer.tesf` | Small utility platform | Utility prop |
-| `fantasy_bell_tower.tesf` (before R16 redesign) | 5×12×5 | Undersized standalone building |
+These 14 scripts remain useful as landforms or environmental decoration. They do not count toward the 150 architectural/adventure structures:
 
-These assets should remain available as biome decoration where appropriate. They are not substitutes for castles, settlements, monasteries, keeps, cities, fortifications, or other substantial authored structures.
+| Source | Role |
+|---|---|
+| `fantasy_elder_tree.tesf` | Giant natural tree landmark |
+| `fantasy_floating_island.tesf` | Natural floating landform |
+| `fantasy_floating_island_small.tesf` | Natural floating landform |
+| `fantasy_floating_island_giant.tesf` | Natural floating landform |
+| `fantasy_tidal_trap.tesf` | Tidal natural feature |
+| `fantasy_clam_bed.tesf` | Coastal natural prop |
+| `fantasy_whale_skeleton.tesf` | Natural fossil landmark |
+| `fantasy_mirage_pool.tesf` | Natural water feature |
+| `fantasy_wreckers_cove.tesf` | Coastal natural feature |
+| `fantasy_salt_blossom_field.tesf` | Natural vegetation feature |
+| `fantasy_glacial_chimney.tesf` | Natural glacial formation |
+| `fantasy_lake.tesf` | Natural lake formation |
+| `fantasy_glacier_rift.tesf` | Natural glacial rift |
+| `fantasy_crystal_cluster.tesf` | Natural crystal formation |
+
+Four natural assets that had briefly been converted into buildings were restored from `main`. Their architectural counterparts now use separate structure roots and feature IDs, preserving the natural landform pipeline.
 
 ## R16 redesign completed in source
 
