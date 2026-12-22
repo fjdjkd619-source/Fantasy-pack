@@ -18,4 +18,4 @@ for (num x=-4; x<=4; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,2,z,"minecra
 for (num y=3; y<=15; y=y+1) { block(0,y,0,"minecraft:amethyst_block",true); }
 for (num x=-3; x<=3; x=x+1) { block(x,16,0,"minecraft:copper_block",true); block(0,16,x,"minecraft:copper_block",true); }
 block(0,17,0,"minecraft:sea_lantern",true);
-for (num n=-14; n<=-10; n=n+1) { for (num w=-2; w<=2; w=w+1) { block(w,1,n,"minecraft:sandstone_bricks",true); block(w,1,-n,"minecraft:sandstone_bricks",true); block(n,1,w,"minecraft:sandstone_bricks",true); block(-n,1,w,"minecraft:sandstone_bricks",true); } }
+for (num n=-14; n<=-10; n=n+1) { for (num w=-2; w<=2; w=w+1) { block(w,1,n,"minecraft:cut_sandstone",true); block(w,1,-n,"minecraft:cut_sandstone",true); block(n,1,w,"minecraft:cut_sandstone",true); block(-n,1,w,"minecraft:cut_sandstone",true); } }
