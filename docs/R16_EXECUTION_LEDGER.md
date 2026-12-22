@@ -60,7 +60,7 @@ This ledger tracks source/config work on the R16 Fantasy pack. It is not a runti
 ## Current inventory snapshot
 
 - Architectural targets: 150.
-- Manifest states: 139 `redesigned-source`, 9 `source-reviewed`, 2 `existing-candidate`.
+- Manifest states: 138 `redesigned-source`, 12 `source-reviewed`, 0 `existing-candidate`.
 - Natural/decorative exclusions: 14.
 - Biome scope: 30 ordinary + 30 rare/fantasy profiles.
 - Static 60-biome audit: 60/60 found, zero errors, zero warnings.
