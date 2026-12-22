@@ -6,6 +6,12 @@ extends:
   - DESERT
 color: $biomes/colors.yml:DESERT_RIVER
 
+features:
+  structures:
+    - FANTASY_RIVER_WEIRS
+    - FANTASY_ROPE_BRIDGES
+    - FANTASY_FISHING_BLINDS
+
 attributes:
   minecraft:visual/fog_color: '#b9a17d'
   terra:biome/water_color: '#8aa6a5'
