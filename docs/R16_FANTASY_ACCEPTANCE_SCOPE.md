@@ -1,0 +1,99 @@
+# Fantasy R16 — Content Scope and Acceptance Contract
+
+Status: active implementation contract  
+Branch: `r16/fantasy-content-completion`  
+Repository: `fjdjkd619-source/Fantasy-pack`
+
+## Product goal
+
+Deliver a coherent medieval-fantasy Terra config pack, not a catalog of IDs. The visual language must be consistent across terrain, vegetation, settlements, ruins, landmarks, caves, and coastlines. Existing content is source material to be redesigned; its current presence does not mean it meets R16.
+
+## Required content
+
+### 60 biomes
+
+- **30 grounded regional biomes:** retain believable ecological logic but re-theme them for the fantasy setting. Each needs a distinct regional identity, terrain and surface palette, soil/stone layering where supported, vegetation/trees, water behavior where supported, feature groups, structure compatibility, density/rarity intent, and transition logic inherited from existing supported distribution mechanisms.
+- **30 rare/fantasy biomes:** stronger visual identities such as volcanic glass ranges, luminous fungal caverns, ancient root hollows, sky meadows, drowned sanctuaries, and other already catalogued R16 concepts. Each needs a distinct terrain palette, ecological feature set, atmosphere colors, and matching structures.
+- A biome is not accepted because a YAML file exists or because it has a temperature/color value. The profile, inheritance, palettes, feature chains, distribution, and thematic coherence must be audited together.
+
+The existing Iteration 13 ordinary-biome passport set is the source inventory for the first 30 grounded profiles. The existing rare-biome catalog and cave profiles are the source inventory for the 30 fantasy profiles. These are candidate inventories, not accepted content.
+
+### 150 structures
+
+Every accepted structure must be a distinct design, not a renamed copy or a small parameter variation. The design brief and implementation must establish:
+
+- purpose, cultural/architectural influence, and regional context;
+- recognizable footprint and silhouette;
+- coherent layout, circulation, entrances, stairs, and vertical access;
+- facade, roofline, supports, openings, and structural logic;
+- interior rooms and functional spaces where the building type calls for them;
+- material palette and block-state validity against the target pack's known block vocabulary;
+- terrain integration and sensible placement constraints;
+- bounded generation work appropriate to the target server budget.
+
+Small natural props (single boulders, flower patches, ordinary trees) do not count toward the 150 architectural/adventure structures. Large natural landmarks may count only when they have a distinct authored design and meaningful world role.
+
+The repository currently contains 160 files under `structures/fantasy/` and 160 matching feature YAML files. This is only an inventory. It is not evidence that 150 of them meet the structural brief. Audit and redesign them; do not pad the count with trivial variants.
+
+## Required redesign of inherited content
+
+The fantasy identity must not be limited to the `fantasy/` directories. Rework the base world so that:
+
+- ordinary forests, plains, mountains, deserts, coasts, rivers, and caves use a deliberate fantasy material and vegetation language;
+- ordinary vanilla decoration does not overwhelm authored settlements, ruins, or landmarks;
+- existing vanilla structures/features that break the setting are removed or replaced only where the current Terra config mechanisms clearly support it;
+- biome transitions remain coherent and do not produce abrupt palette or vegetation clashes;
+- each region's feature groups are curated rather than receiving the same generic fantasy structure list everywhere;
+- base structures are redesigned to match the setting, not simply relabeled.
+
+## Explicitly out of scope for config-only work
+
+Do not implement or claim:
+- super-weather, dynamic regional weather fronts, or a simulated climate engine;
+- time-driven seasons or retroactive seasonal changes;
+- persistent quests, discovery state, or progression;
+- global cross-feature structure reservation/coordination;
+- guaranteed atomic cross-chunk placement;
+- arbitrary BlockEntity persistence or interactive container behavior;
+- new block textures, models, or custom blocks without a separately built and validated Bedrock resource pack;
+- changes to Terra, PNX core, or the PNX-Terra adapter.
+
+Static temperature, precipitation flags, fog/sky/water/grass/foliage colors, and biome-local feature selection remain valid where their exact keys are already present in repository source. These are static configuration attributes, not dynamic simulation.
+
+## Evidence and acceptance states
+
+Use these states independently for each item:
+
+- `candidate`: existing source file or proposed design.
+- `authored`: design and implementation are present.
+- `static-verified`: YAML/reference/TerraScript source checks pass.
+- `runtime-verified`: the target Terra runtime loads and generates it successfully.
+- `visually-accepted`: the generated result matches the design brief.
+- `accepted`: all applicable checks above are evidenced; any runtime-only property is tested on the target stack.
+
+Never infer runtime or visual acceptance from source-level counts. Keep accepted counters at zero until evidence is recorded.
+
+## Performance constraints
+
+Target deployment baseline: Ryzen 7 5700X host, 2 allocated CPU cores, 4 GB RAM, 15 GB storage. Prefer bounded loops, finite terrain searches, conservative structure footprints, low-frequency placement for large structures, and no repeated expensive sampler or block-read work within the same voxel when a safe local cache is possible. Static operation counts are not benchmark results. Do not trade correctness for blind source-level micro-optimizations.
+
+## Implementation order
+
+1. Establish exact candidate inventories and audit rules for the 30+30 biome set and 150 structures.
+2. Re-theme the base biome families and their vegetation/palettes; curate feature groups by region.
+3. Redesign and statically verify the 150 structures in coherent architectural tranches.
+4. Rebuild structure/biome links and distribution so each region receives appropriate content.
+5. Run all static audits, then report runtime/visual tasks that require the user's target server.
+
+## Current baseline (from repository inventory)
+
+- `structures/fantasy/`: 160 TerraScript files.
+- `features/fantasy/`: 160 feature YAML files.
+- Non-abstract biome YAML profiles: 283.
+- Previously documented ordinary-biome candidates: 30.
+- Previously catalogued rare/fantasy biome candidates: 30.
+- Accepted structures: 0/150.
+- Accepted biomes: 0/60.
+- Terra runtime and visual acceptance: not established.
+
+These are inventory counts only. The next implementation tranche must improve actual content quality, not merely increase counts.
