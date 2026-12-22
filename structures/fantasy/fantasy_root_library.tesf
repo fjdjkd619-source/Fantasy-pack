@@ -21,7 +21,7 @@ for (num z=-13; z<=13; z=z+1) { block(-14,8,z,"minecraft:mossy_stone_brick_wall"
 for (num z=-2; z<=2; z=z+1) { for (num x=-14; x<=14; x=x+1) { block(x,8,z,"minecraft:spruce_planks",true); } }
 // Central root column and canopy.
 for (num y=2; y<=18; y=y+1) { block(0,y,0,"minecraft:oak_log",true); block(-1,y,0,"minecraft:oak_log",true); block(1,y,0,"minecraft:oak_log",true); }
-for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if (((x*x+z*z))<=25) { block(x,18,z,"minecraft:oak_leaves",true); } } }
+for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if ((((x*x+z*z)))<=25) { block(x,18,z,"minecraft:oak_leaves",true); } } }
 // Side archive vaults and entry vestibule.
 for (num sx=-1; sx<=1; sx=sx+2) {
   for (num x=0; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { block(sx*(9+x),1,z,"minecraft:deepslate_bricks",true); } }
