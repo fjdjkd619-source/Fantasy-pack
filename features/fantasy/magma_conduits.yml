@@ -2,7 +2,7 @@ id: FANTASY_MAGMA_CONDUITS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 736
+  width: 1408
   padding: 128
   salt: 48414
 locator:
