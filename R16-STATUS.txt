@@ -285,3 +285,10 @@ FINAL SOURCE-COMPLETION RECONCILIATION — 2026-12-22
 - BlockEntity audit: 19 strict reviewed roots checked, zero risky/uninitialized BlockEntity-like IDs. The full inventory found no remaining such IDs after the four legacy decorative placements were replaced.
 - Static CI now runs YAML/TerraScript validation, the 60-biome scope audit, the procedural structure audit, and the BlockEntity dependency audit. Latest branch CI must remain green after this reconciliation.
 - Important boundary: source/config completion is not runtime or visual acceptance. Accepted structures remain 0/150 and accepted biomes 0/60 until the user's target Terra/PNX server generation and visual checks are performed.
+
+ITERATION 21 — CONFIG-PACK REGISTRY ID COMPATIBILITY
+- Investigated the PNX-Terra runtime error `Can't find terra config pack overworld` against the supplied Terra 1.0.0 JAR.
+- Decompiled the Terra 1.0.0 `ConfigPackImpl` and `RegistryKey` classes. The pack loader constructs its registry key directly from `pack.yml:id`; `RegistryKey.equals` compares namespace and ID with case-sensitive `String.equals`. No case normalization occurs in this path.
+- The ConfigPack declared `id: OVERWORLD`, while the PNX-Terra runtime lookup in the supplied log requests `overworld`. This is a confirmed case-sensitive identifier mismatch, independent of TerraScript parsing and block mapping errors.
+- Corrected only `pack.yml:id` to lowercase `overworld`. The physical folder name and all biome/structure content were left unchanged.
+- This fixes the proven registry-key mismatch at source level. The target PNX server must still confirm that the pack registers and the world attaches; no runtime claim is made.
