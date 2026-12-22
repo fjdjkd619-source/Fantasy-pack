@@ -139,3 +139,9 @@ R16 biome placement tranche 1:
 - Removed generic structure bundles and floating-island landforms from these ordinary profiles; inserted only existing region-matched feature IDs.
 - Dynamic seasons/weather/climate and other unsupported runtime work explicitly excluded from implementation scope.
 - Source authored; YAML static validation and target Terra generation still pending. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — content implementation:
+- Ordinary-biome structure placement curated across the 30-profile passport set; river profiles received explicit river-specific structure lists.
+- Ten source structure redesigns are now documented: bell tower, alpine chapel, amphitheatre, abandoned mine, aqueduct, abyssal spire, drowned colonnade, stone circle, anchor graveyard, crystal garden.
+- Decorative/natural props are excluded from the 150 architectural count.
+- No TerraScript compiler, target PNX runtime, or visual test evidence is available in this repository session; authored != accepted. Accepted structures 0/150; accepted biomes 0/60.
