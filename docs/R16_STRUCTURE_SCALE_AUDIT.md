@@ -172,7 +172,7 @@ All nine scripts passed delimiter-balance checks and a scan for common container
 - `fantasy_sunken_astrolabe.tesf`: rebuilt as a submerged observatory with terraces, star-map rings, central tower and four observation piers.
 - `fantasy_prism_engine.tesf`: rebuilt as a crystal-engine sanctuary with four pylons, cross galleries and central prism tower.
 
-All five scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Feature spacing was increased to 1408 blocks for these larger footprints. Static source checks only; runtime/visual acceptance pending. Total identified source redesigns: 51; accepted toward 150 remains 0 pending full acceptance evidence.
+All five scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Feature spacing was increased to 1408 blocks for these larger footprints. Static source checks only; runtime/visual acceptance pending. Total identified source redesigns: 55; accepted toward 150 remains 0 pending full acceptance evidence.
 
 
 ## Eighth structure redesign tranche
@@ -180,3 +180,13 @@ All five scripts passed delimiter-balance checks and a scan for common BlockEnti
 - `fantasy_frost_seal.tesf`: rebuilt from a small seal marker into a 29×29 ice sanctuary with perimeter precinct, processional cross, central seal dais, four obelisks and northern shrine. The feature was moved from the natural-landform group into architectural structures and its spacing raised to 1408 blocks.
 
 The script passed delimiter-balance and common BlockEntity-ID scans. It remains source-authored, not TerraScript-compiled or runtime/visually accepted. The 10 non-architectural assets are now tracked separately as natural/decorative features; the remaining 150-file pool is the architectural/adventure target pending individual audit.
+
+
+## Ninth structure redesign tranche
+
+- `fantasy_fairy_ring.tesf`: converted the small ring feature into a 31×31 fairy-grove sanctuary with standing-stone ring, cardinal pylons, central shrine and canopy landmark.
+- `fantasy_spore_garden.tesf`: converted the small fungal patch into a 31×31 glasshouse conservatory with side growing halls and central fungal spire.
+- `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
+- `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
+
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 55. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
