@@ -974,11 +974,11 @@ for (num x = 20; x <= 24; x = x + 1) { for (num y = 1; y <= 1; y = y + 1) { for 
 for (num x = 15; x <= 21; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = 27; z <= 29; z = z + 1) { block(x,y,z,"minecraft:quartz_block",true); } } }
 for (num x = 18; x <= 18; x = x + 1) { for (num y = 3; y <= 8; y = y + 1) { for (num z = 29; z <= 29; z = z + 1) { block(x,y,z,"minecraft:gold_block",true); } } }
 for (num x = 16; x <= 20; x = x + 1) { for (num y = 6; y <= 6; y = y + 1) { for (num z = 29; z <= 29; z = z + 1) { block(x,y,z,"minecraft:gold_block",true); } } }
-for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -20; z <= -20; z = z + 1) { block(x,y,z,"minecraft:furnace",true); } } }
+for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -20; z <= -20; z = z + 1) { block(x,y,z,"minecraft:polished_blackstone_bricks",true); } } }
 for (num x = 19; x <= 31; x = x + 1) { for (num y = 1; y <= 1; y = y + 1) { for (num z = -20; z <= -20; z = z + 1) { block(x,y,z,"minecraft:oak_fence",true); } } }
-for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -16; z <= -16; z = z + 1) { block(x,y,z,"minecraft:furnace",true); } } }
+for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -16; z <= -16; z = z + 1) { block(x,y,z,"minecraft:polished_blackstone_bricks",true); } } }
 for (num x = 19; x <= 31; x = x + 1) { for (num y = 1; y <= 1; y = y + 1) { for (num z = -16; z <= -16; z = z + 1) { block(x,y,z,"minecraft:oak_fence",true); } } }
-for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -12; z <= -12; z = z + 1) { block(x,y,z,"minecraft:furnace",true); } } }
+for (num x = -29; x <= -27; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { for (num z = -12; z <= -12; z = z + 1) { block(x,y,z,"minecraft:polished_blackstone_bricks",true); } } }
 for (num x = 19; x <= 31; x = x + 1) { for (num y = 1; y <= 1; y = y + 1) { for (num z = -12; z <= -12; z = z + 1) { block(x,y,z,"minecraft:oak_fence",true); } } }
 for (num x = -4; x <= -4; x = x + 1) { for (num y = 0; y <= 2; y = y + 1) { for (num z = -1; z <= -1; z = z + 1) { block(x,y,z,"minecraft:stone_bricks",true); } } }
 for (num x = -4; x <= -4; x = x + 1) { for (num y = 0; y <= 2; y = y + 1) { for (num z = 0; z <= 0; z = z + 1) { block(x,y,z,"minecraft:stone_bricks",true); } } }
