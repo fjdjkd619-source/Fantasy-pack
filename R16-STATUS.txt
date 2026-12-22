@@ -236,3 +236,8 @@ R16 continuation — eighteenth structure tranche:
 - Rebuilt oath hall, homestead, tide chart house, ashen sky observatory, wraithbone ossuary, caravanserai, aspen moot hall, high-pass monastery, ruined watchtower and echo labyrinth.
 - Ten scripts passed delimiter-balance checks; feature spacing set to 1408.
 - Total structure roots 164: 122 redesigned architectural sources, 14 natural/decorative landforms excluded, 28 existing architectural candidates awaiting audit. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — large existing structure review:
+- Source-reviewed 9 large existing structures: water bridge, village, ancient sanctuary, ancient city, castle keep and four underground complexes.
+- All nine passed delimiter-balance checks; no runtime/visual acceptance claimed.
+- Inventory: 164 structure roots; 122 redesigned, 9 source-reviewed, 14 natural/decorative landforms excluded, 19 existing candidates awaiting individual audit. Accepted structures 0/150; accepted biomes 0/60.
