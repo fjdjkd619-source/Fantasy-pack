@@ -355,4 +355,4 @@ These 13 are `redesigned-source`, not runtime-accepted. Static syntax and refere
 - Dragon Roost: replaced the fixed 51-step vertical scan with a computed-height loop while retaining the original upper cap and horizontal sampling logic.
 - Added an automated source audit for both changes and integrated it into static CI.
 
-The 150-target manifest now reconciles to 139 `redesigned-source`, 9 `source-reviewed`, and 2 procedural candidates under final source review. The 60-biome source audit resolves 30 ordinary and 30 rare/fantasy profiles with zero static errors and zero warnings. These are source/static states only; accepted counters remain 0/150 structures and 0/60 biomes.
+The 150-target manifest now reconciles to 138 `redesigned-source`, 12 `source-reviewed`, and 0 remaining candidates. The 60-biome source audit resolves 30 ordinary and 30 rare/fantasy profiles with zero static errors and zero warnings. These are source/static states only; accepted counters remain 0/150 structures and 0/60 biomes.
