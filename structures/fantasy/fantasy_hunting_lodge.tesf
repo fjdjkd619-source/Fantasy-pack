@@ -2582,3 +2582,6 @@ block(-4, 1, 10, "minecraft:air");
 block(-4, 2, 10, "minecraft:air");
 block(4, 1, 10, "minecraft:air");
 block(4, 2, 10, "minecraft:air");
+
+// Authored circulation openings: two-block clear doorways.
+
