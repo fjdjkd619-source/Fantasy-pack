@@ -276,3 +276,12 @@ ITERATION 20 — PROCEDURAL STRUCTURE SEMANTICS AND WRITE AUDIT
 - Dragon Roost's vertical fill loop now stops at its computed terrain height (with the original upper cap retained), avoiding empty vertical iterations above the surface. The 125×125 horizontal candidate grid and sampler behavior remain unchanged.
 - Added tools/audit_r16_procedural_structures.py and wired it into static CI. This checks exact unique-coordinate placement for Dark Citadel and the bounded-height pattern for Dragon Roost.
 - No TerraScript compiler, target Terra/PNX runtime, generated-world inspection, or generation benchmark was run. Both remain source/static reviewed only; runtime/visual acceptance remains pending.
+
+
+FINAL SOURCE-COMPLETION RECONCILIATION — 2026-12-22
+- Architectural structure inventory: 150/150 source-prepared; manifest states 138 redesigned-source + 12 source-reviewed + 0 remaining candidates. Fourteen natural/decorative roots remain explicitly excluded from the architectural count.
+- Biome inventory: 60/60 source-configured (30 ordinary + 30 rare/fantasy). Integrated scope audit: 60 found, 60 unique full profile signatures, 60 unique effective structure sets, zero errors, zero warnings.
+- Procedural audit: Dark Citadel final map normalized to 132,935 unique placements with zero duplicate writes; Dragon Roost computed-height loop audit passed.
+- BlockEntity audit: 19 strict reviewed roots checked, zero risky/uninitialized BlockEntity-like IDs. The full inventory found no remaining such IDs after the four legacy decorative placements were replaced.
+- Static CI now runs YAML/TerraScript validation, the 60-biome scope audit, the procedural structure audit, and the BlockEntity dependency audit. Latest branch CI must remain green after this reconciliation.
+- Important boundary: source/config completion is not runtime or visual acceptance. Accepted structures remain 0/150 and accepted biomes 0/60 until the user's target Terra/PNX server generation and visual checks are performed.
