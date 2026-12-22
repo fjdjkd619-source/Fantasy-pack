@@ -3736,3 +3736,9 @@ block(4, 1, 9, "minecraft:cobblestone_wall");
 block(4, 2, 9, "minecraft:cobblestone_wall");
 block(6, 1, 9, "minecraft:cobblestone_wall");
 block(6, 2, 9, "minecraft:cobblestone_wall");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, -8, "minecraft:air");
+block(0, 2, -8, "minecraft:air");
+block(0, 1, -10, "minecraft:air");
+block(0, 2, -10, "minecraft:air");
