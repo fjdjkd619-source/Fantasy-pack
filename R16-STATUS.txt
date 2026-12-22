@@ -250,3 +250,5 @@ R16 continuation — remaining structure candidate audit (2026-12-22):
 - Reconciled the current manifest snapshot: 164 TESF roots = 126 redesigned-source + 9 source-reviewed + 14 natural/decorative exclusions + 15 existing candidates. Runtime/visual accepted remains 0/150.
 - Added `docs/R16_REMAINING_STRUCTURE_CANDIDATE_AUDIT_2026-12-22.md`. This is source-shape triage only; no TerraScript compilation or target runtime test was performed.
 - The previous status tail (122 redesigned / 19 candidates) was behind the manifest and is superseded by this inventory snapshot.
+
+- Follow-up loop-volume audit: Dark Citadel contains 328 nested-loop statements (234,334 candidate coordinate iterations; bounds X -37..37, Y -12..52, Z -50..53). Dragon Roost contains 186 nested-loop statements (801,870 candidate iterations; bounds X/Z -62..62, Y -4..46), including one 125×51×125 candidate grid filtered by a radial condition. These are static upper-bound estimates, not measured writes or runtime timings; both remain performance-risk candidates pending target TerraScript/runtime verification.
