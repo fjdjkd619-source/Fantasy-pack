@@ -95,7 +95,7 @@ All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explic
 - `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
 - `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
 
-The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 45. Runtime and visual acceptance remain pending.
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 50. Runtime and visual acceptance remain pending.
 
 
 ## Further R16 structural rebuilds
@@ -162,3 +162,14 @@ These four scripts passed delimiter-balance checks and contain no obvious contai
 - `fantasy_polar_survey_camp.tesf`: expanded into a polar research station with main lodge, instrument cabin, stores, observation tower and shelters.
 
 All nine scripts passed delimiter-balance checks and a scan for common container/sign/furnace/campfire BlockEntity IDs. Distributor widths were raised to 1408. These checks do not prove TerraScript compilation or target runtime correctness. Total identified source redesigns: 45; accepted toward 150 remains 0 pending full acceptance evidence.
+
+
+## Seventh structure redesign tranche
+
+- `fantasy_wrecked_galley.tesf`: rebuilt as a large wrecked ship with tapered hull, cargo hold, stern cabin, broken masts and debris field.
+- `fantasy_submerged_lock.tesf`: rebuilt as a canal-lock complex with a broad lock chamber, twin gate towers, sluice gates and service gallery.
+- `fantasy_pearl_vault.tesf`: rebuilt as an underwater sanctuary with outer court, four galleries, central vault and luminous pillars.
+- `fantasy_sunken_astrolabe.tesf`: rebuilt as a submerged observatory with terraces, star-map rings, central tower and four observation piers.
+- `fantasy_prism_engine.tesf`: rebuilt as a crystal-engine sanctuary with four pylons, cross galleries and central prism tower.
+
+All five scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Feature spacing was increased to 1408 blocks for these larger footprints. Static source checks only; runtime/visual acceptance pending. Total identified source redesigns: 50; accepted toward 150 remains 0 pending full acceptance evidence.
