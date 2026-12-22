@@ -11,7 +11,7 @@ for (num x=-2; x<=2; x=x+1) { for (num y=2; y<=5; y=y+1) { block(x,y,6,"minecraf
 for (num x=-8; x<=8; x=x+1) { block(x,9,-7,"minecraft:stone_bricks",true); block(x,9,7,"minecraft:stone_bricks",true); }
 // Twin kiln chambers and chimneys.
 for (num sx=-1; sx<=1; sx=sx+2) {
-  for (num x=0; x<=4; x=x+1) { for (num z=0; z<=4; z=z+1) { block(sx*(2+x),1,sz*0+z-2,"minecraft:bricks",true); } }
+  for (num x=0; x<=4; x=x+1) { for (num z=0; z<=4; z=z+1) { block(sx*(2+x),1,z-2,"minecraft:bricks",true); } }
   for (num y=2; y<=8; y=y+1) {
     for (num x=0; x<=4; x=x+1) { block(sx*(2+x),y,-4,"minecraft:bricks",true); block(sx*(2+x),y,2,"minecraft:bricks",true); }
     for (num z=-3; z<=1; z=z+1) { block(sx*2,y,z,"minecraft:bricks",true); block(sx*6,y,z,"minecraft:bricks",true); }
