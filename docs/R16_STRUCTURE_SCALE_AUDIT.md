@@ -110,3 +110,17 @@ The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; th
 - `fantasy_cacao_dryer.tesf`: replaced a small drying platform with a cacao estate containing drying hall, fermentation court, storage barn, workers' quarters and planted rows.
 
 Static delimiter checks passed for these eight source files. This is not a TerraScript compile, block-registry check, runtime generation test or visual acceptance. Total identified source redesigns: 25; accepted toward 150: 0 pending full audit and runtime evidence.
+
+
+## Rare-biome architecture and landform curation
+
+Curated eleven rare/fantasy profiles that previously reused broad generic castle/village/city lists:
+
+- `ANCIENT_HIGHLANDS` and `ANCIENT_HIGHLANDS_MEDITERRANEAN`: ancient cities/oath halls/aqueducts/highland monasteries, with a Mediterranean estate variant.
+- `CRYSTAL_HIGHLANDS` and `CRYSTAL_HIGHLANDS_MEDITERRANEAN`: crystal choirs, prism engines, astral gates, star domes and sanctuary architecture.
+- `ENCHANTED_GROVE` and `ENCHANTED_GROVE_SUBTROPICAL`: fairy-ring landform, root libraries, witch huts, tree forts, spore gardens, orchid cloisters and apothecary/boardwalk architecture.
+- `FANTASY_CANYONLANDS` and `MESQUITE_RIFTS`: cliff dwellings, canyon stations, sandstone mazes, caravanserais, sand oracles and rift outposts.
+- `FANTASY_WHISPERING_PLAINS` and `FANTASY_WHISPERING_VALLEYS`: grain markets, raised granaries, harvest fairs, rune libraries, hanging gardens and valley bridges.
+- `TIDAL_GROTTO_CLIFFS`: tidal clocks, tide temples, beacons, chart houses and cliff/rope access structures.
+
+Removed floating-island landforms from the canyonlands, mesquite rifts, whispering plains/valleys and tidal grotto cliffs. They remain reserved for a smaller set of rare highland/crystal/enchanted/sky regions. All newly assigned fantasy feature IDs were checked against existing feature YAML filenames; no missing feature-config paths were found in the audited profiles. This remains source-level verification only.
