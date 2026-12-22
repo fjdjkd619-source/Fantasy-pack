@@ -145,3 +145,9 @@ R16 continuation — content implementation:
 - Ten source structure redesigns are now documented: bell tower, alpine chapel, amphitheatre, abandoned mine, aqueduct, abyssal spire, drowned colonnade, stone circle, anchor graveyard, crystal garden.
 - Decorative/natural props are excluded from the 150 architectural count.
 - No TerraScript compiler, target PNX runtime, or visual test evidence is available in this repository session; authored != accepted. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — second structure tranche:
+- Rebuilt tide temple, sand oracle, fishing blind, river weir, salt pan, beached cutter and pearl diver camp as larger functional complexes/landmarks.
+- Avoided unverified BlockEntity dependencies in the new fishery/harbour structures.
+- All 30 ordinary biome passport profiles now have explicit regional structure placement; four river profiles use river-specific sets.
+- 17 source redesigns are documented; none has runtime/visual acceptance yet. Accepted structures 0/150; accepted biomes 0/60.
