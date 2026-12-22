@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 69
+- Redesigned source roots: 78
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 81
+- Existing candidates awaiting individual audit: 72
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -72,7 +72,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_echo_labyrinth` | 55305 | existing-candidate |
 | `fantasy_elder_tree` | 657 | decorative-landform |
 | `fantasy_fairy_ring` | 1893 | redesigned-source |
-| `fantasy_falcon_roost` | 6715 | existing-candidate |
+| `fantasy_falcon_roost` | 1329 | redesigned-source |
 | `fantasy_fishing_blind` | 2983 | redesigned-source |
 | `fantasy_floating_island_giant` | 1417 | decorative-landform |
 | `fantasy_floating_island_small` | 811 | decorative-landform |
@@ -81,7 +81,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_fossil_gallery` | 2196 | redesigned-source |
 | `fantasy_frost_seal` | 2299 | redesigned-source |
 | `fantasy_frost_throne` | 2703 | redesigned-source |
-| `fantasy_fur_trader` | 7161 | existing-candidate |
+| `fantasy_fur_trader` | 1465 | redesigned-source |
 | `fantasy_gatehouse` | 21209 | existing-candidate |
 | `fantasy_glacial_chimney` | 7755 | existing-candidate |
 | `fantasy_glacier_rift` | 13911 | existing-candidate |
@@ -107,7 +107,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_mangrove_boardwalk` | 2517 | redesigned-source |
 | `fantasy_mirage_pool` | 3989 | decorative-landform |
 | `fantasy_moon_pavilion` | 12230 | existing-candidate |
-| `fantasy_mosaic_bath` | 7176 | existing-candidate |
+| `fantasy_mosaic_bath` | 1343 | redesigned-source |
 | `fantasy_moss_cistern` | 1992 | redesigned-source |
 | `fantasy_mountain_viaduct` | 9412 | existing-candidate |
 | `fantasy_net_loft` | 7892 | existing-candidate |
@@ -125,14 +125,14 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_prism_engine` | 2065 | redesigned-source |
 | `fantasy_quarry_crane` | 1621 | redesigned-source |
 | `fantasy_rain_court` | 2268 | redesigned-source |
-| `fantasy_raised_granary` | 7367 | existing-candidate |
+| `fantasy_raised_granary` | 1407 | redesigned-source |
 | `fantasy_ranger_outpost` | 1391 | redesigned-source |
 | `fantasy_reed_weaver` | 2275 | redesigned-source |
 | `fantasy_resin_distillery` | 2425 | redesigned-source |
 | `fantasy_resin_workshop` | 1906 | redesigned-source |
 | `fantasy_river_weir` | 2372 | redesigned-source |
 | `fantasy_root_library` | 2596 | redesigned-source |
-| `fantasy_rope_bridge` | 7250 | existing-candidate |
+| `fantasy_rope_bridge` | 1336 | redesigned-source |
 | `fantasy_ruined_watchtower` | 47631 | existing-candidate |
 | `fantasy_rune_library` | 242974 | existing-candidate |
 | `fantasy_salt_blossom_field` | 4481 | decorative-landform |
@@ -142,7 +142,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_sawmill` | 11339 | existing-candidate |
 | `fantasy_sea_organ` | 1101 | redesigned-source |
 | `fantasy_silk_prison` | 2179 | redesigned-source |
-| `fantasy_sky_burial` | 7680 | existing-candidate |
+| `fantasy_sky_burial` | 1473 | redesigned-source |
 | `fantasy_smokehouse` | 8674 | existing-candidate |
 | `fantasy_snow_labyrinth` | 14123 | existing-candidate |
 | `fantasy_snow_shelter` | 1564 | redesigned-source |
@@ -154,7 +154,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_stepped_ziggurat` | 21997 | existing-candidate |
 | `fantasy_stone_circle` | 2138 | redesigned-source |
 | `fantasy_submerged_lock` | 2341 | redesigned-source |
-| `fantasy_sun_tomb` | 7334 | existing-candidate |
+| `fantasy_sun_tomb` | 1390 | redesigned-source |
 | `fantasy_sundial_plaza` | 1869 | redesigned-source |
 | `fantasy_sunken_astrolabe` | 2230 | redesigned-source |
 | `fantasy_sunken_forum` | 9736 | existing-candidate |
@@ -166,7 +166,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_tide_chart_house` | 25163 | existing-candidate |
 | `fantasy_tide_temple` | 2878 | redesigned-source |
 | `fantasy_timber_stockade` | 6922 | existing-candidate |
-| `fantasy_toll_barrier` | 7813 | existing-candidate |
+| `fantasy_toll_barrier` | 1552 | redesigned-source |
 | `fantasy_tree_fort` | 13057 | existing-candidate |
 | `fantasy_underground_catacombs` | 184296 | existing-candidate |
 | `fantasy_underground_crypt` | 186570 | existing-candidate |
@@ -177,7 +177,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_whale_skeleton` | 2626 | decorative-landform |
 | `fantasy_wind_harp` | 1781 | redesigned-source |
 | `fantasy_windmill` | 11684 | existing-candidate |
-| `fantasy_winter_arena` | 7368 | existing-candidate |
+| `fantasy_winter_arena` | 1537 | redesigned-source |
 | `fantasy_witch_hut` | 8134 | existing-candidate |
 | `fantasy_woodland_school` | 15200 | existing-candidate |
 | `fantasy_wraithbone_ossuary` | 28854 | existing-candidate |
