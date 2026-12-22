@@ -268,3 +268,11 @@ ITERATION 19 — ARCHITECTURAL REDESIGN OF 13 REMAINING COMPACT STRUCTURES
 - This tranche is source-authoring progress only. The two remaining procedural candidates (dark citadel and dragon roost) still require TerraScript semantic/performance audit. TerraScript compilation, target-version block-registry validation, Terra/PNX runtime generation, chunk-boundary behavior, and visual acceptance have not been performed. Accepted structures remain 0/150; accepted biomes remain 0/60.
 
 - Follow-up circulation pass: added two-block doorway openings to the new building shells and a central gate opening to the timber stockade. The 13-root tranche now contains 34,669 literal block calls. Static syntax/reference checks are rerunning against the current branch; runtime and visual acceptance remain pending.
+
+
+ITERATION 20 — PROCEDURAL STRUCTURE SEMANTICS AND WRITE AUDIT
+- Dark Citadel's 328 constant placement cuboids were normalized into 810 non-overlapping cuboids/direct placements. A deterministic replay of the original source established 234,334 attempted writes but only 132,935 final coordinates; 101,399 writes were overwritten (43.27%). The normalized source writes those 132,935 final coordinates exactly once across 14 materials.
+- The rewrite preserves the final voxel map. TerraScript's fifth block() argument is replace=true; physics is a separate sixth optional argument and remains at its default false. See the official TerraScript function reference linked in docs/R16_PROCEDURAL_STRUCTURE_AUDIT_2026-12-22.md.
+- Dragon Roost's vertical fill loop now stops at its computed terrain height (with the original upper cap retained), avoiding empty vertical iterations above the surface. The 125×125 horizontal candidate grid and sampler behavior remain unchanged.
+- Added tools/audit_r16_procedural_structures.py and wired it into static CI. This checks exact unique-coordinate placement for Dark Citadel and the bounded-height pattern for Dragon Roost.
+- No TerraScript compiler, target Terra/PNX runtime, generated-world inspection, or generation benchmark was run. Both remain source/static reviewed only; runtime/visual acceptance remains pending.
