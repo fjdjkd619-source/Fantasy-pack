@@ -189,7 +189,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 78. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 87. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
 
 
 ## Tenth structure redesign tranche
@@ -225,3 +225,18 @@ All fourteen scripts passed delimiter-balance checks and a scan for common Block
 - `fantasy_toll_barrier.tesf`: rebuilt as a monumental road gate with twin towers, toll hall and processional road.
 
 All nine scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks, and the raised granary feature was added using the repository's existing locator/distributor pattern. Runtime/visual acceptance remains pending.
+
+
+## Twelfth structure redesign tranche
+
+- `fantasy_net_loft.tesf`: rebuilt as a coastal loft compound with main hall, drying frames, storehouse and landing piers.
+- `fantasy_witch_hut.tesf`: rebuilt as a woodland hermitage with walled garden, central hall, twin towers and forest court.
+- `fantasy_burial_mound.tesf`: rebuilt as a megalithic earthwork with processional passage, central chamber and side crypts.
+- `fantasy_ice_boathouse.tesf`: rebuilt as a frozen harbour with main boathouse, slipway, warehouse and lookout.
+- `fantasy_abyss_checkpoint.tesf`: rebuilt as a submerged checkpoint sanctuary with twin towers, hall and beacon pylons.
+- `fantasy_basalt_causeway.tesf`: rebuilt as a long elevated causeway with repeated piers, parapets and gate towers.
+- `fantasy_ancient_rib_vault.tesf`: rebuilt as a subterranean rib-vault cathedral with side galleries and central memorial chamber.
+- `fantasy_harvest_fair.tesf`: rebuilt as a public fairground with market arcade, central stage and four pavilions.
+- `fantasy_mountain_viaduct.tesf`: rebuilt as an elevated mountain road with repeated piers, parapets, gate towers and approach ramps.
+
+All nine scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
