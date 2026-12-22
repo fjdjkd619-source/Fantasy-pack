@@ -29,7 +29,6 @@ slant:
 features:
   flora:
     - GRASS
-  landforms:
   structures:
     - FANTASY_COASTAL_BEACONS
     - FANTASY_TIDE_CHART_HOUSES
