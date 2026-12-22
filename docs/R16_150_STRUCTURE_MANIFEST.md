@@ -5,17 +5,17 @@ Branch: `r16/fantasy-content-completion`
 ## Inventory rules
 
 - Target: **150 architectural/adventure structures**.
-- Small natural/decorative props are tracked separately and do not count.
+- Natural/decorative landforms are tracked separately and do not count.
 - `redesigned-source` means the script was rebuilt at architectural scale; it is not runtime or visual acceptance.
 - `existing-candidate` means the existing script remains to be individually audited for footprint, silhouette, internal layout, material logic and regional fit.
 - No item is accepted until static checks and target-server/visual evidence are recorded.
 
 ## Current inventory
 
-- Total TESF roots: 160
-- Redesigned source roots: 100
-- Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 50
+- Total TESF roots: 164
+- Redesigned source roots: 104
+- Natural/decorative landforms excluded: 14
+- Existing candidates awaiting individual audit: 46
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -58,33 +58,36 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_castle_keep` | 175576 | existing-candidate |
 | `fantasy_charcoal_depot` | 2189 | redesigned-source |
 | `fantasy_charcoal_kiln` | 7073 | existing-candidate |
-| `fantasy_clam_bed` | 2600 | decorative-landform |
+| `fantasy_clam_bed` | 2600 | natural-landform |
 | `fantasy_cliff_dwelling` | 19992 | existing-candidate |
 | `fantasy_cliff_kiln` | 2376 | redesigned-source |
 | `fantasy_cliff_signal` | 1960 | redesigned-source |
 | `fantasy_coastal_beacon` | 18166 | existing-candidate |
+| `fantasy_crystal_cathedral` | 1187 | redesigned-source |
 | `fantasy_crystal_choir` | 1326 | redesigned-source |
-| `fantasy_crystal_cluster` | 46731 | existing-candidate |
+| `fantasy_crystal_cluster` | 46731 | natural-landform |
 | `fantasy_dark_citadel` | 56980 | existing-candidate |
 | `fantasy_dragon_roost` | 30983 | existing-candidate |
 | `fantasy_drowned_colonnade` | 2821 | redesigned-source |
 | `fantasy_drowned_greenhouse` | 1381 | redesigned-source |
 | `fantasy_echo_labyrinth` | 55305 | existing-candidate |
-| `fantasy_elder_tree` | 657 | decorative-landform |
+| `fantasy_elder_tree` | 657 | natural-landform |
 | `fantasy_fairy_ring` | 1893 | redesigned-source |
 | `fantasy_falcon_roost` | 1329 | redesigned-source |
 | `fantasy_fishing_blind` | 2983 | redesigned-source |
-| `fantasy_floating_island_giant` | 1417 | decorative-landform |
-| `fantasy_floating_island_small` | 811 | decorative-landform |
-| `fantasy_floating_island` | 1438 | decorative-landform |
+| `fantasy_floating_island_giant` | 1417 | natural-landform |
+| `fantasy_floating_island_small` | 811 | natural-landform |
+| `fantasy_floating_island` | 1438 | natural-landform |
 | `fantasy_forge` | 11123 | existing-candidate |
 | `fantasy_fossil_gallery` | 2196 | redesigned-source |
 | `fantasy_frost_seal` | 2299 | redesigned-source |
 | `fantasy_frost_throne` | 2703 | redesigned-source |
 | `fantasy_fur_trader` | 1465 | redesigned-source |
 | `fantasy_gatehouse` | 21209 | existing-candidate |
-| `fantasy_glacial_chimney` | 7755 | existing-candidate |
-| `fantasy_glacier_rift` | 13911 | existing-candidate |
+| `fantasy_glacial_chimney` | 7755 | natural-landform |
+| `fantasy_glacial_spire_sanctuary` | 1240 | redesigned-source |
+| `fantasy_glacier_rift_bridge` | 1032 | redesigned-source |
+| `fantasy_glacier_rift` | 13911 | natural-landform |
 | `fantasy_glasshouse` | 1246 | redesigned-source |
 | `fantasy_glasswind_wayhouse` | 19239 | existing-candidate |
 | `fantasy_grain_market` | 1391 | redesigned-source |
@@ -101,11 +104,12 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_ice_fang_ring` | 1090 | redesigned-source |
 | `fantasy_jaguar_court` | 17158 | existing-candidate |
 | `fantasy_jousting_field` | 5866 | existing-candidate |
-| `fantasy_lake` | 13756 | existing-candidate |
+| `fantasy_lake` | 13756 | natural-landform |
+| `fantasy_lakeside_sanctuary` | 1241 | redesigned-source |
 | `fantasy_leviathan_cage` | 8483 | existing-candidate |
 | `fantasy_magma_conduit` | 1844 | redesigned-source |
 | `fantasy_mangrove_boardwalk` | 2517 | redesigned-source |
-| `fantasy_mirage_pool` | 3989 | decorative-landform |
+| `fantasy_mirage_pool` | 3989 | natural-landform |
 | `fantasy_moon_pavilion` | 1463 | redesigned-source |
 | `fantasy_mosaic_bath` | 1343 | redesigned-source |
 | `fantasy_moss_cistern` | 1992 | redesigned-source |
@@ -135,7 +139,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_rope_bridge` | 1336 | redesigned-source |
 | `fantasy_ruined_watchtower` | 47631 | existing-candidate |
 | `fantasy_rune_library` | 242974 | existing-candidate |
-| `fantasy_salt_blossom_field` | 4481 | decorative-landform |
+| `fantasy_salt_blossom_field` | 4481 | natural-landform |
 | `fantasy_salt_pan` | 2331 | redesigned-source |
 | `fantasy_sand_oracle` | 3042 | redesigned-source |
 | `fantasy_sandstone_maze` | 15458 | existing-candidate |
@@ -162,7 +166,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_tar_extractor` | 2328 | redesigned-source |
 | `fantasy_termite_cathedral` | 1145 | redesigned-source |
 | `fantasy_tidal_clock` | 1723 | redesigned-source |
-| `fantasy_tidal_trap` | 2268 | decorative-landform |
+| `fantasy_tidal_trap` | 2268 | natural-landform |
 | `fantasy_tide_chart_house` | 25163 | existing-candidate |
 | `fantasy_tide_temple` | 2878 | redesigned-source |
 | `fantasy_timber_stockade` | 6922 | existing-candidate |
@@ -174,7 +178,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_vent_foundry` | 1655 | redesigned-source |
 | `fantasy_village` | 71093 | existing-candidate |
 | `fantasy_water_bridge` | 68955 | existing-candidate |
-| `fantasy_whale_skeleton` | 2626 | decorative-landform |
+| `fantasy_whale_skeleton` | 2626 | natural-landform |
 | `fantasy_wind_harp` | 1781 | redesigned-source |
 | `fantasy_windmill` | 1241 | redesigned-source |
 | `fantasy_winter_arena` | 1537 | redesigned-source |
@@ -182,7 +186,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_woodland_school` | 15200 | existing-candidate |
 | `fantasy_wraithbone_ossuary` | 28854 | existing-candidate |
 | `fantasy_wrecked_galley` | 2156 | redesigned-source |
-| `fantasy_wreckers_cove` | 4301 | decorative-landform |
+| `fantasy_wreckers_cove` | 4301 | natural-landform |
 
 ## Excluded natural/decorative assets
 
@@ -196,5 +200,9 @@ Branch: `r16/fantasy-content-completion`
 - `fantasy_mirage_pool`
 - `fantasy_wreckers_cove`
 - `fantasy_salt_blossom_field`
+- `fantasy_glacial_chimney`
+- `fantasy_lake`
+- `fantasy_glacier_rift`
+- `fantasy_crystal_cluster`
 
 This is a source inventory only. File size and source status do not prove generated geometry, chunk-boundary behavior or visual quality.
