@@ -10,21 +10,21 @@ The 13 compact structure roots previously classified as `existing-candidate` wer
 
 | Structure root | Literal block placements | Coordinate bounds (inclusive) |
 |---|---:|---|
-| `fantasy_apothecary_hall` | 2,481 | X -14..14; Y 0..9; Z -11..16 |
-| `fantasy_archery_range` | 1,935 | X -16..16; Y 0..10; Z -13..13 |
-| `fantasy_bamboo_dojo` | 2,297 | X -15..15; Y 0..10; Z -13..13 |
-| `fantasy_bandit_den` | 3,738 | X -16..16; Y -1..14; Z -14..14 |
-| `fantasy_basalt_furnace` | 2,753 | X -14..14; Y 0..19; Z -12..13 |
-| `fantasy_charcoal_kiln` | 1,905 | X -15..15; Y 0..7; Z -13..14 |
-| `fantasy_forge` | 2,608 | X -14..14; Y 0..20; Z -12..12 |
-| `fantasy_hunting_lodge` | 2,572 | X -15..15; Y 0..15; Z -13..13 |
-| `fantasy_hunting_pit` | 2,622 | X -15..15; Y 0..10; Z -14..14 |
-| `fantasy_jousting_field` | 2,590 | X -16..16; Y 0..12; Z -12..12 |
-| `fantasy_leviathan_cage` | 3,137 | X -15..15; Y 0..16; Z -15..15 |
-| `fantasy_peat_cutting` | 2,054 | X -16..16; Y 0..10; Z -13..13 |
-| `fantasy_timber_stockade` | 3,893 | X -16..16; Y 0..15; Z -15..15 |
+| `fantasy_apothecary_hall` | 2,487 | 2,481 | X -14..14; Y 0..9; Z -11..16 |
+| `fantasy_archery_range` | 1,937 | 1,935 | X -16..16; Y 0..10; Z -13..13 |
+| `fantasy_bamboo_dojo` | 2,301 | 2,297 | X -15..15; Y 0..10; Z -13..13 |
+| `fantasy_bandit_den` | 3,742 | 3,738 | X -16..16; Y -1..14; Z -14..14 |
+| `fantasy_basalt_furnace` | 2,755 | 2,753 | X -14..14; Y 0..19; Z -12..13 |
+| `fantasy_charcoal_kiln` | 1,907 | 1,905 | X -15..15; Y 0..7; Z -13..14 |
+| `fantasy_forge` | 2,614 | 2,608 | X -14..14; Y 0..20; Z -12..12 |
+| `fantasy_hunting_lodge` | 2,582 | 2,572 | X -15..15; Y 0..15; Z -13..13 |
+| `fantasy_hunting_pit` | 2,626 | 2,622 | X -15..15; Y 0..10; Z -14..14 |
+| `fantasy_jousting_field` | 2,598 | 2,590 | X -16..16; Y 0..12; Z -12..12 |
+| `fantasy_leviathan_cage` | 3,139 | 3,137 | X -15..15; Y 0..16; Z -15..15 |
+| `fantasy_peat_cutting` | 2,060 | 2,054 | X -16..16; Y 0..10; Z -13..13 |
+| `fantasy_timber_stockade` | 3,921 | 3,893 | X -16..16; Y 0..15; Z -15..15 |
 
-**Total:** 34,585 literal `block(...)` calls across 13 roots. Source sizes and status values are synchronized in `docs/R16_150_STRUCTURE_MANIFEST.md`.
+**Total:** 34,669 literal `block(...)` calls across 13 roots. Source sizes and status values are synchronized in `docs/R16_150_STRUCTURE_MANIFEST.md`.
 
 ## Design coverage
 
@@ -45,9 +45,9 @@ The 13 compact structure roots previously classified as `existing-candidate` wer
 ## Static authoring checks performed
 
 - All 13 roots were fetched after write and scanned for literal `block(x,y,z,...)` calls.
-- 34,585 calls were recognized with integer X/Y/Z arguments.
+- 34,669 calls were recognized with integer X/Y/Z arguments.
 - 82 unique literal block identifiers were present across the tranche.
-- The hunting lodge's entity-only `item_frame` placement was replaced with a block-based bookshelf display.
+- A follow-up circulation pass added two-block doorway openings to the authored building shells and a central gate opening to the timber stockade. The hunting lodge's entity-only `item_frame` placement was replaced with a block-based bookshelf display.
 - Existing structure root names and feature IDs were preserved.
 
 ## Limitations and open work
