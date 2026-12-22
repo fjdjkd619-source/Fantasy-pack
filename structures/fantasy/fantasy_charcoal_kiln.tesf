@@ -1907,3 +1907,6 @@ block(2, 0, 14, "minecraft:gravel");
 // Authored circulation openings: two-block clear doorways.
 block(0, 1, 2, "minecraft:air");
 block(0, 2, 2, "minecraft:air");
+
+// Authored circulation openings: two-block clear doorways.
+
