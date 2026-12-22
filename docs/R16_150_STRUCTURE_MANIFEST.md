@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 90
+- Redesigned source roots: 95
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 60
+- Existing candidates awaiting individual audit: 55
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -85,10 +85,10 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_gatehouse` | 21209 | existing-candidate |
 | `fantasy_glacial_chimney` | 7755 | existing-candidate |
 | `fantasy_glacier_rift` | 13911 | existing-candidate |
-| `fantasy_glasshouse` | 12111 | existing-candidate |
+| `fantasy_glasshouse` | 1246 | redesigned-source |
 | `fantasy_glasswind_wayhouse` | 19239 | existing-candidate |
 | `fantasy_grain_market` | 14297 | existing-candidate |
-| `fantasy_hanging_garden` | 10878 | existing-candidate |
+| `fantasy_hanging_garden` | 1169 | redesigned-source |
 | `fantasy_harvest_fair` | 1252 | redesigned-source |
 | `fantasy_hay_barn` | 14939 | existing-candidate |
 | `fantasy_hide_tannery` | 1454 | redesigned-source |
@@ -106,7 +106,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_magma_conduit` | 1844 | redesigned-source |
 | `fantasy_mangrove_boardwalk` | 2517 | redesigned-source |
 | `fantasy_mirage_pool` | 3989 | decorative-landform |
-| `fantasy_moon_pavilion` | 12230 | existing-candidate |
+| `fantasy_moon_pavilion` | 1463 | redesigned-source |
 | `fantasy_mosaic_bath` | 1343 | redesigned-source |
 | `fantasy_moss_cistern` | 1992 | redesigned-source |
 | `fantasy_mountain_viaduct` | 1292 | redesigned-source |
@@ -144,13 +144,13 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_silk_prison` | 2179 | redesigned-source |
 | `fantasy_sky_burial` | 1473 | redesigned-source |
 | `fantasy_smokehouse` | 8674 | existing-candidate |
-| `fantasy_snow_labyrinth` | 14123 | existing-candidate |
+| `fantasy_snow_labyrinth` | 1208 | redesigned-source |
 | `fantasy_snow_shelter` | 1564 | redesigned-source |
 | `fantasy_spore_bell` | 1381 | redesigned-source |
 | `fantasy_spore_garden` | 2024 | redesigned-source |
 | `fantasy_spore_terrace` | 1666 | redesigned-source |
 | `fantasy_spring_bathhouse` | 1359 | redesigned-source |
-| `fantasy_star_dome` | 13592 | existing-candidate |
+| `fantasy_star_dome` | 1331 | redesigned-source |
 | `fantasy_stepped_ziggurat` | 21997 | existing-candidate |
 | `fantasy_stone_circle` | 2138 | redesigned-source |
 | `fantasy_submerged_lock` | 2341 | redesigned-source |
