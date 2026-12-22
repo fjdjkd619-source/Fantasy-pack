@@ -20,7 +20,7 @@ for (num x=-10; x<=10; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,5,z,"minec
 for (num x=-3; x<=3; x=x+1) { for (num z=-2; z<=2; z=z+1) { block(x,6,z,"minecraft:air",true); } }
 // Cargo hold ribs and scattered cargo.
 for (num x=-9; x<=9; x=x+3) { for (num y=1; y<=4; y=y+1) { block(x,y,-4,"minecraft:oak_log",true); block(x,y,4,"minecraft:oak_log",true); } }
-for (num x=-8; x<=-5; x=x+1) { for (num z=-2; z<=2; z=z+1) { block(x,1,z,"minecraft:barrel",true); } }
+for (num x=-8; x<=-5; x=x+1) { for (num z=-2; z<=2; z=z+1) { block(x,1,z,"minecraft:oak_planks",true); } }
 // Stern cabin.
 for (num x=7; x<=12; x=x+1) { for (num z=-4; z<=4; z=z+1) { block(x,6,z,"minecraft:spruce_planks",true); } }
 for (num y=7; y<=10; y=y+1) {
