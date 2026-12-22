@@ -172,3 +172,8 @@ R16 continuation — fifth structure tranche:
 - Rebuilt root library, orchid cloister, mangrove boardwalk and rain court as substantial complexes.
 - Four new scripts passed delimiter checks and a scan for common BlockEntity block IDs.
 - Total identified source redesigns documented: 36. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
+
+R16 continuation — sixth structure tranche:
+- Rebuilt vent foundry, astral gate, resin workshop, moss cistern, tidal clock, broken drydock, resin distillery, silk prison and polar survey camp.
+- Nine scripts passed delimiter checks and a scan for common BlockEntity IDs; distributor widths set to 1408.
+- Total identified source redesigns documented: 45. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
