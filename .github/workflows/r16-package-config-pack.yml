@@ -16,7 +16,12 @@ jobs:
       - name: Checkout exact R16 source revision
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: r16/fantasy-content-completion
+      - name: Pin checkout to triggering commit
+        run: |
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Build clean Terra config-pack archive
         run: |
           python tools/package_r16_config_pack.py \
