@@ -36,6 +36,7 @@ features:
     - FANTASY_BEACHED_CUTTERS
     - FANTASY_PEARL_DIVER_CAMPS
     - FANTASY_ROPE_BRIDGES
+    - FANTASY_HARBOR_GUILDHALLS
 
 attributes:
   minecraft:visual/fog_color: '#78969a'
