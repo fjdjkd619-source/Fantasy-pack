@@ -95,4 +95,18 @@ All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explic
 - `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
 - `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
 
-The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 17. Runtime and visual acceptance remain pending.
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 25. Runtime and visual acceptance remain pending.
+
+
+## Further R16 structural rebuilds
+
+- `fantasy_fossil_gallery.tesf`: replaced a 7×5×5 token fossil display with a 33×33 subterranean archive, side galleries, excavation court and fossil bays.
+- `fantasy_olive_press.tesf`: replaced a 9×6×5 press prop with a 31×31 estate, enclosed press hall, crushing court, storage wing and grove terraces.
+- `fantasy_canyon_station.tesf`: replaced a 13×8×7 station prop with a 31×21 waystation containing travellers' hall, stable wing, gatehouse, watchtower and bridge approach.
+- `fantasy_cliff_signal.tesf`: replaced a narrow signal post with a fortified 23×23 hall and 32-block beacon tower.
+- `fantasy_wind_harp.tesf`: replaced a narrow harp prop with a 29×29 resonator sanctuary, four pylons, cross-braced frames and central sound-spire.
+- `fantasy_avalanche_fence.tesf`: replaced a short fence with a mountain defence station, stepped retaining barrier, end towers, refuge hall and observation platform.
+- `fantasy_caravan_sled.tesf`: replaced a small sled with a winter caravan encampment containing three cargo sleds, two shelters, supply yard, animal pen and lookout.
+- `fantasy_cacao_dryer.tesf`: replaced a small drying platform with a cacao estate containing drying hall, fermentation court, storage barn, workers' quarters and planted rows.
+
+Static delimiter checks passed for these eight source files. This is not a TerraScript compile, block-registry check, runtime generation test or visual acceptance. Total identified source redesigns: 25; accepted toward 150: 0 pending full audit and runtime evidence.
