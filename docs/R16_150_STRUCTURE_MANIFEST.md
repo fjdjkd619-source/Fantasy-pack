@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 164
-- Redesigned source roots: 104
+- Redesigned source roots: 112
 - Natural/decorative landforms excluded: 14
-- Existing candidates awaiting individual audit: 46
+- Existing candidates awaiting individual audit: 38
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -39,7 +39,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_aspen_moot_hall` | 33171 | existing-candidate |
 | `fantasy_astral_gate` | 2124 | redesigned-source |
 | `fantasy_avalanche_fence` | 1814 | redesigned-source |
-| `fantasy_avalanche_shelter` | 16411 | existing-candidate |
+| `fantasy_avalanche_shelter` | 1562 | redesigned-source |
 | `fantasy_bamboo_dojo` | 24942 | existing-candidate |
 | `fantasy_bandit_den` | 20037 | existing-candidate |
 | `fantasy_basalt_causeway` | 1255 | redesigned-source |
@@ -62,7 +62,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_cliff_dwelling` | 19992 | existing-candidate |
 | `fantasy_cliff_kiln` | 2376 | redesigned-source |
 | `fantasy_cliff_signal` | 1960 | redesigned-source |
-| `fantasy_coastal_beacon` | 18166 | existing-candidate |
+| `fantasy_coastal_beacon` | 1482 | redesigned-source |
 | `fantasy_crystal_cathedral` | 1187 | redesigned-source |
 | `fantasy_crystal_choir` | 1326 | redesigned-source |
 | `fantasy_crystal_cluster` | 46731 | natural-landform |
@@ -93,7 +93,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_grain_market` | 1391 | redesigned-source |
 | `fantasy_hanging_garden` | 1169 | redesigned-source |
 | `fantasy_harvest_fair` | 1252 | redesigned-source |
-| `fantasy_hay_barn` | 14939 | existing-candidate |
+| `fantasy_hay_barn` | 1169 | redesigned-source |
 | `fantasy_hide_tannery` | 1454 | redesigned-source |
 | `fantasy_high_pass_monastery` | 34183 | existing-candidate |
 | `fantasy_homestead` | 24922 | existing-candidate |
@@ -102,7 +102,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_ice_boathouse` | 1560 | redesigned-source |
 | `fantasy_ice_dock` | 2852 | redesigned-source |
 | `fantasy_ice_fang_ring` | 1090 | redesigned-source |
-| `fantasy_jaguar_court` | 17158 | existing-candidate |
+| `fantasy_jaguar_court` | 1276 | redesigned-source |
 | `fantasy_jousting_field` | 5866 | existing-candidate |
 | `fantasy_lake` | 13756 | natural-landform |
 | `fantasy_lakeside_sanctuary` | 1241 | redesigned-source |
@@ -142,8 +142,8 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_salt_blossom_field` | 4481 | natural-landform |
 | `fantasy_salt_pan` | 2331 | redesigned-source |
 | `fantasy_sand_oracle` | 3042 | redesigned-source |
-| `fantasy_sandstone_maze` | 15458 | existing-candidate |
-| `fantasy_sawmill` | 11339 | existing-candidate |
+| `fantasy_sandstone_maze` | 1305 | redesigned-source |
+| `fantasy_sawmill` | 1275 | redesigned-source |
 | `fantasy_sea_organ` | 1101 | redesigned-source |
 | `fantasy_silk_prison` | 2179 | redesigned-source |
 | `fantasy_sky_burial` | 1473 | redesigned-source |
@@ -171,7 +171,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_tide_temple` | 2878 | redesigned-source |
 | `fantasy_timber_stockade` | 6922 | existing-candidate |
 | `fantasy_toll_barrier` | 1552 | redesigned-source |
-| `fantasy_tree_fort` | 13057 | existing-candidate |
+| `fantasy_tree_fort` | 1453 | redesigned-source |
 | `fantasy_underground_catacombs` | 184296 | existing-candidate |
 | `fantasy_underground_crypt` | 186570 | existing-candidate |
 | `fantasy_underground_hall` | 188968 | existing-candidate |
@@ -183,7 +183,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_windmill` | 1241 | redesigned-source |
 | `fantasy_winter_arena` | 1537 | redesigned-source |
 | `fantasy_witch_hut` | 1698 | redesigned-source |
-| `fantasy_woodland_school` | 15200 | existing-candidate |
+| `fantasy_woodland_school` | 1422 | redesigned-source |
 | `fantasy_wraithbone_ossuary` | 28854 | existing-candidate |
 | `fantasy_wrecked_galley` | 2156 | redesigned-source |
 | `fantasy_wreckers_cove` | 4301 | natural-landform |
