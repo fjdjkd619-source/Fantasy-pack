@@ -177,3 +177,8 @@ R16 continuation — sixth structure tranche:
 - Rebuilt vent foundry, astral gate, resin workshop, moss cistern, tidal clock, broken drydock, resin distillery, silk prison and polar survey camp.
 - Nine scripts passed delimiter checks and a scan for common BlockEntity IDs; distributor widths set to 1408.
 - Total identified source redesigns documented: 45. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
+
+R16 continuation — seventh structure tranche:
+- Rebuilt wrecked galley, submerged lock, pearl vault, sunken astrolabe and prism engine as full-scale landmarks.
+- Five scripts passed delimiter and common BlockEntity scans; feature spacing set to 1408.
+- Total identified source redesigns documented: 50. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
