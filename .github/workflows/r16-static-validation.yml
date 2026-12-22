@@ -38,6 +38,8 @@ jobs:
         run: python tools/validate_r16.py --report reports/r16-static-validation.json
       - name: Audit the 30 ordinary + 30 rare/fantasy biome scope
         run: python tools/audit_r16_biome_60_scope.py --report reports/r16-biome-60-scope-audit.json
+      - name: Audit procedural structure normalization and bounded height loops
+        run: python tools/audit_r16_procedural_structures.py --report reports/r16-procedural-structure-audit.json
       - name: Upload static validation report
         if: always()
         uses: actions/upload-artifact@v4
@@ -46,4 +48,5 @@ jobs:
           path: |
             reports/r16-static-validation.json
             reports/r16-biome-60-scope-audit.json
+            reports/r16-procedural-structure-audit.json
           if-no-files-found: ignore
