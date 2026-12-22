@@ -119,3 +119,9 @@ ITERATION 23 — EXPLICIT GUARDED BLOCK READ IN UNDERGROUND WATER STREAM
 - Dedicated source audit: 5/5 assertions passed. Target branch getBlock calls remain 1 -> 1.
 - Full static validation: 1,056 YAML parsed; 0 parse errors; 0 missing biome-feature/palette/feature-structure/nested-structure refs; 0 delimiter errors; 0 hard errors. Existing warning remains: 200 getBlock() calls. Catalog rebuilt.
 - TerraScript runtime compile, profiler, fluid simulation, chunk seam, and visual validation NOT RUN. Accepted structures remain 0/150; accepted biomes remain 0/60.
+
+
+R16 autonomous content pass — structure-role correction:
+- Replaced the undersized 5×12×5 fantasy_bell_tower with a monumental fortified bell-tower source design (17×17 footprint; 36-block authored height; galleries, stair flights, bell chamber, parapet and stepped roof).
+- Added docs/R16_STRUCTURE_SCALE_AUDIT.md to distinguish architectural/adventure structures from decorative props. Source inspection confirms that clam bed, avalanche fence, caravan sled and cacao dryer are not qualifying structures for the 150 target, although they may remain as decorative features.
+- Authored source only. TerraScript compilation, block-state compatibility, placement, runtime generation and visual acceptance have not been verified. Accepted structures remain 0/150; accepted biomes remain 0/60.
