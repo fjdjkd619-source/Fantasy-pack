@@ -241,3 +241,12 @@ R16 continuation — large existing structure review:
 - Source-reviewed 9 large existing structures: water bridge, village, ancient sanctuary, ancient city, castle keep and four underground complexes.
 - All nine passed delimiter-balance checks; no runtime/visual acceptance claimed.
 - Inventory: 164 structure roots; 122 redesigned, 9 source-reviewed, 14 natural/decorative landforms excluded, 19 existing candidates awaiting individual audit. Accepted structures 0/150; accepted biomes 0/60.
+
+
+R16 continuation — remaining structure candidate audit (2026-12-22):
+- Audited all 15 remaining `existing-candidate` TESF roots against source dimensions, literal block-call counts, block-ID variety and procedural loop counts.
+- 13 literal-layout candidates are still compact (9–14 blocks across in X/Z) and need architectural expansion or a documented exception; no status promotion was made.
+- Dark Citadel and Dragon Roost are large procedural candidates and were separated for a dedicated loop-cost, generated-bounds and TerraScript semantics audit rather than blindly rewritten.
+- Reconciled the current manifest snapshot: 164 TESF roots = 126 redesigned-source + 9 source-reviewed + 14 natural/decorative exclusions + 15 existing candidates. Runtime/visual accepted remains 0/150.
+- Added `docs/R16_REMAINING_STRUCTURE_CANDIDATE_AUDIT_2026-12-22.md`. This is source-shape triage only; no TerraScript compilation or target runtime test was performed.
+- The previous status tail (122 redesigned / 19 candidates) was behind the manifest and is superseded by this inventory snapshot.
