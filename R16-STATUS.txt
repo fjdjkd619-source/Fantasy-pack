@@ -258,3 +258,11 @@ R16 static-validation correction:
 - Corrected only the indentation of the `features.structures` list. No feature IDs or placement semantics were changed.
 - GitHub Actions run 51077783564 completed successfully on commit `539747ff7b516ec744a0d33066ba3f191a5a9c5aaf485e29efb70389c5058f17`: 1066/1066 YAML files parsed; 0 YAML parse errors; 282 configured non-abstract biome profiles; 30 rare/fantasy catalogued biome IDs; 491 feature configs; 509 registered structure resources; 456 TerraScript files; 0 delimiter errors; 0 missing biome-feature, biome-palette, feature-structure, nested-structure, or rare-biome config references; 0 fully accepted biomes and 0 fully accepted structures.
 - Two non-blocking warnings remain: identical top-level block-placement loops in 3 locations and 200 TerraScript `getBlock()` calls requiring manual semantic/performance review. Static validation success is not TerraScript compilation or runtime/visual acceptance.
+
+
+ITERATION 19 — ARCHITECTURAL REDESIGN OF 13 REMAINING COMPACT STRUCTURES
+- Rebuilt 13 legacy candidate TESF roots as larger, distinct architectural/adventure complexes: apothecary hall, archery range, bamboo dojo, bandit den, basalt furnace, charcoal kiln, forge, hunting lodge, hunting pit, jousting field, leviathan cage, peat-cutting works, and timber stockade.
+- New authored geometry: 34,585 literal block placements across the 13 scripts; coordinate bounds and material inventories are recorded in docs/R16_ARCHITECTURAL_REDESIGN_TRANCHE_2026-12-22.md.
+- Reconciled docs/R16_150_STRUCTURE_MANIFEST.md: 13 candidates moved to redesigned-source after source rewrite. Inventory is now 139 redesigned-source, 9 source-reviewed, 2 existing-candidate, and 14 natural/decorative exclusions (150 architectural targets plus 14 excluded roots).
+- Replaced an entity-only item_frame reference in the hunting lodge with a block-based trophy display. All emitted placement coordinates are integral.
+- This tranche is source-authoring progress only. The two remaining procedural candidates (dark citadel and dragon roost) still require TerraScript semantic/performance audit. TerraScript compilation, target-version block-registry validation, Terra/PNX runtime generation, chunk-boundary behavior, and visual acceptance have not been performed. Accepted structures remain 0/150; accepted biomes remain 0/60.
