@@ -2,8 +2,8 @@ id: FANTASY_TIDE_TEMPLES
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 544
-  padding: 128
+  width: 1024
+  padding: 160
   salt: 48402
 locator:
   type: AND
