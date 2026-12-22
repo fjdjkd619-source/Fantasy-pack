@@ -200,7 +200,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 112. Four natural landmark scripts were restored to landform use; their architectural counterparts are separate structures. The 14 natural/decorative assets are excluded, leaving a 150-file architectural target. Acceptance remains pending individual audit and runtime/visual evidence.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 122. Four natural landmark scripts were restored to landform use; their architectural counterparts are separate structures. The 14 natural/decorative assets are excluded, leaving a 150-file architectural target. Acceptance remains pending individual audit and runtime/visual evidence.
 
 
 ## Tenth structure redesign tranche
@@ -308,3 +308,19 @@ Registered four dedicated feature configs and assigned them only to matching reg
 - `fantasy_coastal_beacon.tesf`: rebuilt as a lighthouse complex with seawall platform, keeper's hall and beacon tower.
 
 All eight scripts passed delimiter-balance checks. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
+
+
+## Eighteenth structure redesign tranche
+
+- `fantasy_oath_hall.tesf`: rebuilt as a ceremonial hall with nave, side galleries, upper balcony and entrance tower.
+- `fantasy_homestead.tesf`: rebuilt as a rural estate with central hall, outbuildings, garden and lookout.
+- `fantasy_tide_chart_house.tesf`: rebuilt as a coastal navigation observatory with chart hall, archive wings, beacon tower and landing pier.
+- `fantasy_ashen_sky_observatory.tesf`: rebuilt as a monumental observatory with dome hall, four towers and viewing gallery.
+- `fantasy_wraithbone_ossuary.tesf`: rebuilt as an underground ossuary with paired galleries and central memorial chamber.
+- `fantasy_caravanserai.tesf`: rebuilt as a permanent trade inn with walled courtyard, central hall and merchant wings.
+- `fantasy_aspen_moot_hall.tesf`: rebuilt as a forest civic hall with council wings, galleries and lookout.
+- `fantasy_high_pass_monastery.tesf`: rebuilt as a mountain monastery with chapel, cloister and residential wings.
+- `fantasy_ruined_watchtower.tesf`: rebuilt as a ruined tower precinct with broken outer ward and central keep.
+- `fantasy_echo_labyrinth.tesf`: rebuilt as a large labyrinth with layered corridor rings and central chamber.
+
+All ten scripts passed delimiter-balance checks. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
