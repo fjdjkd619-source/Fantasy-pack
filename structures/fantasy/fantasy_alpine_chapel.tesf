@@ -37,7 +37,7 @@ for (num x = -8; x <= 8; x = x + 4) { for (num z = -9; z <= 9; z = z + 1) { bloc
 for (num z = -8; z <= 8; z = z + 8) { for (num y = 2; y <= 10; y = y + 1) { block(-6,y,z,"minecraft:stone_bricks",true); block(6,y,z,"minecraft:stone_bricks",true); } }
 for (num z = -7; z <= 7; z = z + 3) { for (num x = -4; x <= 4; x = x + 4) { block(x,2,z,"minecraft:spruce_planks",true); } }
 for (num x = -3; x <= 3; x = x + 1) { block(x,2,-13,"minecraft:gold_block",true); }
-block(0,3,-13,"minecraft:lectern",true);
+block(0,3,-13,"minecraft:bookshelf",true);
 // Roof: broad stepped stone-and-spruce pitched silhouette.
 for (num x = -12; x <= 12; x = x + 1) { block(x,17,-14,"minecraft:dark_oak_planks",true); block(x,17,14,"minecraft:dark_oak_planks",true); }
 for (num x = -10; x <= 10; x = x + 1) { block(x,18,-13,"minecraft:dark_oak_planks",true); block(x,18,13,"minecraft:dark_oak_planks",true); }
