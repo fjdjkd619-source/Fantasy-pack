@@ -47,7 +47,6 @@ features:
     - SPRUCE_BUSH_PATCHES
     - SUBTROPICAL_BUSHES
     - SPARSE_SMALL_FIR_TREES
-  landforms:
   structures:
     - FANTASY_OLIVE_PRESSES
     - FANTASY_SPRING_BATHHOUSES
