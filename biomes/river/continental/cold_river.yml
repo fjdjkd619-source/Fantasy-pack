@@ -32,6 +32,10 @@ features:
     - GRASS
   landforms:
     - RIVER_BOULDERS
+  structures:
+    - FANTASY_RIVER_WEIRS
+    - FANTASY_ROPE_BRIDGES
+    - FANTASY_FISHING_BLINDS
 
 attributes:
   minecraft:visual/fog_color: '#a7b9c8'
