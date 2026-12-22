@@ -9,6 +9,12 @@ color: $biomes/colors.yml:ARID_PALE_GARDEN_RIVER
 
 vanilla: minecraft:river
 
+features:
+  structures:
+    - FANTASY_RIVER_WEIRS
+    - FANTASY_ROPE_BRIDGES
+    - FANTASY_FISHING_BLINDS
+
 attributes:
   minecraft:visual/fog_color: '#b9a17d'
   terra:biome/water_color: '#8aa6a5'
