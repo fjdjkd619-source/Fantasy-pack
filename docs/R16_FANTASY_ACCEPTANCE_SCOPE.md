@@ -89,7 +89,7 @@ Target deployment baseline: Ryzen 7 5700X host, 2 allocated CPU cores, 4 GB RAM,
 - `structures/fantasy/`: 164 TerraScript files.
 - `features/fantasy/`: 164 feature YAML files.
 - Architectural inventory: 150 candidates after excluding 14 natural/decorative landforms.
-- Source redesigns documented: 139; existing source-reviewed architectural candidates: 9; remaining procedural candidates awaiting individual audit: 2.
+- Source redesigns documented: 138; source-reviewed architectural candidates: 12; remaining candidates: 0.
 - Non-abstract biome YAML profiles: 282.
 - Ordinary-biome candidates in the Iteration 13 passport set: 30.
 - Rare/fantasy biome candidates in the catalog: 30.
@@ -102,4 +102,4 @@ These are inventory counts only. The next implementation tranche must improve ac
 
 ## Current source inventory update — 2026-12-22
 
-The 13 compact candidates audited in the latest tranche have now been rebuilt as architectural/adventure complexes and moved to `redesigned-source` in the manifest. The source inventory reconciles to 139 redesigned roots, 9 source-reviewed roots, 2 remaining procedural candidates (`fantasy_dark_citadel` and `fantasy_dragon_roost`), and 14 excluded natural/decorative roots. The 60-biome scope audit now resolves all 30 ordinary and 30 rare/fantasy candidate profiles, including parent, palette, feature, color, distribution and inherited structure-target references, with zero static errors and zero warnings. This remains source/static verification only; acceptance remains 0/150 structures and 0/60 biomes.
+The 13 compact candidates audited in the latest tranche have now been rebuilt as architectural/adventure complexes and moved to `redesigned-source` in the manifest. The source inventory reconciles to 138 redesigned roots, 12 source-reviewed roots, zero remaining candidates, and 14 excluded natural/decorative roots. The 60-biome scope audit now resolves all 30 ordinary and 30 rare/fantasy candidate profiles, including parent, palette, feature, color, distribution and inherited structure-target references, with zero static errors and zero warnings. All 150 architecture candidates are source-prepared; runtime/visual acceptance remains 0/150 structures and 0/60 biomes.
