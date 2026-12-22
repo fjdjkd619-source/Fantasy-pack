@@ -2479,3 +2479,11 @@ block(1, 1, 16, "minecraft:moss_carpet");
 block(2, 1, 16, "minecraft:moss_carpet");
 block(3, 1, 16, "minecraft:moss_carpet");
 block(4, 1, 16, "minecraft:moss_carpet");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, 10, "minecraft:air");
+block(0, 2, 10, "minecraft:air");
+block(-5, 1, 0, "minecraft:air");
+block(-5, 2, 0, "minecraft:air");
+block(5, 1, 0, "minecraft:air");
+block(5, 2, 0, "minecraft:air");
