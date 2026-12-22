@@ -95,7 +95,7 @@ All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explic
 - `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
 - `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
 
-The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 25. Runtime and visual acceptance remain pending.
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 32. Runtime and visual acceptance remain pending.
 
 
 ## Further R16 structural rebuilds
@@ -124,3 +124,16 @@ Curated eleven rare/fantasy profiles that previously reused broad generic castle
 - `TIDAL_GROTTO_CLIFFS`: tidal clocks, tide temples, beacons, chart houses and cliff/rope access structures.
 
 Removed floating-island landforms from the canyonlands, mesquite rifts, whispering plains/valleys and tidal grotto cliffs. They remain reserved for a smaller set of rare highland/crystal/enchanted/sky regions. All newly assigned fantasy feature IDs were checked against existing feature YAML filenames; no missing feature-config paths were found in the audited profiles. This remains source-level verification only.
+
+
+## Fourth structure redesign tranche
+
+- `fantasy_reed_weaver.tesf`: expanded into a marsh weaving compound with a main hall, drying galleries, raised walkways and workers' cottages.
+- `fantasy_cliff_kiln.tesf`: expanded into a kiln works with twin chimney chambers, preparation court, storage wing and terraced access.
+- `fantasy_ice_dock.tesf`: expanded into a frozen harbour with breakwater, long pier, twin warehouses and lighthouse.
+- `fantasy_frost_throne.tesf`: expanded into an ice sanctuary with throne hall, galleries, four towers and a broad forecourt.
+- `fantasy_magma_conduit.tesf`: expanded into a geothermal conduit complex with twin towers, channel, inspection walk and control hall.
+- `fantasy_tar_extractor.tesf`: expanded into an extraction/refining works with three towers, settling channels, refinery hall and loading platform.
+- `fantasy_charcoal_depot.tesf`: expanded into a charcoal works with large storage barn, twin kiln towers, timber racks and workers' hall.
+
+Their feature distributor widths were increased to 1408 blocks to better match the larger footprints. Static source syntax and target runtime validation remain pending.
