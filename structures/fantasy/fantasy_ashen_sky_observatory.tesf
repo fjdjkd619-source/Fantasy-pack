@@ -6,7 +6,7 @@ for (num y=2; y<=14; y=y+1) {
   for (num x=-8; x<=8; x=x+1) { block(x,y,-8,"minecraft:deepslate_bricks",true); block(x,y,8,"minecraft:deepslate_bricks",true); }
   for (num z=-7; z<=7; z=z+1) { block(-8,y,z,"minecraft:deepslate_bricks",true); block(8,y,z,"minecraft:deepslate_bricks",true); }
 }
-for (num x=-7; x<=7; x=x+1) { for (num z=-7; z<=7; z=z+1) { if (x*x+z*z<=49) { block(x,15,z,"minecraft:glass",true); } } }
+for (num x=-7; x<=7; x=x+1) { for (num z=-7; z<=7; z=z+1) { if ((x*x+z*z)<=49) { block(x,15,z,"minecraft:glass",true); } } }
 for (num y=16; y<=22; y=y+1) { block(0,y,0,"minecraft:amethyst_block",true); }
 for (num sx=-1; sx<=1; sx=sx+2) { for (num sz=-1; sz<=1; sz=sz+2) { for (num y=2; y<=19; y=y+1) { block(sx*12,y,sz*12,"minecraft:polished_blackstone",true); } block(sx*12,20,sz*12,"minecraft:sea_lantern",true); } }
 for (num x=-10; x<=10; x=x+1) { block(x,16,-10,"minecraft:stone_bricks",true); block(x,16,10,"minecraft:stone_bricks",true); }
