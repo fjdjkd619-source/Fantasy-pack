@@ -16,7 +16,6 @@ palette:
 - << meta.yml:palette-bottom
 features:
   landforms:
-  - FANTASY_FAIRY_RINGS
   - MOSSY_BOULDERS
   - SMALL_MOSSY_BOULDER_PATCHES
   - FANTASY_FLOATING_ISLANDS
@@ -45,6 +44,7 @@ features:
   - FANTASY_SPORE_GARDENS
   - FANTASY_WOODLAND_SCHOOLS
   - FANTASY_ANCIENT_SANCTUARIES
+  - FANTASY_FAIRY_RINGS
 attributes:
   minecraft:visual/fog_color: '#4b5c53'
   terra:biome/water_color: '#477a78'
