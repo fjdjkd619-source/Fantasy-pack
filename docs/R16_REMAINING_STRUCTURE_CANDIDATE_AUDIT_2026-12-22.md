@@ -69,3 +69,14 @@ A second source pass grouped the three nested coordinate loops in each statement
 These are static loop-volume estimates, not measured runtime writes. In `dragon_roost`, the largest single nested loop visits a 125×51×125 candidate grid (796,875 iterations) and applies a radial condition before placing blocks; actual placements therefore depend on the condition and sampler output. The `dark_citadel` total is also a sum of loop-body coordinate iterations and may include overwrites between separate passes.
 
 **Performance risk:** both scripts need a targeted rewrite/audit before source review can be closed. Preserve the intended silhouettes and architecture, but eliminate repeated full-volume fills where a boundary/shell pass can express the same geometry, reduce candidate grids, and avoid repeated writes to the same coordinates. Any optimization must be checked against the exact TerraScript semantics and target runtime; no blind change is justified from source counts alone.
+
+
+## Procedural follow-up — semantics-aware source normalization
+
+The two procedural candidates received a dedicated follow-up pass after the initial loop-volume estimate:
+
+- `fantasy_dark_citadel.tesf`: its 328 deterministic constant-loop statements were replayed in source order. The original source attempted 234,334 writes but produced 132,935 final coordinates; 101,399 writes were overwritten. The source was normalized into 810 non-overlapping cuboids/direct placements that write the same final coordinate-to-block map exactly once (132,935 writes, zero duplicate coordinates, 14 materials).
+- `fantasy_dragon_roost.tesf`: the main vertical fill now iterates only to the computed terrain height, retaining the original upper cap of 46. The 125×125 horizontal candidate grid, radial condition, sampler calls and 185 bone geometry statements remain unchanged.
+- `tools/audit_r16_procedural_structures.py` now verifies the normalized Dark Citadel coordinates and the Dragon Roost height-loop pattern in CI.
+
+The source-level optimization is not a TerraScript compile or a runtime benchmark. The two structures remain unaccepted and retain their candidate status until the integrated CI run and full design review close. Runtime/visual acceptance remains 0/150.
