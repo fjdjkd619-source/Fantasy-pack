@@ -341,3 +341,18 @@ The following nine existing roots were retained rather than rebuilt because thei
 - `fantasy_rune_library.tesf`
 
 Their TerraScript compilation, block-state compatibility, generation placement, visual quality, chunk-boundary behavior and performance still require target-server evidence.
+
+
+## Nineteenth structure redesign tranche — 13 compact candidates
+
+Rebuilt 13 previously compact candidates into larger architectural/adventure complexes: apothecary hall, archery range, bamboo dojo, bandit den, basalt furnace, charcoal kiln, forge, hunting lodge, hunting pit, jousting field, leviathan cage, peat-cutting works and timber stockade. The tranche contains 34,669 literal block placements after a circulation pass that opened building entrances and the stockade gate. Feature IDs and root IDs were preserved; no new feature registration was required. The exact bounds, source counts and design notes are in `docs/R16_ARCHITECTURAL_REDESIGN_TRANCHE_2026-12-22.md`.
+
+These 13 are `redesigned-source`, not runtime-accepted. Static syntax and reference validation do not prove that the structures generate or render correctly.
+
+## Twentieth iteration — procedural candidates
+
+- Dark Citadel: normalized 234,334 attempted writes to 132,935 unique final coordinates, preserving the deterministic final block map and removing 101,399 overwritten writes.
+- Dragon Roost: replaced the fixed 51-step vertical scan with a computed-height loop while retaining the original upper cap and horizontal sampling logic.
+- Added an automated source audit for both changes and integrated it into static CI.
+
+The 150-target manifest now reconciles to 139 `redesigned-source`, 9 `source-reviewed`, and 2 procedural candidates under final source review. The 60-biome source audit resolves 30 ordinary and 30 rare/fantasy profiles with zero static errors and zero warnings. These are source/static states only; accepted counters remain 0/150 structures and 0/60 biomes.
