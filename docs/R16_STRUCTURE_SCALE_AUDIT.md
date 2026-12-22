@@ -82,4 +82,17 @@ The following are retained as optional natural/decorative landmarks or props, no
 
 ## Ordinary biome placement curation status
 
-The 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` have now been reviewed for the generic fantasy structure/landform bundle. Twenty-eight profiles received explicit local curation; two profiles with no local structure group were left unchanged pending inheritance review. Three river profiles with no local structure group were then given explicit river-compatible structures. Floating-island landforms were removed from the curated ordinary profiles. This is a placement-source pass, not a visual or runtime acceptance result.
+All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explicit region-matched structure placement. The four river profiles use river-specific structures. The generic eight-structure bundle was removed from the reviewed profiles, and floating-island landforms were removed from ordinary regions. This is a placement-source pass, not a visual or runtime acceptance result.
+
+
+## Further architectural expansions
+
+- `fantasy_tide_temple.tesf`: expanded to a 33×33 tidal sanctuary with nave, colonnades, side chapels, altar and corner towers.
+- `fantasy_sand_oracle.tesf`: expanded to a 33×33 desert oracle temple with courtyard, side archives, processional avenue, altar and sundial.
+- `fantasy_fishing_blind.tesf`: replaced a tiny blind with a riverside fishery compound, main hall, loft, smokehouse, storehouse, drying yard, pier and lookout.
+- `fantasy_river_weir.tesf`: expanded to a 37-block river dam with sluice channels, control house, mill house and wheel housing.
+- `fantasy_salt_pan.tesf`: expanded into a salt-works compound with four evaporation basins, brine channels, pump tower, kiln and storehouse.
+- `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
+- `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
+
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 17. Runtime and visual acceptance remain pending.
