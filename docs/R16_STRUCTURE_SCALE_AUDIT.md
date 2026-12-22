@@ -189,7 +189,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 69. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 78. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
 
 
 ## Tenth structure redesign tranche
@@ -210,3 +210,18 @@ All four scripts passed delimiter-balance checks. Their feature IDs were moved f
 - `fantasy_paper_mill.tesf`: rebuilt as a riverside mill compound with mill hall, channel, drying loft and storage.
 
 All fourteen scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Their feature distributor widths were set to 1408 blocks. This is source-level validation only; target TerraScript compilation and visual acceptance remain pending.
+
+
+## Eleventh structure redesign tranche
+
+- `fantasy_falcon_roost.tesf`: rebuilt as a large aerie sanctuary with central tower and four flight platforms.
+- `fantasy_fur_trader.tesf`: rebuilt as a northern trading compound with market hall, warehouse and covered stalls.
+- `fantasy_mosaic_bath.tesf`: rebuilt as a monumental bathhouse with central pool, galleries and corner pavilions.
+- `fantasy_rope_bridge.tesf`: rebuilt as a major bridge crossing with twin gate towers, suspended span and approach plazas.
+- `fantasy_sun_tomb.tesf`: rebuilt as a burial precinct with central hall, side crypts and obelisks.
+- `fantasy_raised_granary.tesf`: rebuilt as a raised storage estate with central storehouse and four grain towers; a matching feature config was registered.
+- `fantasy_winter_arena.tesf`: rebuilt as a winter festival ground with tiered spectator galleries, stage and entrance pavilions.
+- `fantasy_sky_burial.tesf`: rebuilt as a highland memorial sanctuary with stepped terraces and central hall.
+- `fantasy_toll_barrier.tesf`: rebuilt as a monumental road gate with twin towers, toll hall and processional road.
+
+All nine scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks, and the raised granary feature was added using the repository's existing locator/distributor pattern. Runtime/visual acceptance remains pending.
