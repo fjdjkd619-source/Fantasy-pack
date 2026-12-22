@@ -16,14 +16,18 @@ jobs:
   static-validation:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout exact commit
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-      - name: Checkout exact event commit
+      - name: Download exact event commit archive
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
-          git checkout --detach "$GITHUB_SHA"
+          curl -fsSL \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" \
+            -o "$RUNNER_TEMP/r16-source.tar.gz"
+          mkdir -p "$RUNNER_TEMP/r16-source"
+          tar -xzf "$RUNNER_TEMP/r16-source.tar.gz" -C "$RUNNER_TEMP/r16-source" --strip-components=1
+          cp -a "$RUNNER_TEMP/r16-source/." "$GITHUB_WORKSPACE/"
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
