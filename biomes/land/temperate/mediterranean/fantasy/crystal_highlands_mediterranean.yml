@@ -51,6 +51,7 @@ features:
   - FANTASY_APOTHECARY_HALLS
   - FANTASY_ANCIENT_SANCTUARIES
   - FANTASY_SURFACE_CRYSTAL_GARDEN
+  - FANTASY_CRYSTAL_CATHEDRALS
 attributes:
   minecraft:visual/fog_color: '#7a7291'
   terra:biome/water_color: '#527c9c'
