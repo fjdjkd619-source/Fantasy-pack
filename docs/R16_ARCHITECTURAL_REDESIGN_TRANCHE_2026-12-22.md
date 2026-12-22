@@ -54,6 +54,6 @@ The 13 compact structure roots previously classified as `existing-candidate` wer
 
 This report does not certify TerraScript compilation, target-version Bedrock block registry compatibility, block states, Terra config loading, PNX adapter behavior, terrain-aware placement, cross-chunk writes, restart persistence, generation performance, or visual quality. The static source scan is not a runtime test.
 
-The two remaining source candidates, `fantasy_dark_citadel` and `fantasy_dragon_roost`, require a separate semantics-aware optimization review. The previous loop-volume audit estimated 234,334 candidate coordinate iterations for Dark Citadel and 801,870 for Dragon Roost; these are static upper-bound estimates, not measured writes or timings.
+The two former procedural candidates have completed a semantics-aware source review and are now `source-reviewed`. Their normalization and loop-bound evidence is documented in `docs/R16_PROCEDURAL_STRUCTURE_AUDIT_2026-12-22.md`.
 
 **Acceptance remains 0/150 structures and 0/60 biomes.** The user’s final runtime/visual acceptance is still pending.
