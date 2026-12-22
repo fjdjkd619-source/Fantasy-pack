@@ -13,9 +13,9 @@ Branch: `r16/fantasy-content-completion`
 ## Current inventory
 
 - Total TESF roots: 160
-- Redesigned source roots: 95
+- Redesigned source roots: 100
 - Natural/decorative props excluded: 10
-- Existing candidates awaiting individual audit: 55
+- Existing candidates awaiting individual audit: 50
 - Architectural target inventory: 150 / 150
 - Runtime/visual accepted: 0 / 150
 
@@ -87,7 +87,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_glacier_rift` | 13911 | existing-candidate |
 | `fantasy_glasshouse` | 1246 | redesigned-source |
 | `fantasy_glasswind_wayhouse` | 19239 | existing-candidate |
-| `fantasy_grain_market` | 14297 | existing-candidate |
+| `fantasy_grain_market` | 1391 | redesigned-source |
 | `fantasy_hanging_garden` | 1169 | redesigned-source |
 | `fantasy_harvest_fair` | 1252 | redesigned-source |
 | `fantasy_hay_barn` | 14939 | existing-candidate |
@@ -98,7 +98,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_hunting_pit` | 7261 | existing-candidate |
 | `fantasy_ice_boathouse` | 1560 | redesigned-source |
 | `fantasy_ice_dock` | 2852 | redesigned-source |
-| `fantasy_ice_fang_ring` | 11196 | existing-candidate |
+| `fantasy_ice_fang_ring` | 1090 | redesigned-source |
 | `fantasy_jaguar_court` | 17158 | existing-candidate |
 | `fantasy_jousting_field` | 5866 | existing-candidate |
 | `fantasy_lake` | 13756 | existing-candidate |
@@ -117,7 +117,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_orchid_cloister` | 3007 | redesigned-source |
 | `fantasy_paper_mill` | 1521 | redesigned-source |
 | `fantasy_pearl_diver_camp` | 2978 | redesigned-source |
-| `fantasy_pearl_stair` | 11558 | existing-candidate |
+| `fantasy_pearl_stair` | 930 | redesigned-source |
 | `fantasy_pearl_vault` | 1991 | redesigned-source |
 | `fantasy_peat_cutting` | 6691 | existing-candidate |
 | `fantasy_polar_survey_camp` | 2657 | redesigned-source |
@@ -143,7 +143,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_sea_organ` | 1101 | redesigned-source |
 | `fantasy_silk_prison` | 2179 | redesigned-source |
 | `fantasy_sky_burial` | 1473 | redesigned-source |
-| `fantasy_smokehouse` | 8674 | existing-candidate |
+| `fantasy_smokehouse` | 1177 | redesigned-source |
 | `fantasy_snow_labyrinth` | 1208 | redesigned-source |
 | `fantasy_snow_shelter` | 1564 | redesigned-source |
 | `fantasy_spore_bell` | 1381 | redesigned-source |
@@ -176,7 +176,7 @@ Branch: `r16/fantasy-content-completion`
 | `fantasy_water_bridge` | 68955 | existing-candidate |
 | `fantasy_whale_skeleton` | 2626 | decorative-landform |
 | `fantasy_wind_harp` | 1781 | redesigned-source |
-| `fantasy_windmill` | 11684 | existing-candidate |
+| `fantasy_windmill` | 1241 | redesigned-source |
 | `fantasy_winter_arena` | 1537 | redesigned-source |
 | `fantasy_witch_hut` | 1698 | redesigned-source |
 | `fantasy_woodland_school` | 15200 | existing-candidate |
