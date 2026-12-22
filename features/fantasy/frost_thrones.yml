@@ -2,7 +2,7 @@ id: FANTASY_FROST_THRONES
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 672
+  width: 1408
   padding: 128
   salt: 48410
 locator:
