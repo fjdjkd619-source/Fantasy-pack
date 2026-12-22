@@ -182,3 +182,7 @@ R16 continuation — seventh structure tranche:
 - Rebuilt wrecked galley, submerged lock, pearl vault, sunken astrolabe and prism engine as full-scale landmarks.
 - Five scripts passed delimiter and common BlockEntity scans; feature spacing set to 1408.
 - Total identified source redesigns documented: 50. Accepted structures 0/150; accepted biomes 0/60 pending runtime/visual evidence.
+
+R16 continuation — eighth structure tranche:
+- Rebuilt frost seal as a monumental ice sanctuary and moved its spawn from landforms to structures.
+- 51 source redesigns documented; 10 natural/decorative props tracked separately. The remaining 150 structure files still require individual source audit; none is marked accepted yet.
