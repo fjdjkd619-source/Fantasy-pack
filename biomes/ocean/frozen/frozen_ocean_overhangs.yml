@@ -8,5 +8,10 @@ color: $biomes/colors.yml:FROZEN_OCEAN_OVERHANGS
 vanilla: minecraft:frozen_ocean
 
 features:
-  structures:
+  landforms:
     - FANTASY_FROST_SEALS
+  structures:
+    - FANTASY_ICE_DOCKS
+    - FANTASY_FROST_THRONES
+    - FANTASY_WRECKED_GALLEYS
+    - FANTASY_POLAR_SURVEY_CAMPS
