@@ -156,3 +156,9 @@ R16 continuation — third structure tranche:
 - Rebuilt fossil gallery, olive press, canyon station, cliff signal, wind harp, avalanche fence, caravan sled and cacao dryer into substantial sites/complexes.
 - Eight new scripts passed delimiter-balance checks; no TerraScript compiler or target runtime acceptance is claimed.
 - Total identified source redesigns documented: 25. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — rare biome tranche:
+- Curated 11 rare/fantasy biome profiles to remove generic castle/village/city bundles and assign region-specific architecture.
+- Floating-island landforms removed from canyonlands, mesquite rifts, whispering plains/valleys and tidal grotto cliffs; retained for a smaller set of rare highland/crystal/enchanted/sky regions.
+- All referenced fantasy feature filenames were checked for existence in the audited profiles; static source check only.
+- Total identified structure source redesigns: 25. Accepted structures 0/150; accepted biomes 0/60 pending full static/runtime/visual evidence.
