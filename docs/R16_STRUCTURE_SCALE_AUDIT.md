@@ -189,7 +189,7 @@ The script passed delimiter-balance and common BlockEntity-ID scans. It remains 
 - `fantasy_spore_bell.tesf`: converted the small spore marker into a 25×25 sanctuary with a 34-block tower and four buttresses.
 - `fantasy_spore_terrace.tesf`: converted the small terrace prop into a four-tier sanctuary with central hall and planted courts.
 
-All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 95. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
+All four scripts passed delimiter-balance checks. Their feature IDs were moved from natural landforms into architectural structures and their placement spacing increased to 1408 blocks. Total identified source redesigns: 100. The 10 remaining natural/decorative props are tracked separately; the 150 architectural target is still not marked accepted until every candidate is individually audited and runtime/visual evidence is available.
 
 
 ## Tenth structure redesign tranche
@@ -258,5 +258,16 @@ All three scripts passed delimiter-balance checks. Their feature distributor wid
 - `fantasy_moon_pavilion.tesf`: rebuilt as a lunar sanctuary with covered galleries, central pavilion and corner towers.
 - `fantasy_star_dome.tesf`: rebuilt as an astronomical observatory with central dome hall, four towers and viewing gallery.
 - `fantasy_snow_labyrinth.tesf`: rebuilt as a large maze precinct with central sanctuary and gate towers.
+
+All five scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
+
+
+## Fifteenth structure redesign tranche
+
+- `fantasy_smokehouse.tesf`: rebuilt as a 27×27 food-storage estate with central hall, drying loft and two service wings.
+- `fantasy_ice_fang_ring.tesf`: rebuilt as an ice sanctuary with frozen court, twelve monoliths and four gate towers.
+- `fantasy_pearl_stair.tesf`: rebuilt as a monumental underwater ascent with eight stepped terraces and an upper sanctuary.
+- `fantasy_windmill.tesf`: rebuilt as a large mill estate with central tower, four sail arms and two service wings.
+- `fantasy_grain_market.tesf`: rebuilt as a public market with central hall, stall arcades, storehouse and gate pavilions.
 
 All five scripts passed delimiter-balance and common BlockEntity-ID scans. Their feature distributor widths were set to 1408 blocks. Runtime/visual acceptance remains pending.
