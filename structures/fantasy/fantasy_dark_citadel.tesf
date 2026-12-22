@@ -776,9 +776,9 @@ for (num x = 13; x <= 15; x = x + 1) { for (num y = 9; y <= 24; y = y + 1) { blo
 for (num x = 13; x <= 15; x = x + 1) { for (num y = 9; y <= 24; y = y + 1) { block(x, y, 28, "minecraft:polished_basalt", true); } }
 for (num x = 13; x <= 15; x = x + 1) { for (num y = 9; y <= 24; y = y + 1) { block(x, y, 33, "minecraft:polished_basalt", true); } }
 for (num x = 21; x <= 23; x = x + 1) { for (num y = 4; y <= 12; y = y + 1) { for (num z = -3; z <= -1; z = z + 1) { block(x, y, z, "minecraft:polished_basalt", true); } } }
-for (num x = 16; x <= 17; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:furnace", true); } }
-for (num x = 22; x <= 23; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:furnace", true); } }
-for (num x = 28; x <= 29; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:furnace", true); } }
+for (num x = 16; x <= 17; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:polished_blackstone_bricks", true); } }
+for (num x = 22; x <= 23; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:polished_blackstone_bricks", true); } }
+for (num x = 28; x <= 29; x = x + 1) { for (num y = 1; y <= 2; y = y + 1) { block(x, y, -24, "minecraft:polished_blackstone_bricks", true); } }
 for (num x = -2; x <= 2; x = x + 1) { for (num z = 19; z <= 20; z = z + 1) { block(x, 9, z, "minecraft:red_wool", true); } }
 for (num x = -2; x <= 2; x = x + 1) { for (num z = 24; z <= 25; z = z + 1) { block(x, 9, z, "minecraft:red_wool", true); } }
 for (num x = -2; x <= 2; x = x + 1) { for (num z = 29; z <= 30; z = z + 1) { block(x, 9, z, "minecraft:red_wool", true); } }
