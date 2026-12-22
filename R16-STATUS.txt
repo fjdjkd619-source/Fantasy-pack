@@ -191,3 +191,8 @@ R16 continuation — ninth structure tranche:
 - Rebuilt fairy ring, spore garden, spore bell and spore terrace as full-scale sanctuaries and moved their features to architectural structure placement.
 - Four scripts passed delimiter checks; feature spacing set to 1408.
 - Total source redesigns documented: 55. Ten natural/decorative props are excluded from the architectural count; 150 structure candidates remain to be individually audited. Accepted counters remain 0/150 and 0/60.
+
+R16 continuation — tenth structure tranche:
+- Rebuilt 14 compact existing structures into larger regional complexes and raised their feature spacing to 1408.
+- All 14 passed delimiter-balance and common BlockEntity-ID scans; Terra runtime and visual checks remain pending.
+- Total source redesigns documented: 69. Ten natural/decorative props excluded; 81 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
