@@ -3135,3 +3135,7 @@ block(4, 2, 14, "minecraft:dark_oak_log");
 block(4, 3, 14, "minecraft:dark_oak_log");
 block(4, 4, 14, "minecraft:dark_oak_log");
 block(4, 5, 14, "minecraft:dark_oak_log");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, 13, "minecraft:air");
+block(0, 2, 13, "minecraft:air");
