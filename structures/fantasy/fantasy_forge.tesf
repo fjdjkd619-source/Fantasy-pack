@@ -2606,3 +2606,11 @@ block(1, 1, 12, "minecraft:stone_brick_slab");
 block(2, 1, 12, "minecraft:stone_brick_slab");
 block(3, 1, 12, "minecraft:stone_brick_slab");
 block(4, 1, 12, "minecraft:stone_brick_slab");
+
+// Authored circulation openings: two-block clear doorways.
+block(0, 1, -8, "minecraft:air");
+block(0, 2, -8, "minecraft:air");
+block(-10, 1, 0, "minecraft:air");
+block(-10, 2, 0, "minecraft:air");
+block(10, 1, 0, "minecraft:air");
+block(10, 2, 0, "minecraft:air");
