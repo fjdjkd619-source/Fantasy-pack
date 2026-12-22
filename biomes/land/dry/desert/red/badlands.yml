@@ -29,7 +29,6 @@ features:
   flora:
     - CACTUS_SPARSE
     - DRY_GRASS
-  landforms:
   structures:
     - FANTASY_SANDSTONE_MAZES
     - FANTASY_CLIFF_DWELLINGS
