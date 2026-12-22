@@ -46,19 +46,18 @@ The fantasy identity must not be limited to the `fantasy/` directories. Rework t
 - each region's feature groups are curated rather than receiving the same generic fantasy structure list everywhere;
 - base structures are redesigned to match the setting, not simply relabeled.
 
-## Explicitly out of scope for config-only work
+## Scope of this implementation
 
-Do not implement or claim:
-- super-weather, dynamic regional weather fronts, or a simulated climate engine;
-- time-driven seasons or retroactive seasonal changes;
-- persistent quests, discovery state, or progression;
-- global cross-feature structure reservation/coordination;
-- guaranteed atomic cross-chunk placement;
-- arbitrary BlockEntity persistence or interactive container behavior;
-- new block textures, models, or custom blocks without a separately built and validated Bedrock resource pack;
-- changes to Terra, PNX core, or the PNX-Terra adapter.
+Work only on capabilities expressible and verifiable in the existing Terra config pack:
+- authoring and redesigning substantial structures;
+- biome terrain palettes, supported surface layers, vegetation, landforms and biome-specific feature groups;
+- structure-to-biome compatibility;
+- feature distribution, rarity, spacing, surface/terrain locators and placement constraints using existing config syntax;
+- static biome presentation attributes only where already supported by the current pack.
 
-Static temperature, precipitation flags, fog/sky/water/grass/foliage colors, and biome-local feature selection remain valid where their exact keys are already present in repository source. These are static configuration attributes, not dynamic simulation.
+Skip dynamic seasons, simulated/local weather, dynamic climate, persistent quests/discovery, global structure reservation, guaranteed atomic cross-chunk coordination, arbitrary BlockEntity persistence, custom textures/models, and changes to Terra/PNX/adapter. Do not spend implementation time on these unsupported runtime features. Record them only as excluded limitations, not as active deliverables.
+
+For every code/config change, verify its IDs, YAML structure, TerraScript syntax, block vocabulary, biome suitability, placement scale, and performance cost against repository evidence. A file count or syntactically balanced script is not acceptance.
 
 ## Evidence and acceptance states
 

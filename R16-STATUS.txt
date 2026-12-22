@@ -133,3 +133,9 @@ R16 structure tranche 2:
 R16 structure tranche 3:
 - Rebuilt fantasy_aqueduct as a 49-block raised waterway and fantasy_abyssal_spire as a 25×25, 45-block tower complex.
 - Authored only; TerraScript compile, target block-state, runtime and visual validation pending. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 biome placement tranche 1:
+- Curated structures/landforms in 8 ordinary biomes: ARCHIPELAGO, ARID_PALE_GARDEN, ARID_PALE_GARDEN_COAST, ARID_PALE_GARDEN_RIVER, ARID_SPIKES, ASPEN_FOREST, AZALEA_FOREST, BADLANDS.
+- Removed generic structure bundles and floating-island landforms from these ordinary profiles; inserted only existing region-matched feature IDs.
+- Dynamic seasons/weather/climate and other unsupported runtime work explicitly excluded from implementation scope.
+- Source authored; YAML static validation and target Terra generation still pending. Accepted structures 0/150; accepted biomes 0/60.

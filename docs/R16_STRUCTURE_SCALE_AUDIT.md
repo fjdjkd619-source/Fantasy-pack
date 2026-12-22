@@ -47,3 +47,21 @@ These are architectural-scale source redesigns, not accepted structures. No Terr
 - `fantasy_aqueduct.tesf`: expanded to a 49-block-long raised waterway with repeated load-bearing piers, channel, parapets and inspection platforms.
 - `fantasy_abyssal_spire.tesf`: expanded to a 25×25 foundation and 45-block tower with buttresses, interior chamber levels, luminous core and observation crown.
 Both are authored only; runtime/visual acceptance pending.
+
+
+## Biome placement curation — tranche 1 (8 ordinary profiles)
+
+Removed the generic eight-structure bundle and floating-island landform bundle from eight ordinary profiles. Replaced with existing region-matched feature IDs:
+
+| Biome | Curated structures | Landforms |
+|---|---|---|
+| ARCHIPELAGO | coastal beacons, tide-chart houses, tide temples, beached cutters, pearl-diver camps, rope bridges | none; floating-island landforms removed |
+| ARID_PALE_GARDEN | sand oracles, caravanserais, ruined watchtowers, homesteads | pale-moss boulders |
+| ARID_PALE_GARDEN_COAST | coastal beacons, tide-chart houses, beached cutters, pearl-diver camps | none |
+| ARID_PALE_GARDEN_RIVER | river weirs, rope bridges, fishing blinds | none |
+| ARID_SPIKES | mob rooms, sparse fossils, caravanserais, sand oracles, salt pans, bandit dens, ruined watchtowers | none |
+| ASPEN_FOREST | aspen moot halls, woodland schools, ranger outposts, hunting lodges, homesteads | none |
+| AZALEA_FOREST | apothecary halls, orchid cloisters, tree forts, woodland schools, villages | mossy boulders |
+| BADLANDS | sandstone mazes, cliff dwellings, canyon stations, fossil galleries, wind harps, bandit dens | none |
+
+All referenced feature IDs were matched to existing feature configs by ID before editing. This tranche improves biome compatibility and suppresses anomalous floating-island spawns in ordinary regions. It does not claim that each referenced structure's architecture has passed the 150-structure quality audit. Static YAML parsing and runtime generation remain pending.
