@@ -216,3 +216,8 @@ R16 continuation — fourteenth structure tranche:
 - Rebuilt hanging garden, glasshouse, moon pavilion, star dome and snow labyrinth.
 - Five scripts passed delimiter and common BlockEntity-ID scans; feature spacing set to 1408.
 - Total source redesigns documented: 95. Ten natural/decorative props excluded; 55 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
+
+R16 continuation — fifteenth structure tranche:
+- Rebuilt smokehouse, ice fang ring, pearl stair, windmill and grain market.
+- Five scripts passed delimiter and common BlockEntity-ID scans; feature spacing set to 1408.
+- Total source redesigns documented: 100. Ten natural/decorative props excluded; 50 existing architectural candidates still require individual audit. Accepted structures 0/150; accepted biomes 0/60.
