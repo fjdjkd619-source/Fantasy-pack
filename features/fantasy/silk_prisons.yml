@@ -2,7 +2,7 @@ id: FANTASY_SILK_PRISONS
 type: FEATURE
 distributor:
   type: PADDED_GRID
-  width: 704
+  width: 1408
   padding: 128
   salt: 48412
 locator:
