@@ -79,4 +79,4 @@ The two procedural candidates received a dedicated follow-up pass after the init
 - `fantasy_dragon_roost.tesf`: the main vertical fill now iterates only to the computed terrain height, retaining the original upper cap of 46. The 125×125 horizontal candidate grid, radial condition, sampler calls and 185 bone geometry statements remain unchanged.
 - `tools/audit_r16_procedural_structures.py` now verifies the normalized Dark Citadel coordinates and the Dragon Roost height-loop pattern in CI.
 
-The source-level optimization is not a TerraScript compile or a runtime benchmark. The two structures remain unaccepted and retain their candidate status until the integrated CI run and full design review close. Runtime/visual acceptance remains 0/150.
+The source-level optimization is not a TerraScript compile or a runtime benchmark. The integrated CI audit passed and both structures are now `source-reviewed` in the manifest. Runtime/visual acceptance remains 0/150.
