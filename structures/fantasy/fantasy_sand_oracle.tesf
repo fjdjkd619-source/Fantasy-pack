@@ -35,6 +35,6 @@ for (num x=-2; x<=2; x=x+1) { for (num z=-2; z<=2; z=z+1) { block(x,4,z,"minecra
 for (num y=5; y<=15; y=y+1) { block(0,y,0,"minecraft:cut_sandstone",true); }
 block(0,16,0,"minecraft:sea_lantern",true);
 // Sundial ring in the forecourt.
-for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if ((x*x+z*z)>=20 && (x*x+z*z)<=30) { block(x,1,z,"minecraft:chiseled_sandstone",true); } } }
+for (num x=-5; x<=5; x=x+1) { for (num z=-5; z<=5; z=z+1) { if (((x*x+z*z))>=20 && ((x*x+z*z))<=30) { block(x,1,z,"minecraft:chiseled_sandstone",true); } } }
 for (num y=2; y<=7; y=y+1) { block(0,y,-2,"minecraft:cut_sandstone",true); }
 block(0,8,-2,"minecraft:sea_lantern",true);
