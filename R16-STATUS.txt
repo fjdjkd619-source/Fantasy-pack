@@ -162,3 +162,8 @@ R16 continuation — rare biome tranche:
 - Floating-island landforms removed from canyonlands, mesquite rifts, whispering plains/valleys and tidal grotto cliffs; retained for a smaller set of rare highland/crystal/enchanted/sky regions.
 - All referenced fantasy feature filenames were checked for existence in the audited profiles; static source check only.
 - Total identified structure source redesigns: 25. Accepted structures 0/150; accepted biomes 0/60 pending full static/runtime/visual evidence.
+
+R16 continuation — fourth structure tranche:
+- Rebuilt reed weaver, cliff kiln, ice dock, frost throne, magma conduit, tar extractor and charcoal depot as larger regional complexes.
+- Expanded structure distributor spacing to 1408 blocks for these seven large footprints.
+- Total identified source redesigns documented: 32. Accepted structures 0/150; accepted biomes 0/60 pending full static/runtime/visual evidence.
