@@ -95,7 +95,7 @@ All 30 profiles listed in `docs/R16_ORDINARY_BIOME_PASSPORTS.md` now have explic
 - `fantasy_beached_cutter.tesf`: expanded into a large wrecked cutter with a 27-block hull, cargo deck/hold, cabin and masts.
 - `fantasy_pearl_diver_camp.tesf`: expanded into a pearl-diving harbour with lodge, gear store, drying racks, pier and lookout tower.
 
-The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 36. Runtime and visual acceptance remain pending.
+The fishery and pearl harbour avoid barrel/campfire BlockEntity dependencies; the content pack does not rely on unverified container persistence. Total identified source redesigns: 45. Runtime and visual acceptance remain pending.
 
 
 ## Further R16 structural rebuilds
@@ -147,3 +147,18 @@ Their feature distributor widths were increased to 1408 blocks to better match t
 - `fantasy_rain_court.tesf`: expanded into a 29×29 sanctuary with reflecting pool, four galleries, corner pavilions and shrine hall.
 
 These four scripts passed delimiter-balance checks and contain no obvious container/sign/furnace/campfire BlockEntity block IDs. This is static source inspection only. Total identified source redesigns: 36; accepted toward 150 remains 0 until full source, runtime and visual acceptance.
+
+
+## Sixth structure redesign tranche
+
+- `fantasy_vent_foundry.tesf`: expanded into a volcanic foundry with twin furnace halls, chimney towers, basalt channels and control court.
+- `fantasy_astral_gate.tesf`: expanded into a 31×31 gate sanctuary with twin towers, processional court and inner shrine.
+- `fantasy_resin_workshop.tesf`: expanded into a workshop estate with processing hall, drying gallery, storage wing and managed grove.
+- `fantasy_moss_cistern.tesf`: expanded into a 29×29 cistern with reservoir, water channels, filtration towers and service court.
+- `fantasy_tidal_clock.tesf`: expanded into a 27×27 tidal observatory with central tower, gauge pylons and channels.
+- `fantasy_broken_drydock.tesf`: expanded into a ruined shipyard with slipway, retaining terraces, warehouse, crane tower and breakwater.
+- `fantasy_resin_distillery.tesf`: expanded into a processing estate with hall, chimney, drying gallery and storage wing.
+- `fantasy_silk_prison.tesf`: expanded into a 29×29 multi-wing subterranean prison complex with central hall, cell wings and watch towers.
+- `fantasy_polar_survey_camp.tesf`: expanded into a polar research station with main lodge, instrument cabin, stores, observation tower and shelters.
+
+All nine scripts passed delimiter-balance checks and a scan for common container/sign/furnace/campfire BlockEntity IDs. Distributor widths were raised to 1408. These checks do not prove TerraScript compilation or target runtime correctness. Total identified source redesigns: 45; accepted toward 150 remains 0 pending full acceptance evidence.
