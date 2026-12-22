@@ -172,4 +172,11 @@ All nine scripts passed delimiter-balance checks and a scan for common container
 - `fantasy_sunken_astrolabe.tesf`: rebuilt as a submerged observatory with terraces, star-map rings, central tower and four observation piers.
 - `fantasy_prism_engine.tesf`: rebuilt as a crystal-engine sanctuary with four pylons, cross galleries and central prism tower.
 
-All five scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Feature spacing was increased to 1408 blocks for these larger footprints. Static source checks only; runtime/visual acceptance pending. Total identified source redesigns: 50; accepted toward 150 remains 0 pending full acceptance evidence.
+All five scripts passed delimiter-balance checks and a scan for common BlockEntity IDs. Feature spacing was increased to 1408 blocks for these larger footprints. Static source checks only; runtime/visual acceptance pending. Total identified source redesigns: 51; accepted toward 150 remains 0 pending full acceptance evidence.
+
+
+## Eighth structure redesign tranche
+
+- `fantasy_frost_seal.tesf`: rebuilt from a small seal marker into a 29×29 ice sanctuary with perimeter precinct, processional cross, central seal dais, four obelisks and northern shrine. The feature was moved from the natural-landform group into architectural structures and its spacing raised to 1408 blocks.
+
+The script passed delimiter-balance and common BlockEntity-ID scans. It remains source-authored, not TerraScript-compiled or runtime/visually accepted. The 10 non-architectural assets are now tracked separately as natural/decorative features; the remaining 150-file pool is the architectural/adventure target pending individual audit.
