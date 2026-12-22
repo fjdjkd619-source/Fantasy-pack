@@ -48,8 +48,8 @@ features:
     - FANTASY_ASPEN_MOOT_HALLS
     - FANTASY_WOODLAND_SCHOOLS
     - FANTASY_RANGER_OUTPOSTS
-    - FANTASY_HUNTING_LODGES
     - FANTASY_HOMESTEADS
+    - FANTASY_ORCHARD_ESTATES
 
 attributes:
   minecraft:visual/fog_color: '#788f83'
